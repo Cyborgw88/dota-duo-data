@@ -7,8 +7,8 @@
   "lobby_type": 7,
   "game_mode": 22,
   "radiant_win": false,
-  "parsed": false,
-  "parse_version": null,
+  "parsed": true,
+  "parse_version": 22,
   "same_team": true,
   "cyborg": {
     "account_id": 206620580,
@@ -27,10 +27,12 @@
     "hero_damage": 17596,
     "tower_damage": 582,
     "hero_healing": 0,
-    "lane": "unknown",
-    "position_guess": 4,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "lane_role": 3,
+    "lane": "off",
+    "is_roaming": false,
+    "position_guess": 3,
+    "position_confidence": "medium",
+    "position_reason": "off lane + higher farm/economy"
   },
   "goddess": {
     "account_id": 160810596,
@@ -49,13 +51,974 @@
     "hero_damage": 21112,
     "tower_damage": 866,
     "hero_healing": 649,
-    "lane": "unknown",
-    "position_guess": 5,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "lane_role": 3,
+    "lane": "off",
+    "is_roaming": false,
+    "wards_observer": 3,
+    "wards_sentry": 3,
+    "position_guess": 4,
+    "position_confidence": "medium",
+    "position_reason": "off lane + lower farm/economy"
   },
-  "objectives": [],
-  "teamfights": [],
+  "objectives": [
+    {
+      "time": 115,
+      "type": "CHAT_MESSAGE_FIRSTBLOOD",
+      "key": "8",
+      "slot": 2,
+      "player_slot": 2,
+      "victim_player_slot": 131
+    },
+    {
+      "time": 721,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_melee",
+      "key": "npc_dota_goodguys_tower1_bot"
+    },
+    {
+      "time": 765,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_sniper",
+      "key": "npc_dota_badguys_tower1_mid",
+      "slot": 4,
+      "player_slot": 4
+    },
+    {
+      "time": 789,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_phantom_lancer",
+      "key": "npc_dota_goodguys_tower1_top",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 919,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_slark",
+      "key": "npc_dota_badguys_tower1_top",
+      "slot": 0,
+      "player_slot": 0
+    },
+    {
+      "time": 968,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_sniper",
+      "key": "npc_dota_badguys_tower2_mid",
+      "slot": 4,
+      "player_slot": 4
+    },
+    {
+      "time": 1032,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_goodguys_ranged",
+      "key": "npc_dota_badguys_tower1_bot"
+    },
+    {
+      "time": 1201,
+      "type": "CHAT_MESSAGE_MINIBOSS_KILL",
+      "team": 3,
+      "slot": -1
+    },
+    {
+      "time": 1294,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_ranged",
+      "key": "npc_dota_goodguys_tower1_mid"
+    },
+    {
+      "time": 1634,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 1634,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 1971,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_slark",
+      "key": "npc_dota_badguys_tower2_bot",
+      "slot": 0,
+      "player_slot": 0
+    },
+    {
+      "time": 2092,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_phantom_lancer",
+      "key": "npc_dota_goodguys_tower2_mid",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2295,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 2297,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2374,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_phantom_lancer",
+      "key": "npc_dota_goodguys_tower2_bot",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2412,
+      "type": "CHAT_MESSAGE_MINIBOSS_KILL",
+      "team": 3,
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2485,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_shadow_shaman",
+      "key": "npc_dota_goodguys_tower3_bot",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2499,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_skeleton_king",
+      "key": "npc_dota_goodguys_range_rax_bot",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 2500,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_pudge",
+      "key": "npc_dota_goodguys_melee_rax_bot",
+      "slot": 8,
+      "player_slot": 131
+    },
+    {
+      "time": 2509,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_nyx_assassin",
+      "key": "npc_dota_goodguys_tower3_mid",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 2533,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_skeleton_king",
+      "key": "npc_dota_goodguys_melee_rax_mid",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 2536,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_skeleton_king",
+      "key": "npc_dota_goodguys_range_rax_mid",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 2555,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_skeleton_king",
+      "key": "npc_dota_goodguys_tower4",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 2572,
+      "type": "building_kill",
+      "unit": "npc_dota_badguys_siege",
+      "key": "npc_dota_goodguys_tower4"
+    },
+    {
+      "time": 2602,
+      "type": "building_kill",
+      "unit": "npc_dota_badguys_siege_upgraded_mega",
+      "key": "npc_dota_goodguys_fort"
+    }
+  ],
+  "teamfights": [
+    {
+      "start": 160,
+      "end": 199,
+      "last_death": 184,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 468,
+        "healing": 134,
+        "gold_delta": 99,
+        "xp_delta": 91,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "tpscroll": 1
+        },
+        "deaths_pos": {
+          "83": {
+            "165": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 655,
+        "healing": 266,
+        "gold_delta": 244,
+        "xp_delta": 290,
+        "killed": {
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {
+          "blood_grenade": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "91": {
+            "165": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 387,
+      "end": 426,
+      "last_death": 411,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 64,
+        "healing": 176,
+        "gold_delta": 212,
+        "xp_delta": 235,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 1
+        },
+        "item_uses": {
+          "quelling_blade": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 69,
+        "gold_delta": 156,
+        "xp_delta": 216,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1,
+          "ability_lamp_use": 1
+        },
+        "item_uses": {},
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 536,
+      "end": 584,
+      "last_death": 569,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 600,
+        "healing": 200,
+        "gold_delta": 162,
+        "xp_delta": 458,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 3,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {},
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 469,
+        "healing": 305,
+        "gold_delta": 3,
+        "xp_delta": 153,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "blood_grenade": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "84": {
+            "155": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 736,
+      "end": 785,
+      "last_death": 770,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 987,
+        "healing": 63,
+        "gold_delta": 87,
+        "xp_delta": 43,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 2,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "blood_grenade": 1
+        },
+        "deaths_pos": {
+          "90": {
+            "144": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 559,
+        "healing": 105,
+        "gold_delta": 294,
+        "xp_delta": 33,
+        "killed": {
+          "npc_dota_hero_skeleton_king": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {},
+        "deaths_pos": {
+          "86": {
+            "167": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 909,
+      "end": 952,
+      "last_death": 937,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 774,
+        "healing": 397,
+        "gold_delta": 572,
+        "xp_delta": 970,
+        "killed": {
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_empower": 2,
+          "magnataur_shockwave": 2,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "pogo_stick": 2,
+          "mask_of_madness": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 642,
+        "healing": 77,
+        "gold_delta": 798,
+        "xp_delta": 1194,
+        "killed": {
+          "npc_dota_hero_nyx_assassin": 1,
+          "npc_dota_hero_skeleton_king": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 2,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1,
+          "foragers_health": 1,
+          "blood_grenade": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1031,
+      "end": 1078,
+      "last_death": 1063,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 796,
+        "gold_delta": 305,
+        "xp_delta": 358,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_empower": 1
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "madstone_bundle": 3,
+          "mask_of_madness": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1416,
+        "healing": 474,
+        "gold_delta": 148,
+        "xp_delta": 1599,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 3,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {
+          "famango": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "107": {
+            "178": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1132,
+      "end": 1168,
+      "last_death": 1153,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 0,
+        "gold_delta": 156,
+        "xp_delta": 320,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 1
+        },
+        "item_uses": {
+          "blink": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 367,
+        "healing": 0,
+        "gold_delta": -98,
+        "xp_delta": 219,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1,
+          "smoke_of_deceit": 1,
+          "blink": 1
+        },
+        "deaths_pos": {
+          "85": {
+            "164": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1204,
+      "end": 1246,
+      "last_death": 1231,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1056,
+        "healing": 298,
+        "gold_delta": 463,
+        "xp_delta": 1090,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_empower": 1,
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "blink": 1,
+          "dust": 1,
+          "mask_of_madness": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 968,
+        "healing": 78,
+        "gold_delta": 545,
+        "xp_delta": 1050,
+        "killed": {
+          "npc_dota_hero_phantom_lancer": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_scatterblast": 2,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1,
+          "blink": 2,
+          "dust": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1327,
+      "end": 1370,
+      "last_death": 1355,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 305,
+        "healing": 118,
+        "gold_delta": -125,
+        "xp_delta": 0,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "blink": 1
+        },
+        "deaths_pos": {
+          "126": {
+            "90": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 783,
+        "healing": 0,
+        "gold_delta": -10,
+        "xp_delta": 456,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {
+          "blink": 1
+        },
+        "deaths_pos": {
+          "134": {
+            "179": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1495,
+      "end": 1546,
+      "last_death": 1531,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 513,
+        "healing": 53,
+        "gold_delta": -152,
+        "xp_delta": 356,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_empower": 2,
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "blink": 1
+        },
+        "deaths_pos": {
+          "156": {
+            "122": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1998,
+        "healing": 719,
+        "gold_delta": 844,
+        "xp_delta": 1570,
+        "killed": {
+          "npc_dota_hero_pudge": 1,
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 3,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1,
+          "smoke_of_deceit": 1,
+          "blink": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1797,
+      "end": 1848,
+      "last_death": 1833,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 2363,
+        "healing": 918,
+        "gold_delta": 915,
+        "xp_delta": 2385,
+        "killed": {
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_empower": 3,
+          "magnataur_shockwave": 2,
+          "magnataur_skewer": 2
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "black_king_bar": 1,
+          "blink": 2,
+          "mask_of_madness": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 3161,
+        "healing": 468,
+        "gold_delta": 768,
+        "xp_delta": 1766,
+        "killed": {
+          "npc_dota_hero_phantom_lancer": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 3,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1884,
+      "end": 1938,
+      "last_death": 1923,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 416,
+        "healing": 380,
+        "gold_delta": 65,
+        "xp_delta": 0,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "blink": 1
+        },
+        "deaths_pos": {
+          "175": {
+            "104": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1414,
+        "healing": 685,
+        "gold_delta": 694,
+        "xp_delta": 3795,
+        "killed": {
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_lil_shredder": 2,
+          "snapfire_scatterblast": 3
+        },
+        "item_uses": {
+          "arcane_boots": 1,
+          "great_famango": 1,
+          "blink": 2
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 2017,
+      "end": 2075,
+      "last_death": 2060,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 902,
+        "healing": 161,
+        "gold_delta": -161,
+        "xp_delta": 164,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "blink": 1
+        },
+        "deaths_pos": {
+          "141": {
+            "127": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 251,
+        "healing": 0,
+        "gold_delta": 80,
+        "xp_delta": 164,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 1
+        },
+        "item_uses": {
+          "arcane_boots": 1
+        },
+        "deaths_pos": {
+          "157": {
+            "137": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2207,
+      "end": 2263,
+      "last_death": 2248,
+      "deaths": 8,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 3004,
+        "healing": 335,
+        "gold_delta": 488,
+        "xp_delta": 3218,
+        "killed": {
+          "npc_dota_hero_shadow_shaman": 1
+        },
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_empower": 1,
+          "magnataur_shockwave": 2,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "black_king_bar": 1,
+          "blink": 1,
+          "mask_of_madness": 1
+        },
+        "deaths_pos": {
+          "155": {
+            "140": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 2566,
+        "healing": 558,
+        "gold_delta": 294,
+        "xp_delta": 195,
+        "killed": {
+          "npc_dota_hero_skeleton_king": 1
+        },
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 2,
+          "snapfire_lil_shredder": 1,
+          "snapfire_scatterblast": 1,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {},
+        "deaths_pos": {
+          "154": {
+            "140": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2470,
+      "end": 2505,
+      "last_death": 2490,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1234,
+        "healing": 374,
+        "gold_delta": -344,
+        "xp_delta": 4,
+        "killed": {},
+        "ability_uses": {
+          "magnataur_reverse_polarity": 1,
+          "magnataur_shockwave": 1,
+          "magnataur_skewer": 1
+        },
+        "item_uses": {
+          "lotus_orb": 1
+        },
+        "deaths_pos": {
+          "88": {
+            "77": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 1,
+        "damage": 1574,
+        "healing": 280,
+        "gold_delta": -312,
+        "xp_delta": 4,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1,
+          "snapfire_scatterblast": 2,
+          "snapfire_mortimer_kisses": 1
+        },
+        "item_uses": {},
+        "deaths_pos": {
+          "87": {
+            "78": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2500,
+      "end": 2546,
+      "last_death": 2531,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 0,
+        "gold_delta": 0,
+        "xp_delta": 0,
+        "killed": {},
+        "ability_uses": {},
+        "item_uses": {},
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 331,
+        "healing": 272,
+        "gold_delta": 278,
+        "xp_delta": 1906,
+        "killed": {},
+        "ability_uses": {
+          "snapfire_firesnap_cookie": 1
+        },
+        "item_uses": {
+          "blink": 1
+        },
+        "deaths_pos": {
+          "92": {
+            "82": 1
+          }
+        }
+      }
+    }
+  ],
   "team_context": {
     "duo_team": "Radiant",
     "radiant_win": false,
@@ -78,8 +1041,11 @@
         "hero_damage": 28648,
         "tower_damage": 4093,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_sentry": 2,
+        "stuns": 0,
         "level": 25,
         "item_0": 160,
         "item_1": 63,
@@ -92,8 +1058,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.67346936
       },
       {
         "account_id": 160810596,
@@ -113,8 +1079,12 @@
         "hero_damage": 21112,
         "tower_damage": 866,
         "hero_healing": 649,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "wards_observer": 3,
+        "wards_sentry": 3,
+        "stuns": 49.80138,
         "level": 22,
         "item_0": 73,
         "item_1": 40,
@@ -127,8 +1097,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.53061223
       },
       {
         "account_id": 337386027,
@@ -148,8 +1118,12 @@
         "hero_damage": 16289,
         "tower_damage": 24,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 14,
+        "wards_sentry": 31,
+        "stuns": 101.10016,
         "level": 22,
         "item_0": 254,
         "item_1": 180,
@@ -162,8 +1136,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.63265306
       },
       {
         "account_id": 206620580,
@@ -183,8 +1157,10 @@
         "hero_damage": 17596,
         "tower_damage": 582,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 77.666214,
         "level": 23,
         "item_0": 226,
         "item_1": 63,
@@ -197,8 +1173,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.40816328
       },
       {
         "account_id": 189018480,
@@ -218,8 +1194,12 @@
         "hero_damage": 44427,
         "tower_damage": 2075,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 2,
+        "wards_sentry": 2,
+        "stuns": 34.17031,
         "level": 25,
         "item_0": 4205,
         "item_1": 75,
@@ -232,8 +1212,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.6122449
       }
     ],
     "enemies": [
@@ -255,8 +1235,11 @@
         "hero_damage": 27842,
         "tower_damage": 1038,
         "hero_healing": 341,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_sentry": 1,
+        "stuns": 111.66682,
         "level": 25,
         "item_0": 41,
         "item_1": 204,
@@ -269,8 +1252,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.59183675
       },
       {
         "account_id": 124475463,
@@ -290,8 +1273,10 @@
         "hero_damage": 39802,
         "tower_damage": 9039,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "stuns": 0,
         "level": 26,
         "item_0": 63,
         "item_1": 174,
@@ -304,8 +1289,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.6122449
       },
       {
         "account_id": 153520853,
@@ -325,8 +1310,10 @@
         "hero_damage": 25355,
         "tower_damage": 8240,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 39.299423,
         "level": 25,
         "item_0": 0,
         "item_1": 116,
@@ -339,8 +1326,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.42857143
       },
       {
         "account_id": 148740682,
@@ -360,8 +1347,12 @@
         "hero_damage": 16086,
         "tower_damage": 135,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": true,
+        "wards_observer": 2,
+        "wards_sentry": 9,
+        "stuns": 61.365875,
         "level": 21,
         "item_0": 180,
         "item_1": 254,
@@ -374,8 +1365,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.5102041
       },
       {
         "account_id": 147262330,
@@ -395,8 +1386,12 @@
         "hero_damage": 16948,
         "tower_damage": 4605,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 16,
+        "wards_sentry": 27,
+        "stuns": 122.40066,
         "level": 22,
         "item_0": 180,
         "item_1": 108,
@@ -409,8 +1404,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.6122449
       }
     ],
     "radiant_heroes": [
@@ -527,12 +1522,3635 @@
     ],
     "draft_note": "For ranked games picks_bans may be absent; use the final 5v5 hero lineups for composition analysis."
   },
-  "team_teamfights": [],
+  "team_teamfights": [
+    {
+      "start": 160,
+      "end": 199,
+      "last_death": 184,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 35,
+          "gold_delta": 169,
+          "xp_delta": 176,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 655,
+          "healing": 266,
+          "gold_delta": 244,
+          "xp_delta": 290,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {
+            "blood_grenade": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 114,
+          "gold_delta": 45,
+          "xp_delta": 142,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 468,
+          "healing": 134,
+          "gold_delta": 99,
+          "xp_delta": 91,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 238,
+          "healing": 106,
+          "gold_delta": 73,
+          "xp_delta": 171,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 243,
+          "healing": 296,
+          "gold_delta": 157,
+          "xp_delta": 396,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_jolt": 2,
+            "nyx_assassin_impale": 2
+          },
+          "item_uses": {
+            "bottle": 2
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 827,
+          "healing": 456,
+          "gold_delta": 477,
+          "xp_delta": 544,
+          "killed": {
+            "npc_dota_hero_snapfire": 1,
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_phantom_edge": 1,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "famango": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 108,
+          "gold_delta": 162,
+          "xp_delta": 154,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 35,
+          "healing": 100,
+          "gold_delta": 0,
+          "xp_delta": 188,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 357,
+          "healing": 403,
+          "gold_delta": 122,
+          "xp_delta": 153,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "blood_grenade": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 387,
+      "end": 426,
+      "last_death": 411,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1141,
+          "healing": 563,
+          "gold_delta": 192,
+          "xp_delta": 487,
+          "killed": {
+            "npc_dota_hero_skeleton_king": 1
+          },
+          "ability_uses": {
+            "slark_pounce": 1,
+            "slark_dark_pact": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 69,
+          "gold_delta": 156,
+          "xp_delta": 216,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1,
+            "ability_lamp_use": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 413,
+          "healing": 165,
+          "gold_delta": 46,
+          "xp_delta": 28,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 64,
+          "healing": 176,
+          "gold_delta": 212,
+          "xp_delta": 235,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 1
+          },
+          "item_uses": {
+            "quelling_blade": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 196,
+          "healing": 93,
+          "gold_delta": 156,
+          "xp_delta": 268,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 809,
+          "healing": 408,
+          "gold_delta": 611,
+          "xp_delta": 1216,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1,
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 2
+          },
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 68,
+          "gold_delta": 243,
+          "xp_delta": 214,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_phantom_edge": 2
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "famango": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 744,
+          "healing": 265,
+          "gold_delta": 524,
+          "xp_delta": 440,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 36,
+          "healing": 170,
+          "gold_delta": 0,
+          "xp_delta": 296,
+          "killed": {},
+          "ability_uses": {
+            "pudge_rot": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 39,
+          "healing": 130,
+          "gold_delta": 59,
+          "xp_delta": 242,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "ward_observer": 1,
+            "clarity": 1,
+            "ward_dispenser": 2,
+            "foragers_mana": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 536,
+      "end": 584,
+      "last_death": 569,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 520,
+          "healing": 996,
+          "gold_delta": 47,
+          "xp_delta": 77,
+          "killed": {},
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 1,
+            "slark_dark_pact": 2
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 469,
+          "healing": 305,
+          "gold_delta": 3,
+          "xp_delta": 153,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "blood_grenade": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 759,
+          "healing": 23,
+          "gold_delta": 162,
+          "xp_delta": 252,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "enchanted_mango": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 600,
+          "healing": 200,
+          "gold_delta": 162,
+          "xp_delta": 458,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 3,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 197,
+          "gold_delta": 371,
+          "xp_delta": 519,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1319,
+          "healing": 353,
+          "gold_delta": 279,
+          "xp_delta": 420,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 2,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 4
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bottle": 3
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1232,
+          "healing": 416,
+          "gold_delta": 289,
+          "xp_delta": 439,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_spirit_lance": 4
+          },
+          "item_uses": {
+            "famango": 1,
+            "magic_wand": 3
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 195,
+          "healing": 134,
+          "gold_delta": 331,
+          "xp_delta": 499,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "phase_boots": 5
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1090,
+          "healing": 527,
+          "gold_delta": 55,
+          "xp_delta": 314,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 186,
+          "gold_delta": -42,
+          "xp_delta": 19,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "tpscroll": 1,
+            "ward_dispenser": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 736,
+      "end": 785,
+      "last_death": 770,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 534,
+          "healing": 264,
+          "gold_delta": -4,
+          "xp_delta": 33,
+          "killed": {},
+          "ability_uses": {
+            "slark_pounce": 1,
+            "slark_dark_pact": 2
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "famango": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 559,
+          "healing": 105,
+          "gold_delta": 294,
+          "xp_delta": 33,
+          "killed": {
+            "npc_dota_hero_skeleton_king": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 624,
+          "healing": 56,
+          "gold_delta": 81,
+          "xp_delta": 14,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_nova": 2,
+            "crystal_maiden_frostbite": 2
+          },
+          "item_uses": {
+            "ward_dispenser": 3
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 987,
+          "healing": 63,
+          "gold_delta": 87,
+          "xp_delta": 43,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 2,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "blood_grenade": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 61,
+          "gold_delta": 516,
+          "xp_delta": 499,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1167,
+          "healing": 627,
+          "gold_delta": 597,
+          "xp_delta": 736,
+          "killed": {
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 2
+          },
+          "item_uses": {
+            "dagon": 1,
+            "tango": 1,
+            "bottle": 2
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1428,
+          "healing": 136,
+          "gold_delta": 612,
+          "xp_delta": 1148,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "diffusal_blade": 2,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 734,
+          "healing": 294,
+          "gold_delta": 352,
+          "xp_delta": 487,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1044,
+          "healing": 163,
+          "gold_delta": 307,
+          "xp_delta": 636,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1
+          },
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 305,
+          "healing": 156,
+          "gold_delta": 398,
+          "xp_delta": 818,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "furion_gold_bag": 1,
+            "ward_dispenser": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 909,
+      "end": 952,
+      "last_death": 937,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1009,
+          "healing": 1068,
+          "gold_delta": 732,
+          "xp_delta": 1188,
+          "killed": {},
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 1,
+            "slark_dark_pact": 3
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "tpscroll": 1,
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 642,
+          "healing": 77,
+          "gold_delta": 798,
+          "xp_delta": 1194,
+          "killed": {
+            "npc_dota_hero_nyx_assassin": 1,
+            "npc_dota_hero_skeleton_king": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 2,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "foragers_health": 1,
+            "blood_grenade": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1319,
+          "healing": 32,
+          "gold_delta": 172,
+          "xp_delta": 393,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 2,
+            "crystal_maiden_frostbite": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 774,
+          "healing": 397,
+          "gold_delta": 572,
+          "xp_delta": 970,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_empower": 2,
+            "magnataur_shockwave": 2,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "pogo_stick": 2,
+            "mask_of_madness": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2393,
+          "healing": 142,
+          "gold_delta": 545,
+          "xp_delta": 1248,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1036,
+          "healing": 135,
+          "gold_delta": -158,
+          "xp_delta": 52,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 1,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {
+            "dagon_2": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 198,
+          "gold_delta": 191,
+          "xp_delta": 418,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_spirit_lance": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 473,
+          "healing": 316,
+          "gold_delta": -102,
+          "xp_delta": 52,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "phase_boots": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1529,
+          "healing": 397,
+          "gold_delta": 307,
+          "xp_delta": 915,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1
+          },
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1142,
+          "healing": 0,
+          "gold_delta": -28,
+          "xp_delta": 14,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {}
+        }
+      ]
+    },
+    {
+      "start": 1031,
+      "end": 1078,
+      "last_death": 1063,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 70,
+          "healing": 403,
+          "gold_delta": 337,
+          "xp_delta": 490,
+          "killed": {},
+          "ability_uses": {
+            "slark_dark_pact": 1
+          },
+          "item_uses": {
+            "power_treads": 6,
+            "madstone_bundle": 2
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1416,
+          "healing": 474,
+          "gold_delta": 148,
+          "xp_delta": 1599,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 3,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {
+            "famango": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 444,
+          "xp_delta": 532,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_crystal_nova": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 796,
+          "gold_delta": 305,
+          "xp_delta": 358,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_empower": 1
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "madstone_bundle": 3,
+            "mask_of_madness": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1407,
+          "healing": 0,
+          "gold_delta": 512,
+          "xp_delta": 170,
+          "killed": {
+            "npc_dota_hero_phantom_lancer": 1
+          },
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_take_aim": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 324,
+          "healing": 0,
+          "gold_delta": 491,
+          "xp_delta": 613,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_impale": 1,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "dagon_2": 1,
+            "bottle": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2235,
+          "healing": 322,
+          "gold_delta": 334,
+          "xp_delta": 756,
+          "killed": {
+            "npc_dota_hero_sniper": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "diffusal_blade": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 174,
+          "gold_delta": 355,
+          "xp_delta": 719,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 2,
+            "phase_boots": 4
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1322,
+          "healing": 344,
+          "gold_delta": 558,
+          "xp_delta": 839,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "tpscroll": 1,
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 282,
+          "healing": 838,
+          "gold_delta": 364,
+          "xp_delta": 1581,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "ward_sentry": 1,
+            "tpscroll": 1,
+            "foragers_health": 3,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1132,
+      "end": 1168,
+      "last_death": 1153,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1452,
+          "healing": 273,
+          "gold_delta": -102,
+          "xp_delta": 20,
+          "killed": {},
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 2,
+            "slark_dark_pact": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 367,
+          "healing": 0,
+          "gold_delta": -98,
+          "xp_delta": 219,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "smoke_of_deceit": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1194,
+          "healing": 31,
+          "gold_delta": 187,
+          "xp_delta": 1102,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 156,
+          "xp_delta": 320,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 858,
+          "healing": 50,
+          "gold_delta": 380,
+          "xp_delta": 222,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_assassinate": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1320,
+          "healing": 184,
+          "gold_delta": 263,
+          "xp_delta": 986,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "ability_lamp_use": 1,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_vendetta": 1,
+            "nyx_assassin_impale": 1
+          },
+          "item_uses": {
+            "dagon_3": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 948,
+          "healing": 177,
+          "gold_delta": 349,
+          "xp_delta": 986,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_spirit_lance": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "diffusal_blade": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1123,
+          "healing": 216,
+          "gold_delta": 750,
+          "xp_delta": 994,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1,
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 1,
+            "skeleton_king_bone_guard": 1
+          },
+          "item_uses": {
+            "phase_boots": 4
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 875,
+          "healing": 721,
+          "gold_delta": 85,
+          "xp_delta": 620,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 554,
+          "healing": 633,
+          "gold_delta": 531,
+          "xp_delta": 944,
+          "killed": {
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1,
+            "shadow_shaman_ether_shock": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "foragers_mana": 2,
+            "famango": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1204,
+      "end": 1246,
+      "last_death": 1231,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 660,
+          "healing": 341,
+          "gold_delta": 534,
+          "xp_delta": 850,
+          "killed": {
+            "npc_dota_hero_skeleton_king": 1
+          },
+          "ability_uses": {
+            "slark_pounce": 2,
+            "slark_dark_pact": 4
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 968,
+          "healing": 78,
+          "gold_delta": 545,
+          "xp_delta": 1050,
+          "killed": {
+            "npc_dota_hero_phantom_lancer": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_scatterblast": 2,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "blink": 2,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 466,
+          "healing": 0,
+          "gold_delta": 225,
+          "xp_delta": 1050,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_crystal_nova": 2,
+            "crystal_maiden_frostbite": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1056,
+          "healing": 298,
+          "gold_delta": 463,
+          "xp_delta": 1090,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_empower": 1,
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "blink": 1,
+            "dust": 1,
+            "mask_of_madness": 2
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2290,
+          "healing": 71,
+          "gold_delta": 474,
+          "xp_delta": 1056,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 266,
+          "healing": 635,
+          "gold_delta": 0,
+          "xp_delta": 41,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_impale": 1,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 435,
+          "healing": 385,
+          "gold_delta": -226,
+          "xp_delta": 14,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_spirit_lance": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 922,
+          "healing": 670,
+          "gold_delta": -123,
+          "xp_delta": 71,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 962,
+          "healing": 358,
+          "gold_delta": 729,
+          "xp_delta": 1004,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 417,
+          "gold_delta": -120,
+          "xp_delta": 14,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "smoke_of_deceit": 1,
+            "ward_dispenser": 2,
+            "blink": 1,
+            "flask": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1327,
+      "end": 1370,
+      "last_death": 1355,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1094,
+          "healing": 1918,
+          "gold_delta": 763,
+          "xp_delta": 1546,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 2,
+            "slark_dark_pact": 4
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 783,
+          "healing": 0,
+          "gold_delta": -10,
+          "xp_delta": 456,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1726,
+          "healing": 59,
+          "gold_delta": 777,
+          "xp_delta": 1489,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 1
+          },
+          "item_uses": {
+            "enchanted_mango": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 305,
+          "healing": 118,
+          "gold_delta": -125,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1058,
+          "healing": 339,
+          "gold_delta": -213,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 1,
+            "sniper_assassinate": 1,
+            "sniper_concussive_grenade": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1652,
+          "healing": 532,
+          "gold_delta": 972,
+          "xp_delta": 2831,
+          "killed": {
+            "npc_dota_hero_sniper": 1,
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_jolt": 3,
+            "nyx_assassin_impale": 1,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "famango": 1,
+            "dagon_3": 1,
+            "bottle": 3
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 0,
+          "xp_delta": 85,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 736,
+          "healing": 886,
+          "gold_delta": 790,
+          "xp_delta": 1077,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "phase_boots": 4,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1716,
+          "healing": 572,
+          "gold_delta": 52,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 1
+          },
+          "item_uses": {
+            "magic_stick": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1248,
+          "healing": 387,
+          "gold_delta": 265,
+          "xp_delta": 1622,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "blink": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1495,
+      "end": 1546,
+      "last_death": 1531,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2336,
+          "healing": 1063,
+          "gold_delta": 24,
+          "xp_delta": 1402,
+          "killed": {},
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 3,
+            "slark_dark_pact": 4
+          },
+          "item_uses": {
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1998,
+          "healing": 719,
+          "gold_delta": 844,
+          "xp_delta": 1570,
+          "killed": {
+            "npc_dota_hero_pudge": 1,
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 3,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "smoke_of_deceit": 1,
+            "blink": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1910,
+          "healing": 8,
+          "gold_delta": 280,
+          "xp_delta": 1428,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 2,
+            "crystal_maiden_frostbite": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "arcane_boots": 1,
+            "clarity": 1,
+            "dust": 1,
+            "glimmer_cape": 2
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 513,
+          "healing": 53,
+          "gold_delta": -152,
+          "xp_delta": 356,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_empower": 2,
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3914,
+          "healing": 0,
+          "gold_delta": 599,
+          "xp_delta": 1457,
+          "killed": {
+            "npc_dota_hero_phantom_lancer": 1
+          },
+          "ability_uses": {
+            "sniper_shrapnel": 3,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 3,
+            "sniper_concussive_grenade": 1
+          },
+          "item_uses": {
+            "invis_sword": 2
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3052,
+          "healing": 1422,
+          "gold_delta": 285,
+          "xp_delta": 1870,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 3,
+            "nyx_assassin_jolt": 3,
+            "nyx_assassin_vendetta": 1,
+            "nyx_assassin_impale": 3
+          },
+          "item_uses": {
+            "dagon_5": 2,
+            "bottle": 4
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1169,
+          "healing": 423,
+          "gold_delta": 141,
+          "xp_delta": 626,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 2,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "diffusal_blade": 1,
+            "manta": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1214,
+          "healing": 698,
+          "gold_delta": 768,
+          "xp_delta": 1870,
+          "killed": {
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 2
+          },
+          "item_uses": {
+            "phase_boots": 5,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 372,
+          "gold_delta": -149,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "pudge_flesh_heap": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2555,
+          "healing": 347,
+          "gold_delta": 469,
+          "xp_delta": 630,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1,
+            "shadow_shaman_ether_shock": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "clarity": 1,
+            "smoke_of_deceit": 1,
+            "blink": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1797,
+      "end": 1848,
+      "last_death": 1833,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4269,
+          "healing": 1400,
+          "gold_delta": 1471,
+          "xp_delta": 2294,
+          "killed": {
+            "npc_dota_hero_nyx_assassin": 1,
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 5,
+            "slark_dark_pact": 6
+          },
+          "item_uses": {
+            "power_treads": 1,
+            "diffusal_blade": 2,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3161,
+          "healing": 468,
+          "gold_delta": 768,
+          "xp_delta": 1766,
+          "killed": {
+            "npc_dota_hero_phantom_lancer": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 3,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1619,
+          "healing": 92,
+          "gold_delta": 466,
+          "xp_delta": 2294,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_freezing_field": 1,
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 3
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "dust": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2363,
+          "healing": 918,
+          "gold_delta": 915,
+          "xp_delta": 2385,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_empower": 3,
+            "magnataur_shockwave": 2,
+            "magnataur_skewer": 2
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "black_king_bar": 1,
+            "blink": 2,
+            "mask_of_madness": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2194,
+          "healing": 2,
+          "gold_delta": 708,
+          "xp_delta": 2547,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 1,
+            "sniper_concussive_grenade": 1
+          },
+          "item_uses": {
+            "silver_edge": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 910,
+          "healing": 0,
+          "gold_delta": -282,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1324,
+          "healing": 225,
+          "gold_delta": -339,
+          "xp_delta": 57,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 2,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "diffusal_blade": 1,
+            "manta": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 952,
+          "healing": 715,
+          "gold_delta": 189,
+          "xp_delta": 222,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "phase_boots": 4,
+            "blink": 1,
+            "orchid": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 53,
+          "healing": 606,
+          "gold_delta": -188,
+          "xp_delta": 155,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1776,
+          "healing": 474,
+          "gold_delta": 260,
+          "xp_delta": 155,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "blink": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1884,
+      "end": 1938,
+      "last_death": 1923,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2867,
+          "healing": 2886,
+          "gold_delta": 1049,
+          "xp_delta": 1972,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "slark_depth_shroud": 1,
+            "slark_shadow_dance": 1,
+            "slark_pounce": 3,
+            "slark_dark_pact": 6
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1414,
+          "healing": 685,
+          "gold_delta": 694,
+          "xp_delta": 3795,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_lil_shredder": 2,
+            "snapfire_scatterblast": 3
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "great_famango": 1,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 530,
+          "healing": 364,
+          "gold_delta": -77,
+          "xp_delta": 757,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_crystal_nova": 1,
+            "crystal_maiden_frostbite": 1
+          },
+          "item_uses": {
+            "ward_dispenser": 2,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 416,
+          "healing": 380,
+          "gold_delta": 65,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3346,
+          "healing": 895,
+          "gold_delta": 660,
+          "xp_delta": 1600,
+          "killed": {
+            "npc_dota_hero_nyx_assassin": 1
+          },
+          "ability_uses": {
+            "sniper_take_aim": 1,
+            "sniper_shrapnel": 2,
+            "sniper_assassinate": 3
+          },
+          "item_uses": {
+            "silver_edge": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2141,
+          "healing": 84,
+          "gold_delta": 446,
+          "xp_delta": 1319,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 1
+          },
+          "item_uses": {
+            "dagon_5": 1,
+            "bottle": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2216,
+          "healing": 500,
+          "gold_delta": 279,
+          "xp_delta": 1319,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 2,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "manta": 1,
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1714,
+          "healing": 350,
+          "gold_delta": 804,
+          "xp_delta": 3068,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1
+          },
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1,
+            "skeleton_king_hellfire_blast": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 6,
+            "blink": 3,
+            "orchid": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1480,
+          "healing": 214,
+          "gold_delta": -187,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "great_famango": 1,
+            "blink": 1,
+            "brick": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 486,
+          "healing": 227,
+          "gold_delta": -180,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "ward_dispenser": 2,
+            "blink": 1,
+            "dust": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2017,
+      "end": 2075,
+      "last_death": 2060,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1967,
+          "healing": 568,
+          "gold_delta": 656,
+          "xp_delta": 4050,
+          "killed": {
+            "npc_dota_hero_nyx_assassin": 1
+          },
+          "ability_uses": {
+            "slark_shadow_dance": 1,
+            "slark_pounce": 2,
+            "slark_dark_pact": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "diffusal_blade": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 251,
+          "healing": 0,
+          "gold_delta": 80,
+          "xp_delta": 164,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 294,
+          "xp_delta": 231,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 2,
+            "crystal_maiden_crystal_nova": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "ward_observer": 1,
+            "ward_dispenser": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 902,
+          "healing": 161,
+          "gold_delta": -161,
+          "xp_delta": 164,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1760,
+          "healing": 0,
+          "gold_delta": -95,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 1,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 1,
+            "sniper_concussive_grenade": 1
+          },
+          "item_uses": {
+            "silver_edge": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2747,
+          "healing": 604,
+          "gold_delta": 1020,
+          "xp_delta": 3462,
+          "killed": {
+            "npc_dota_hero_sniper": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 2,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 2,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {
+            "tango": 1,
+            "dagon_5": 1,
+            "bottle": 3,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4607,
+          "healing": 480,
+          "gold_delta": 1214,
+          "xp_delta": 3916,
+          "killed": {},
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 1,
+            "phantom_lancer_spirit_lance": 5
+          },
+          "item_uses": {
+            "diffusal_blade": 2
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 173,
+          "gold_delta": 769,
+          "xp_delta": 926,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_bone_guard": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 5,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3685,
+          "healing": 1350,
+          "gold_delta": 1413,
+          "xp_delta": 3670,
+          "killed": {
+            "npc_dota_hero_snapfire": 1,
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "pudge_dismember": 2,
+            "pudge_meat_hook": 2,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 10
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "magic_stick": 1,
+            "blink": 3,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 619,
+          "healing": 179,
+          "gold_delta": 980,
+          "xp_delta": 3758,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "shadow_shaman_shackles": 2,
+            "shadow_shaman_ether_shock": 2,
+            "shadow_shaman_voodoo": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "ward_observer": 2,
+            "ward_dispenser": 1,
+            "blink": 2,
+            "dust": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2207,
+      "end": 2263,
+      "last_death": 2248,
+      "deaths": 8,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 4388,
+          "healing": 997,
+          "gold_delta": 415,
+          "xp_delta": 3142,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "slark_depth_shroud": 1,
+            "slark_shadow_dance": 1,
+            "slark_pounce": 3,
+            "slark_dark_pact": 3
+          },
+          "item_uses": {
+            "disperser": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2566,
+          "healing": 558,
+          "gold_delta": 294,
+          "xp_delta": 195,
+          "killed": {
+            "npc_dota_hero_skeleton_king": 1
+          },
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 2,
+            "snapfire_lil_shredder": 1,
+            "snapfire_scatterblast": 1,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": -181,
+          "xp_delta": 211,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "ward_observer": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3004,
+          "healing": 335,
+          "gold_delta": 488,
+          "xp_delta": 3218,
+          "killed": {
+            "npc_dota_hero_shadow_shaman": 1
+          },
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_empower": 1,
+            "magnataur_shockwave": 2,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "blink": 1,
+            "mask_of_madness": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1267,
+          "healing": 79,
+          "gold_delta": 155,
+          "xp_delta": 126,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 2,
+            "sniper_assassinate": 1,
+            "sniper_concussive_grenade": 1
+          },
+          "item_uses": {
+            "silver_edge": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2706,
+          "healing": 894,
+          "gold_delta": 1377,
+          "xp_delta": 6153,
+          "killed": {
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 2,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_vendetta": 1,
+            "nyx_assassin_impale": 2
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "dagon_5": 1,
+            "bottle": 4
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 5005,
+          "healing": 1008,
+          "gold_delta": 1567,
+          "xp_delta": 6404,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 2,
+            "phantom_lancer_spirit_lance": 3
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "diffusal_blade": 2
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3661,
+          "healing": 560,
+          "gold_delta": 1220,
+          "xp_delta": 5934,
+          "killed": {
+            "npc_dota_hero_crystal_maiden": 1,
+            "npc_dota_hero_sniper": 1
+          },
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 2,
+            "skeleton_king_bone_guard": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bloodthorn": 1,
+            "phase_boots": 3,
+            "blink": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 145,
+          "healing": 5,
+          "gold_delta": -52,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "pudge_rot": 1
+          },
+          "item_uses": {
+            "blink": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2639,
+          "healing": 468,
+          "gold_delta": 774,
+          "xp_delta": 926,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_mass_serpent_ward": 1
+          },
+          "item_uses": {
+            "smoke_of_deceit": 1,
+            "blink": 1,
+            "dust": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2470,
+      "end": 2505,
+      "last_death": 2490,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 886,
+          "healing": 331,
+          "gold_delta": -291,
+          "xp_delta": 400,
+          "killed": {},
+          "ability_uses": {
+            "slark_depth_shroud": 1,
+            "slark_pounce": 1,
+            "slark_dark_pact": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 1574,
+          "healing": 280,
+          "gold_delta": -312,
+          "xp_delta": 4,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1,
+            "snapfire_scatterblast": 2,
+            "snapfire_mortimer_kisses": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1234,
+          "healing": 374,
+          "gold_delta": -344,
+          "xp_delta": 4,
+          "killed": {},
+          "ability_uses": {
+            "magnataur_reverse_polarity": 1,
+            "magnataur_shockwave": 1,
+            "magnataur_skewer": 1
+          },
+          "item_uses": {
+            "lotus_orb": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2690,
+          "healing": 2124,
+          "gold_delta": 165,
+          "xp_delta": 156,
+          "killed": {},
+          "ability_uses": {
+            "sniper_shrapnel": 1,
+            "sniper_assassinate": 2,
+            "sniper_concussive_grenade": 1
+          },
+          "item_uses": {
+            "silver_edge": 1,
+            "hurricane_pike": 1
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2183,
+          "healing": 507,
+          "gold_delta": 1156,
+          "xp_delta": 2559,
+          "killed": {
+            "npc_dota_hero_slark": 1
+          },
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 2,
+            "nyx_assassin_jolt": 1,
+            "nyx_assassin_impale": 1,
+            "nyx_assassin_vendetta": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "dagon_5": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4290,
+          "healing": 886,
+          "gold_delta": 1069,
+          "xp_delta": 2525,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 3,
+            "phantom_lancer_spirit_lance": 1
+          },
+          "item_uses": {
+            "bloodthorn": 1,
+            "diffusal_blade": 1
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3191,
+          "healing": 1279,
+          "gold_delta": 906,
+          "xp_delta": 2559,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 2
+          },
+          "item_uses": {
+            "bloodthorn": 1,
+            "phase_boots": 3,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2312,
+          "healing": 1014,
+          "gold_delta": 1179,
+          "xp_delta": 2525,
+          "killed": {
+            "npc_dota_hero_magnataur": 1
+          },
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 2,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "lotus_orb": 2
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 978,
+          "healing": 705,
+          "gold_delta": 1189,
+          "xp_delta": 2559,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_voodoo": 2,
+            "shadow_shaman_ether_shock": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "arcane_boots": 1,
+            "blink": 2,
+            "dust": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2500,
+      "end": 2546,
+      "last_death": 2531,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Slark",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Snapfire",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 331,
+          "healing": 272,
+          "gold_delta": 278,
+          "xp_delta": 1906,
+          "killed": {},
+          "ability_uses": {
+            "snapfire_firesnap_cookie": 1
+          },
+          "item_uses": {
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Crystal Maiden",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 55,
+          "healing": 21,
+          "gold_delta": 321,
+          "xp_delta": 2577,
+          "killed": {},
+          "ability_uses": {
+            "crystal_maiden_crystal_clone": 1,
+            "crystal_maiden_crystal_nova": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "force_staff": 2,
+            "glimmer_cape": 2
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Magnus",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Sniper",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 5478,
+          "healing": 3912,
+          "gold_delta": 1771,
+          "xp_delta": 4831,
+          "killed": {
+            "npc_dota_hero_nyx_assassin": 1,
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "sniper_shrapnel": 1,
+            "sniper_take_aim": 1,
+            "sniper_assassinate": 3
+          },
+          "item_uses": {
+            "silver_edge": 2,
+            "hurricane_pike": 2
+          }
+        },
+        {
+          "account_id": 192668939,
+          "personaname": "2pac-istan",
+          "hero": "Nyx Assassin",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 447,
+          "healing": 785,
+          "gold_delta": 412,
+          "xp_delta": 1200,
+          "killed": {},
+          "ability_uses": {
+            "nyx_assassin_spiked_carapace": 1,
+            "nyx_assassin_impale": 1
+          },
+          "item_uses": {
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 124475463,
+          "personaname": "D1L-Duck",
+          "hero": "Phantom Lancer",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3528,
+          "healing": 986,
+          "gold_delta": 960,
+          "xp_delta": 1017,
+          "killed": {
+            "npc_dota_hero_snapfire": 1
+          },
+          "ability_uses": {
+            "phantom_lancer_doppelwalk": 3,
+            "phantom_lancer_spirit_lance": 2
+          },
+          "item_uses": {
+            "bloodthorn": 1,
+            "diffusal_blade": 2
+          }
+        },
+        {
+          "account_id": 153520853,
+          "personaname": "Christmas",
+          "hero": "Wraith King",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1494,
+          "healing": 324,
+          "gold_delta": 840,
+          "xp_delta": 1359,
+          "killed": {},
+          "ability_uses": {
+            "skeleton_king_hellfire_blast": 2,
+            "skeleton_king_bone_guard": 1
+          },
+          "item_uses": {
+            "bloodthorn": 1,
+            "phase_boots": 5,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 148740682,
+          "personaname": "KReal",
+          "hero": "Pudge",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 111,
+          "healing": 650,
+          "gold_delta": 361,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "lotus_orb": 1,
+            "blink": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 147262330,
+          "personaname": "Скрудж",
+          "hero": "Shadow Shaman",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 456,
+          "healing": 675,
+          "gold_delta": 637,
+          "xp_delta": 1387,
+          "killed": {},
+          "ability_uses": {
+            "shadow_shaman_shackles": 1,
+            "shadow_shaman_urnaconda": 1,
+            "shadow_shaman_ether_shock": 1,
+            "shadow_shaman_voodoo": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "blink": 1,
+            "dust": 1
+          }
+        }
+      ]
+    }
+  ],
   "team_analysis_capabilities": {
     "full_lineups": true,
     "all_player_summaries": true,
-    "teamfights_available": false,
-    "objectives_available": false,
+    "teamfights_available": true,
+    "objectives_available": true,
     "picks_bans_available": true
   }
 }
