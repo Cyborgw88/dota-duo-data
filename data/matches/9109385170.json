@@ -7,8 +7,8 @@
   "lobby_type": 7,
   "game_mode": 22,
   "radiant_win": false,
-  "parsed": false,
-  "parse_version": null,
+  "parsed": true,
+  "parse_version": 22,
   "same_team": true,
   "cyborg": {
     "account_id": 206620580,
@@ -27,10 +27,14 @@
     "hero_damage": 10304,
     "tower_damage": 128,
     "hero_healing": 0,
-    "lane": "unknown",
-    "position_guess": 5,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "lane_role": 3,
+    "lane": "off",
+    "is_roaming": false,
+    "wards_observer": 3,
+    "wards_sentry": 6,
+    "position_guess": 4,
+    "position_confidence": "medium",
+    "position_reason": "off lane + lower farm/economy"
   },
   "goddess": {
     "account_id": 160810596,
@@ -49,13 +53,936 @@
     "hero_damage": 31755,
     "tower_damage": 0,
     "hero_healing": 0,
-    "lane": "unknown",
-    "position_guess": 4,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "lane_role": 3,
+    "lane": "off",
+    "is_roaming": false,
+    "position_guess": 3,
+    "position_confidence": "medium",
+    "position_reason": "off lane + higher farm/economy"
   },
-  "objectives": [],
-  "teamfights": [],
+  "objectives": [
+    {
+      "time": -5,
+      "type": "CHAT_MESSAGE_FIRSTBLOOD",
+      "key": "6",
+      "slot": 1,
+      "player_slot": 1,
+      "victim_player_slot": 129
+    },
+    {
+      "time": 738,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 2,
+      "value": 60,
+      "killer": 132
+    },
+    {
+      "time": 815,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower1_mid",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 838,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_kunkka",
+      "key": "npc_dota_goodguys_tower1_bot",
+      "slot": 8,
+      "player_slot": 131
+    },
+    {
+      "time": 963,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower1_top",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 991,
+      "type": "CHAT_MESSAGE_MINIBOSS_KILL",
+      "team": 3,
+      "slot": -1
+    },
+    {
+      "time": 1248,
+      "type": "building_kill",
+      "unit": "npc_dota_goodguys_siege",
+      "key": "npc_dota_badguys_tower1_mid"
+    },
+    {
+      "time": 1281,
+      "type": "building_kill",
+      "unit": "npc_dota_goodguys_siege",
+      "key": "npc_dota_badguys_tower1_top"
+    },
+    {
+      "time": 1285,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower2_mid",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1299,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_weaver",
+      "key": "npc_dota_badguys_tower1_bot",
+      "slot": 0,
+      "player_slot": 0
+    },
+    {
+      "time": 1306,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower3_mid",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1327,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_range_rax_mid",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1466,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower2_top",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1546,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 1548,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1598,
+      "type": "building_kill",
+      "unit": "npc_dota_badguys_siege",
+      "key": "npc_dota_goodguys_tower2_bot"
+    },
+    {
+      "time": 1858,
+      "type": "CHAT_MESSAGE_MINIBOSS_KILL",
+      "team": 3,
+      "slot": 8,
+      "player_slot": 131
+    },
+    {
+      "time": 1962,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_tower3_bot",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1978,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_melee_rax_bot",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 1983,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_range_rax_bot",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2002,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_arc_warden",
+      "key": "npc_dota_goodguys_tower3_top",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2005,
+      "type": "building_kill",
+      "unit": "npc_dota_badguys_siege_upgraded_mega",
+      "key": "npc_dota_goodguys_melee_rax_mid"
+    },
+    {
+      "time": 2031,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_visage",
+      "key": "npc_dota_goodguys_melee_rax_top",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2033,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_melee_upgraded_mega",
+      "key": "npc_dota_goodguys_range_rax_top"
+    },
+    {
+      "time": 2172,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 2173,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2220,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_arc_warden",
+      "key": "npc_dota_goodguys_tower4",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2223,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_ranged_upgraded_mega",
+      "key": "npc_dota_goodguys_tower4"
+    },
+    {
+      "time": 2226,
+      "type": "building_kill",
+      "unit": "dota_unknown",
+      "key": "npc_dota_goodguys_fort"
+    }
+  ],
+  "teamfights": [
+    {
+      "start": 323,
+      "end": 367,
+      "last_death": 352,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 665,
+        "healing": 521,
+        "gold_delta": -29,
+        "xp_delta": 38,
+        "killed": {},
+        "ability_uses": {
+          "pudge_meat_hook": 1,
+          "pudge_rot": 6
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "magic_stick": 1
+        },
+        "deaths_pos": {
+          "83": {
+            "169": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 337,
+        "healing": 351,
+        "gold_delta": 35,
+        "xp_delta": 95,
+        "killed": {},
+        "ability_uses": {
+          "axe_battle_hunger": 2,
+          "axe_berserkers_call": 1
+        },
+        "item_uses": {
+          "phase_boots": 2
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 513,
+      "end": 555,
+      "last_death": 540,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1287,
+        "healing": 174,
+        "gold_delta": 52,
+        "xp_delta": 14,
+        "killed": {},
+        "ability_uses": {
+          "pudge_meat_hook": 1,
+          "pudge_rot": 1
+        },
+        "item_uses": {
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "90": {
+            "171": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 350,
+        "healing": 584,
+        "gold_delta": 137,
+        "xp_delta": 540,
+        "killed": {
+          "npc_dota_hero_arc_warden": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 1,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "phase_boots": 3,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "97": {
+            "153": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 592,
+      "end": 650,
+      "last_death": 635,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 361,
+        "healing": 318,
+        "gold_delta": 12,
+        "xp_delta": 57,
+        "killed": {},
+        "ability_uses": {
+          "pudge_meat_hook": 1,
+          "pudge_rot": 2
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "115": {
+            "120": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1611,
+        "healing": 757,
+        "gold_delta": 401,
+        "xp_delta": 933,
+        "killed": {
+          "npc_dota_hero_undying": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 2,
+          "axe_berserkers_call": 2,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "phase_boots": 5,
+          "magic_wand": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 636,
+      "end": 673,
+      "last_death": 658,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 78,
+        "healing": 57,
+        "gold_delta": 362,
+        "xp_delta": 473,
+        "killed": {},
+        "ability_uses": {
+          "pudge_meat_hook": 1,
+          "pudge_rot": 4
+        },
+        "item_uses": {
+          "tpscroll": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 772,
+        "healing": 477,
+        "gold_delta": -16,
+        "xp_delta": 132,
+        "killed": {},
+        "ability_uses": {
+          "axe_berserkers_call": 1
+        },
+        "item_uses": {
+          "phase_boots": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "142": {
+            "132": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 705,
+      "end": 763,
+      "last_death": 748,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 488,
+        "healing": 1026,
+        "gold_delta": 94,
+        "xp_delta": 318,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 1,
+          "pudge_meat_hook": 1,
+          "pudge_rot": 2
+        },
+        "item_uses": {
+          "ward_sentry": 1,
+          "pogo_stick": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 2844,
+        "healing": 686,
+        "gold_delta": 1459,
+        "xp_delta": 1511,
+        "killed": {
+          "npc_dota_hero_arc_warden": 1,
+          "npc_dota_hero_oracle": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 2,
+          "axe_berserkers_call": 1,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "phase_boots": 4,
+          "blade_mail": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 828,
+      "end": 874,
+      "last_death": 859,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 363,
+        "healing": 440,
+        "gold_delta": 67,
+        "xp_delta": 420,
+        "killed": {},
+        "ability_uses": {
+          "pudge_rot": 3
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "famango": 1,
+          "blood_grenade": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "90": {
+            "126": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1783,
+        "healing": 820,
+        "gold_delta": 566,
+        "xp_delta": 703,
+        "killed": {
+          "npc_dota_hero_oracle": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 2,
+          "axe_berserkers_call": 2,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "phase_boots": 4,
+          "blade_mail": 1,
+          "blink": 2,
+          "magic_wand": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 902,
+      "end": 941,
+      "last_death": 926,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 611,
+        "healing": 57,
+        "gold_delta": 382,
+        "xp_delta": 644,
+        "killed": {},
+        "ability_uses": {
+          "pudge_meat_hook": 1,
+          "pudge_flesh_heap": 1,
+          "pudge_rot": 4
+        },
+        "item_uses": {
+          "pogo_stick": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 2467,
+        "healing": 389,
+        "gold_delta": 58,
+        "xp_delta": 248,
+        "killed": {},
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 2
+        },
+        "item_uses": {
+          "phase_boots": 2,
+          "blade_mail": 1,
+          "blink": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "82": {
+            "171": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1005,
+      "end": 1040,
+      "last_death": 1025,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 576,
+        "healing": 269,
+        "gold_delta": 9,
+        "xp_delta": 23,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 1,
+          "pudge_meat_hook": 1,
+          "pudge_flesh_heap": 1,
+          "pudge_rot": 2
+        },
+        "item_uses": {
+          "pogo_stick": 1
+        },
+        "deaths_pos": {
+          "98": {
+            "144": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1009,
+        "healing": 153,
+        "gold_delta": 83,
+        "xp_delta": 483,
+        "killed": {
+          "npc_dota_hero_kunkka": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 1
+        },
+        "item_uses": {
+          "phase_boots": 1,
+          "blade_mail": 1
+        },
+        "deaths_pos": {
+          "99": {
+            "143": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1090,
+      "end": 1134,
+      "last_death": 1119,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 460,
+        "healing": 367,
+        "gold_delta": -28,
+        "xp_delta": 308,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 1,
+          "pudge_meat_hook": 2,
+          "pudge_flesh_heap": 1,
+          "pudge_rot": 4
+        },
+        "item_uses": {
+          "blink": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "100": {
+            "132": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1181,
+        "healing": 527,
+        "gold_delta": -158,
+        "xp_delta": 308,
+        "killed": {},
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 1,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "phase_boots": 2,
+          "blade_mail": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "96": {
+            "132": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1285,
+      "end": 1333,
+      "last_death": 1318,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 536,
+        "healing": 1220,
+        "gold_delta": 253,
+        "xp_delta": 845,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 2,
+          "pudge_meat_hook": 2,
+          "pudge_flesh_heap": 2,
+          "pudge_rot": 8
+        },
+        "item_uses": {
+          "pogo_stick": 1,
+          "blink": 2,
+          "magic_wand": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 1,
+        "damage": 1805,
+        "healing": 242,
+        "gold_delta": 287,
+        "xp_delta": 661,
+        "killed": {
+          "npc_dota_hero_kunkka": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 2,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "phase_boots": 2,
+          "blade_mail": 2,
+          "blink": 2
+        },
+        "deaths_pos": {
+          "88": {
+            "99": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1318,
+      "end": 1357,
+      "last_death": 1342,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1081,
+        "healing": 1444,
+        "gold_delta": 690,
+        "xp_delta": 2916,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 1,
+          "pudge_meat_hook": 2,
+          "pudge_flesh_heap": 1,
+          "pudge_rot": 7
+        },
+        "item_uses": {
+          "ward_dispenser": 1,
+          "pogo_stick": 1,
+          "blink": 2,
+          "magic_wand": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 1,
+        "damage": 1787,
+        "healing": 365,
+        "gold_delta": 1927,
+        "xp_delta": 2916,
+        "killed": {
+          "npc_dota_hero_visage": 1,
+          "npc_dota_hero_kunkka": 1,
+          "npc_dota_hero_oracle": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 1,
+          "axe_berserkers_call": 1,
+          "axe_culling_blade": 2
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "phase_boots": 3,
+          "blade_mail": 1,
+          "blink": 2
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1616,
+      "end": 1663,
+      "last_death": 1648,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1367,
+        "healing": 1213,
+        "gold_delta": 392,
+        "xp_delta": 1652,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 2,
+          "pudge_meat_hook": 3,
+          "pudge_flesh_heap": 2,
+          "pudge_rot": 15
+        },
+        "item_uses": {
+          "pogo_stick": 2,
+          "blink": 2,
+          "force_staff": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1237,
+        "healing": 1016,
+        "gold_delta": 612,
+        "xp_delta": 614,
+        "killed": {
+          "npc_dota_hero_undying": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 3,
+          "axe_berserkers_call": 3,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "black_king_bar": 1,
+          "phase_boots": 4,
+          "blade_mail": 1,
+          "blink": 2,
+          "magic_wand": 2
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1864,
+      "end": 1924,
+      "last_death": 1909,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 253,
+        "healing": 644,
+        "gold_delta": -210,
+        "xp_delta": 182,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 1,
+          "pudge_meat_hook": 1,
+          "pudge_flesh_heap": 1,
+          "pudge_rot": 4
+        },
+        "item_uses": {
+          "pogo_stick": 1,
+          "blink": 2,
+          "force_staff": 2,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "176": {
+            "95": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 3673,
+        "healing": 427,
+        "gold_delta": 434,
+        "xp_delta": 1485,
+        "killed": {},
+        "ability_uses": {
+          "axe_battle_hunger": 2,
+          "axe_berserkers_call": 2,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "black_king_bar": 1,
+          "phase_boots": 3,
+          "blade_mail": 1,
+          "blink": 1
+        },
+        "deaths_pos": {
+          "179": {
+            "89": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2013,
+      "end": 2078,
+      "last_death": 2063,
+      "deaths": 6,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 1975,
+        "healing": 2557,
+        "gold_delta": 1219,
+        "xp_delta": 4136,
+        "killed": {},
+        "ability_uses": {
+          "pudge_dismember": 3,
+          "pudge_meat_hook": 3,
+          "pudge_flesh_heap": 2,
+          "pudge_rot": 8
+        },
+        "item_uses": {
+          "blink": 3,
+          "force_staff": 2,
+          "magic_wand": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 1,
+        "damage": 4318,
+        "healing": 1069,
+        "gold_delta": 1053,
+        "xp_delta": 2623,
+        "killed": {
+          "npc_dota_hero_arc_warden": 1
+        },
+        "ability_uses": {
+          "axe_battle_hunger": 4,
+          "axe_berserkers_call": 3,
+          "axe_culling_blade": 1
+        },
+        "item_uses": {
+          "black_king_bar": 1,
+          "phase_boots": 5,
+          "blade_mail": 2,
+          "blink": 2
+        },
+        "deaths_pos": {
+          "80": {
+            "99": 1
+          }
+        }
+      }
+    }
+  ],
   "team_context": {
     "duo_team": "Radiant",
     "radiant_win": false,
@@ -78,8 +1005,10 @@
         "hero_damage": 51596,
         "tower_damage": 752,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "stuns": 0,
         "level": 25,
         "item_0": 596,
         "item_1": 168,
@@ -92,8 +1021,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.7352941
       },
       {
         "account_id": 160810596,
@@ -113,8 +1042,10 @@
         "hero_damage": 31755,
         "tower_damage": 0,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 71.89969,
         "level": 20,
         "item_0": 73,
         "item_1": 127,
@@ -127,8 +1058,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 2,
+        "teamfight_participation": 0.7941176
       },
       {
         "account_id": 337386027,
@@ -148,8 +1079,12 @@
         "hero_damage": 13341,
         "tower_damage": 0,
         "hero_healing": 3924,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 12,
+        "wards_sentry": 26,
+        "stuns": 54.89774,
         "level": 18,
         "item_0": 254,
         "item_1": 60,
@@ -162,8 +1097,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 2,
+        "teamfight_participation": 0.5588235
       },
       {
         "account_id": 206620580,
@@ -183,8 +1118,12 @@
         "hero_damage": 10304,
         "tower_damage": 128,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "wards_observer": 3,
+        "wards_sentry": 6,
+        "stuns": 53.165924,
         "level": 20,
         "item_0": 125,
         "item_1": 102,
@@ -197,8 +1136,8 @@
         "backpack_2": 188,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.5
       },
       {
         "account_id": 189018480,
@@ -218,8 +1157,11 @@
         "hero_damage": 25733,
         "tower_damage": 0,
         "hero_healing": 16,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 1,
+        "stuns": 0,
         "level": 22,
         "item_0": 41,
         "item_1": 108,
@@ -232,8 +1174,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.44117647
       }
     ],
     "enemies": [
@@ -255,8 +1197,12 @@
         "hero_damage": 21088,
         "tower_damage": 672,
         "hero_healing": 8640,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "wards_observer": 9,
+        "wards_sentry": 20,
+        "stuns": 0,
         "level": 21,
         "item_0": 40,
         "item_1": 1,
@@ -269,8 +1215,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.75510204
       },
       {
         "account_id": 1675533967,
@@ -290,8 +1236,10 @@
         "hero_damage": 25329,
         "tower_damage": 4131,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "stuns": 0,
         "level": 23,
         "item_0": 48,
         "item_1": 65,
@@ -304,8 +1252,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.36734694
       },
       {
         "account_id": 285198524,
@@ -325,8 +1273,12 @@
         "hero_damage": 13405,
         "tower_damage": 635,
         "hero_healing": 19047,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 4,
+        "wards_sentry": 6,
+        "stuns": 62.00029,
         "level": 19,
         "item_0": 36,
         "item_1": 1955,
@@ -339,8 +1291,8 @@
         "backpack_2": 44,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.79591835
       },
       {
         "account_id": 197612291,
@@ -360,8 +1312,10 @@
         "hero_damage": 30827,
         "tower_damage": 3082,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 53.633724,
         "level": 22,
         "item_0": 50,
         "item_1": 110,
@@ -374,8 +1328,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.6122449
       },
       {
         "account_id": 205562746,
@@ -395,8 +1349,12 @@
         "hero_damage": 37643,
         "tower_damage": 16520,
         "hero_healing": 3334,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 4,
+        "wards_sentry": 2,
+        "stuns": 46.567226,
         "level": 23,
         "item_0": 931,
         "item_1": 40,
@@ -409,8 +1367,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.79591835
       }
     ],
     "radiant_heroes": [
@@ -527,12 +1485,3308 @@
     ],
     "draft_note": "For ranked games picks_bans may be absent; use the final 5v5 hero lineups for composition analysis."
   },
-  "team_teamfights": [],
+  "team_teamfights": [
+    {
+      "start": 323,
+      "end": 367,
+      "last_death": 352,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1471,
+          "healing": 185,
+          "gold_delta": 593,
+          "xp_delta": 498,
+          "killed": {
+            "npc_dota_hero_undying": 1,
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 3
+          },
+          "item_uses": {
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 337,
+          "healing": 351,
+          "gold_delta": 35,
+          "xp_delta": 95,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 1
+          },
+          "item_uses": {
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 279,
+          "healing": 95,
+          "gold_delta": 178,
+          "xp_delta": 555,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "enchanted_mango": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 665,
+          "healing": 521,
+          "gold_delta": -29,
+          "xp_delta": 38,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 6
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 108,
+          "healing": 338,
+          "gold_delta": 235,
+          "xp_delta": 300,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 1,
+            "queenofpain_blink": 1,
+            "queenofpain_shadow_strike": 1
+          },
+          "item_uses": {
+            "bottle": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 244,
+          "healing": 439,
+          "gold_delta": -19,
+          "xp_delta": 28,
+          "killed": {},
+          "ability_uses": {
+            "undying_soul_rip": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_stick": 1,
+            "enchanted_mango": 1,
+            "tango": 1,
+            "blood_grenade": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 373,
+          "healing": 463,
+          "gold_delta": 267,
+          "xp_delta": 418,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 1,
+            "arc_warden_spark_wraith": 1
+          },
+          "item_uses": {
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 532,
+          "healing": 630,
+          "gold_delta": 285,
+          "xp_delta": 418,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 5,
+            "oracle_fortunes_end": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "polliwog_charm": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 518,
+          "healing": 318,
+          "gold_delta": -26,
+          "xp_delta": 28,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 1,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "tango": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 271,
+          "healing": 474,
+          "gold_delta": 255,
+          "xp_delta": 445,
+          "killed": {},
+          "ability_uses": {
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ward_dispenser": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 513,
+      "end": 555,
+      "last_death": 540,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 425,
+          "healing": 271,
+          "gold_delta": -89,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 2,
+            "weaver_time_lapse": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 350,
+          "healing": 584,
+          "gold_delta": 137,
+          "xp_delta": 540,
+          "killed": {
+            "npc_dota_hero_arc_warden": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 624,
+          "healing": 62,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "ward_observer": 1,
+            "ward_dispenser": 2
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1287,
+          "healing": 174,
+          "gold_delta": 52,
+          "xp_delta": 14,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 30,
+          "healing": 6,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_blink": 1
+          },
+          "item_uses": {
+            "pogo_stick": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 244,
+          "healing": 952,
+          "gold_delta": 123,
+          "xp_delta": 246,
+          "killed": {},
+          "ability_uses": {
+            "undying_decay": 1,
+            "undying_soul_rip": 2
+          },
+          "item_uses": {
+            "ward_observer": 1,
+            "clarity": 1,
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 824,
+          "healing": 81,
+          "gold_delta": 201,
+          "xp_delta": 303,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 2,
+            "arc_warden_tempest_double": 1,
+            "arc_warden_spark_wraith": 3
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 360,
+          "healing": 489,
+          "gold_delta": 283,
+          "xp_delta": 246,
+          "killed": {
+            "npc_dota_hero_weaver": 1
+          },
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 3,
+            "oracle_fortunes_end": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "polliwog_charm": 1,
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 547,
+          "healing": 451,
+          "gold_delta": 302,
+          "xp_delta": 323,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 1
+          },
+          "item_uses": {
+            "phase_boots": 3,
+            "tango": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 847,
+          "healing": 132,
+          "gold_delta": 562,
+          "xp_delta": 1154,
+          "killed": {
+            "npc_dota_hero_axe": 1,
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "visage_stone_form_self_cast": 1,
+            "visage_soul_assumption": 3,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "tpscroll": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 592,
+      "end": 650,
+      "last_death": 635,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 647,
+          "healing": 358,
+          "gold_delta": 524,
+          "xp_delta": 578,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 4,
+            "weaver_the_swarm": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1611,
+          "healing": 757,
+          "gold_delta": 401,
+          "xp_delta": 933,
+          "killed": {
+            "npc_dota_hero_undying": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 2,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 5,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 514,
+          "healing": 174,
+          "gold_delta": 439,
+          "xp_delta": 843,
+          "killed": {
+            "npc_dota_hero_visage": 1
+          },
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1,
+            "witch_doctor_death_ward": 1
+          },
+          "item_uses": {
+            "enchanted_mango": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 361,
+          "healing": 318,
+          "gold_delta": 12,
+          "xp_delta": 57,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2501,
+          "healing": 397,
+          "gold_delta": 135,
+          "xp_delta": 659,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 3,
+            "queenofpain_blink": 2,
+            "queenofpain_shadow_strike": 2,
+            "queenofpain_sonic_wave": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bottle": 2
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 929,
+          "healing": 710,
+          "gold_delta": 242,
+          "xp_delta": 172,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "undying_tombstone": 1,
+            "undying_decay": 2,
+            "undying_soul_rip": 3
+          },
+          "item_uses": {
+            "magic_stick": 2,
+            "blood_grenade": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 304,
+          "healing": 216,
+          "gold_delta": 649,
+          "xp_delta": 629,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_tempest_double": 1,
+            "arc_warden_magnetic_field": 1
+          },
+          "item_uses": {
+            "hand_of_midas": 2,
+            "madstone_bundle": 2
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1432,
+          "healing": 1506,
+          "gold_delta": 390,
+          "xp_delta": 1151,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 2,
+            "oracle_purifying_flames": 7,
+            "oracle_fortunes_end": 2
+          },
+          "item_uses": {
+            "arcane_boots": 2,
+            "clarity": 1,
+            "polliwog_charm": 1,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 105,
+          "healing": 587,
+          "gold_delta": 50,
+          "xp_delta": 202,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 1,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 5,
+            "tango": 2
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2328,
+          "healing": 150,
+          "gold_delta": 280,
+          "xp_delta": 561,
+          "killed": {
+            "npc_dota_hero_queenofpain": 1
+          },
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_stone_form_self_cast": 2,
+            "visage_soul_assumption": 2,
+            "visage_grave_chill": 2
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "magic_wand": 2
+          }
+        }
+      ]
+    },
+    {
+      "start": 636,
+      "end": 673,
+      "last_death": 658,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 199,
+          "healing": 235,
+          "gold_delta": 340,
+          "xp_delta": 726,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 2,
+            "weaver_the_swarm": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 772,
+          "healing": 477,
+          "gold_delta": -16,
+          "xp_delta": 132,
+          "killed": {},
+          "ability_uses": {
+            "axe_berserkers_call": 1
+          },
+          "item_uses": {
+            "phase_boots": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 1,
+          "gold_delta": 12,
+          "xp_delta": 41,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 78,
+          "healing": 57,
+          "gold_delta": 362,
+          "xp_delta": 473,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2545,
+          "healing": 639,
+          "gold_delta": 326,
+          "xp_delta": 918,
+          "killed": {
+            "npc_dota_hero_undying": 1
+          },
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 3,
+            "queenofpain_blink": 2,
+            "queenofpain_shadow_strike": 1
+          },
+          "item_uses": {
+            "bottle": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 581,
+          "healing": 431,
+          "gold_delta": 368,
+          "xp_delta": 414,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "undying_flesh_golem": 1,
+            "undying_decay": 1,
+            "undying_soul_rip": 1
+          },
+          "item_uses": {
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1,
+          "healing": 185,
+          "gold_delta": 196,
+          "xp_delta": 317,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_spark_wraith": 1
+          },
+          "item_uses": {
+            "hand_of_midas": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1087,
+          "healing": 1065,
+          "gold_delta": 243,
+          "xp_delta": 1047,
+          "killed": {},
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 4,
+            "oracle_fortunes_end": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "polliwog_charm": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 77,
+          "healing": 483,
+          "gold_delta": 253,
+          "xp_delta": 617,
+          "killed": {
+            "npc_dota_hero_queenofpain": 1
+          },
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 1,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "famango": 1,
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 200,
+          "healing": 462,
+          "gold_delta": 195,
+          "xp_delta": 56,
+          "killed": {},
+          "ability_uses": {
+            "visage_summon_familiars": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 705,
+      "end": 763,
+      "last_death": 748,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1548,
+          "healing": 678,
+          "gold_delta": 842,
+          "xp_delta": 1567,
+          "killed": {
+            "npc_dota_hero_undying": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 8,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2844,
+          "healing": 686,
+          "gold_delta": 1459,
+          "xp_delta": 1511,
+          "killed": {
+            "npc_dota_hero_arc_warden": 1,
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 4,
+            "blade_mail": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 71,
+          "healing": 22,
+          "gold_delta": 291,
+          "xp_delta": 395,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 488,
+          "healing": 1026,
+          "gold_delta": 94,
+          "xp_delta": 318,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "pogo_stick": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1153,
+          "healing": 549,
+          "gold_delta": 152,
+          "xp_delta": 289,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 3,
+            "queenofpain_blink": 1,
+            "queenofpain_shadow_strike": 1
+          },
+          "item_uses": {
+            "bottle": 4,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1469,
+          "healing": 698,
+          "gold_delta": 111,
+          "xp_delta": 298,
+          "killed": {},
+          "ability_uses": {
+            "undying_tombstone": 1,
+            "undying_decay": 3,
+            "undying_soul_rip": 3
+          },
+          "item_uses": {
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1348,
+          "healing": 150,
+          "gold_delta": 141,
+          "xp_delta": 142,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 2,
+            "arc_warden_spark_wraith": 3,
+            "arc_warden_magnetic_field": 3
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "hand_of_midas": 1,
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 410,
+          "healing": 912,
+          "gold_delta": -23,
+          "xp_delta": 70,
+          "killed": {},
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 2,
+            "oracle_fortunes_end": 1
+          },
+          "item_uses": {
+            "ward_dispenser": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 632,
+          "gold_delta": 758,
+          "xp_delta": 714,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "seeds_of_serenity": 1,
+            "tpscroll": 1,
+            "madstone_bundle": 1,
+            "phase_boots": 4
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1188,
+          "healing": 857,
+          "gold_delta": 764,
+          "xp_delta": 1357,
+          "killed": {
+            "npc_dota_hero_queenofpain": 1
+          },
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_stone_form_self_cast": 4,
+            "visage_soul_assumption": 3,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "smoke_of_deceit": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 828,
+      "end": 874,
+      "last_death": 859,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1240,
+          "healing": 734,
+          "gold_delta": 440,
+          "xp_delta": 1070,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 4,
+            "weaver_the_swarm": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1783,
+          "healing": 820,
+          "gold_delta": 566,
+          "xp_delta": 703,
+          "killed": {
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 2,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 4,
+            "blade_mail": 1,
+            "blink": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 128,
+          "healing": 18,
+          "gold_delta": 190,
+          "xp_delta": 1414,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "ward_dispenser": 2
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 363,
+          "healing": 440,
+          "gold_delta": 67,
+          "xp_delta": 420,
+          "killed": {},
+          "ability_uses": {
+            "pudge_rot": 3
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "famango": 1,
+            "blood_grenade": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1878,
+          "healing": 625,
+          "gold_delta": 627,
+          "xp_delta": 1053,
+          "killed": {
+            "npc_dota_hero_undying": 1,
+            "npc_dota_hero_visage": 1
+          },
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 4,
+            "queenofpain_blink": 5,
+            "queenofpain_shadow_strike": 2,
+            "ability_lamp_use": 1
+          },
+          "item_uses": {
+            "bottle": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1674,
+          "healing": 988,
+          "gold_delta": -10,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "undying_tombstone": 1,
+            "undying_decay": 2,
+            "undying_soul_rip": 4
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1,
+          "healing": 229,
+          "gold_delta": 611,
+          "xp_delta": 686,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_tempest_double": 1,
+            "arc_warden_magnetic_field": 2
+          },
+          "item_uses": {
+            "hand_of_midas": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1091,
+          "healing": 1114,
+          "gold_delta": -22,
+          "xp_delta": 105,
+          "killed": {},
+          "ability_uses": {
+            "oracle_fates_edict": 2,
+            "oracle_purifying_flames": 4,
+            "oracle_fortunes_end": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 366,
+          "gold_delta": 622,
+          "xp_delta": 593,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "seeds_of_serenity": 1,
+            "phase_boots": 5
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1511,
+          "healing": 294,
+          "gold_delta": -86,
+          "xp_delta": 85,
+          "killed": {},
+          "ability_uses": {
+            "visage_stone_form_self_cast": 8,
+            "visage_soul_assumption": 2,
+            "visage_grave_chill": 2
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 902,
+      "end": 941,
+      "last_death": 926,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 220,
+          "gold_delta": 88,
+          "xp_delta": 178,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2467,
+          "healing": 389,
+          "gold_delta": 58,
+          "xp_delta": 248,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 2
+          },
+          "item_uses": {
+            "phase_boots": 2,
+            "blade_mail": 1,
+            "blink": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1806,
+          "healing": 0,
+          "gold_delta": 226,
+          "xp_delta": 475,
+          "killed": {
+            "npc_dota_hero_arc_warden": 1
+          },
+          "ability_uses": {
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1,
+            "witch_doctor_death_ward": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 611,
+          "healing": 57,
+          "gold_delta": 382,
+          "xp_delta": 644,
+          "killed": {},
+          "ability_uses": {
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "pogo_stick": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1219,
+          "healing": 347,
+          "gold_delta": -41,
+          "xp_delta": 475,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 1,
+            "queenofpain_blink": 1,
+            "queenofpain_shadow_strike": 1,
+            "ability_lamp_use": 1,
+            "queenofpain_sonic_wave": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bottle": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 985,
+          "healing": 1939,
+          "gold_delta": 409,
+          "xp_delta": 1286,
+          "killed": {},
+          "ability_uses": {
+            "undying_tombstone": 1,
+            "undying_decay": 2,
+            "undying_soul_rip": 4
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1617,
+          "healing": 482,
+          "gold_delta": 412,
+          "xp_delta": 614,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 2,
+            "arc_warden_tempest_double": 1,
+            "arc_warden_spark_wraith": 5,
+            "arc_warden_magnetic_field": 1
+          },
+          "item_uses": {
+            "hand_of_midas": 1,
+            "famango": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 319,
+          "healing": 1561,
+          "gold_delta": 116,
+          "xp_delta": 393,
+          "killed": {},
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 4
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1763,
+          "healing": 577,
+          "gold_delta": 563,
+          "xp_delta": 1185,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "kunkka_torrent": 1,
+            "kunkka_x_marks_the_spot": 1,
+            "kunkka_ghostship": 1
+          },
+          "item_uses": {
+            "seeds_of_serenity": 1,
+            "tpscroll": 1,
+            "phase_boots": 2,
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 778,
+          "healing": 205,
+          "gold_delta": 634,
+          "xp_delta": 786,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1,
+            "npc_dota_hero_queenofpain": 1
+          },
+          "ability_uses": {
+            "visage_summon_familiars": 1,
+            "visage_stone_form_self_cast": 1,
+            "visage_soul_assumption": 1,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "kobold_cup": 1,
+            "ward_dispenser": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1005,
+      "end": 1040,
+      "last_death": 1025,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 368,
+          "gold_delta": 565,
+          "xp_delta": 807,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 4
+          },
+          "item_uses": {
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1009,
+          "healing": 153,
+          "gold_delta": 83,
+          "xp_delta": 483,
+          "killed": {
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1
+          },
+          "item_uses": {
+            "phase_boots": 1,
+            "blade_mail": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1154,
+          "healing": 26,
+          "gold_delta": 194,
+          "xp_delta": 687,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 1,
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1,
+            "witch_doctor_death_ward": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 576,
+          "healing": 269,
+          "gold_delta": 9,
+          "xp_delta": 23,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 2
+          },
+          "item_uses": {
+            "pogo_stick": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 810,
+          "healing": 411,
+          "gold_delta": 134,
+          "xp_delta": 483,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 2,
+            "queenofpain_blink": 4,
+            "queenofpain_shadow_strike": 1
+          },
+          "item_uses": {
+            "bottle": 2
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2108,
+          "healing": 599,
+          "gold_delta": 311,
+          "xp_delta": 1125,
+          "killed": {},
+          "ability_uses": {
+            "undying_bite": 1,
+            "undying_tombstone": 1,
+            "undying_flesh_golem": 1,
+            "undying_decay": 1,
+            "undying_soul_rip": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "ward_sentry": 1,
+            "magic_stick": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1,
+          "healing": 53,
+          "gold_delta": 266,
+          "xp_delta": 193,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_spark_wraith": 1,
+            "ability_lamp_use": 1,
+            "arc_warden_magnetic_field": 1
+          },
+          "item_uses": {
+            "hand_of_midas": 1,
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 586,
+          "healing": 788,
+          "gold_delta": 721,
+          "xp_delta": 1161,
+          "killed": {
+            "npc_dota_hero_axe": 1,
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 3,
+            "oracle_fortunes_end": 1,
+            "ability_lamp_use": 1
+          },
+          "item_uses": {
+            "ward_dispenser": 3,
+            "mekansm": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1683,
+          "healing": 125,
+          "gold_delta": 403,
+          "xp_delta": 286,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "kunkka_torrent": 1,
+            "kunkka_ghostship": 1
+          },
+          "item_uses": {
+            "phase_boots": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 972,
+          "healing": 740,
+          "gold_delta": 469,
+          "xp_delta": 1138,
+          "killed": {},
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_stone_form_self_cast": 2,
+            "visage_soul_assumption": 2,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "madstone_bundle": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1090,
+      "end": 1134,
+      "last_death": 1119,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2860,
+          "healing": 305,
+          "gold_delta": -121,
+          "xp_delta": 271,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 4,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1181,
+          "healing": 527,
+          "gold_delta": -158,
+          "xp_delta": 308,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 2,
+            "blade_mail": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 209,
+          "healing": 627,
+          "gold_delta": -9,
+          "xp_delta": 271,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 2,
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 460,
+          "healing": 367,
+          "gold_delta": -28,
+          "xp_delta": 308,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 2,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "blink": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1494,
+          "healing": 602,
+          "gold_delta": 426,
+          "xp_delta": 766,
+          "killed": {
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 3,
+            "queenofpain_blink": 3,
+            "queenofpain_shadow_strike": 1,
+            "queenofpain_sonic_wave": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2712,
+          "healing": 221,
+          "gold_delta": 549,
+          "xp_delta": 1870,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "undying_bite": 2,
+            "undying_tombstone": 1,
+            "undying_decay": 3,
+            "undying_soul_rip": 4
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "madstone_bundle": 1,
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 196,
+          "healing": 516,
+          "gold_delta": 394,
+          "xp_delta": 499,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 1,
+            "arc_warden_tempest_double": 1,
+            "arc_warden_magnetic_field": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "hand_of_midas": 1,
+            "madstone_bundle": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 415,
+          "healing": 1562,
+          "gold_delta": 147,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_purifying_flames": 2,
+            "oracle_fortunes_end": 1
+          },
+          "item_uses": {
+            "mekansm": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4295,
+          "healing": 346,
+          "gold_delta": 687,
+          "xp_delta": 1927,
+          "killed": {
+            "npc_dota_hero_axe": 1,
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "kunkka_torrent": 2,
+            "kunkka_ghostship": 1,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "seeds_of_serenity": 1,
+            "phase_boots": 3
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1772,
+          "healing": 1444,
+          "gold_delta": 721,
+          "xp_delta": 1880,
+          "killed": {
+            "npc_dota_hero_weaver": 1
+          },
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_stone_form_self_cast": 5,
+            "visage_soul_assumption": 2,
+            "visage_gravekeepers_cloak": 1,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "ancient_janggo": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1285,
+      "end": 1333,
+      "last_death": 1318,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 4429,
+          "healing": 758,
+          "gold_delta": 602,
+          "xp_delta": 1088,
+          "killed": {},
+          "ability_uses": {
+            "weaver_shukuchi": 5,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 1805,
+          "healing": 242,
+          "gold_delta": 287,
+          "xp_delta": 661,
+          "killed": {
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 2,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 2,
+            "blade_mail": 2,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 2,
+          "buybacks": 1,
+          "damage": 823,
+          "healing": 217,
+          "gold_delta": 51,
+          "xp_delta": 16,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 1,
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 536,
+          "healing": 1220,
+          "gold_delta": 253,
+          "xp_delta": 845,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 2,
+            "pudge_meat_hook": 2,
+            "pudge_flesh_heap": 2,
+            "pudge_rot": 8
+          },
+          "item_uses": {
+            "pogo_stick": 1,
+            "blink": 2,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2267,
+          "healing": 1436,
+          "gold_delta": 396,
+          "xp_delta": 869,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 4,
+            "queenofpain_blink": 2,
+            "queenofpain_shadow_strike": 1,
+            "queenofpain_sonic_wave": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bottle": 2
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2179,
+          "healing": 1326,
+          "gold_delta": 836,
+          "xp_delta": 1832,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "undying_bite": 2,
+            "undying_tombstone": 1,
+            "undying_flesh_golem": 1,
+            "undying_decay": 3,
+            "undying_soul_rip": 4
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "magic_stick": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1070,
+          "healing": 254,
+          "gold_delta": 359,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 1,
+            "arc_warden_tempest_double": 1,
+            "arc_warden_spark_wraith": 2,
+            "arc_warden_magnetic_field": 1
+          },
+          "item_uses": {
+            "tpscroll": 2
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 559,
+          "healing": 2816,
+          "gold_delta": 1038,
+          "xp_delta": 1352,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1,
+            "npc_dota_hero_weaver": 1
+          },
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 2,
+            "oracle_purifying_flames": 5,
+            "oracle_fortunes_end": 2
+          },
+          "item_uses": {
+            "guardian_greaves": 1,
+            "ward_observer": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 4526,
+          "healing": 852,
+          "gold_delta": 433,
+          "xp_delta": 1832,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 2,
+            "kunkka_x_marks_the_spot": 2,
+            "kunkka_ghostship": 1
+          },
+          "item_uses": {
+            "phase_boots": 4
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2848,
+          "healing": 928,
+          "gold_delta": 1222,
+          "xp_delta": 1813,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "visage_stone_form_self_cast": 2,
+            "visage_soul_assumption": 3,
+            "visage_gravekeepers_cloak": 1,
+            "visage_grave_chill": 3
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "orchid": 2,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1318,
+      "end": 1357,
+      "last_death": 1342,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4329,
+          "healing": 467,
+          "gold_delta": 1409,
+          "xp_delta": 2832,
+          "killed": {
+            "npc_dota_hero_undying": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 5,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 1,
+          "damage": 1787,
+          "healing": 365,
+          "gold_delta": 1927,
+          "xp_delta": 2916,
+          "killed": {
+            "npc_dota_hero_visage": 1,
+            "npc_dota_hero_kunkka": 1,
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 3,
+            "blade_mail": 1,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 632,
+          "healing": 103,
+          "gold_delta": 159,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {}
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1081,
+          "healing": 1444,
+          "gold_delta": 690,
+          "xp_delta": 2916,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 2,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 7
+          },
+          "item_uses": {
+            "ward_dispenser": 1,
+            "pogo_stick": 1,
+            "blink": 2,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1506,
+          "healing": 689,
+          "gold_delta": 557,
+          "xp_delta": 2295,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 4,
+            "queenofpain_blink": 3,
+            "queenofpain_shadow_strike": 2
+          },
+          "item_uses": {
+            "bottle": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1516,
+          "healing": 1275,
+          "gold_delta": 170,
+          "xp_delta": 535,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "undying_bite": 1,
+            "undying_decay": 2,
+            "ability_lamp_use": 1,
+            "undying_soul_rip": 3
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_stick": 2,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 650,
+          "healing": 17,
+          "gold_delta": 563,
+          "xp_delta": 455,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_spark_wraith": 1,
+            "arc_warden_magnetic_field": 1
+          },
+          "item_uses": {
+            "hand_of_midas": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 1865,
+          "gold_delta": -45,
+          "xp_delta": 83,
+          "killed": {},
+          "ability_uses": {
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 1
+          },
+          "item_uses": {
+            "guardian_greaves": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1050,
+          "healing": 35,
+          "gold_delta": -70,
+          "xp_delta": 535,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2520,
+          "healing": 531,
+          "gold_delta": -52,
+          "xp_delta": 535,
+          "killed": {},
+          "ability_uses": {
+            "visage_soul_assumption": 1,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "orchid": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1616,
+      "end": 1663,
+      "last_death": 1648,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 6800,
+          "healing": 2563,
+          "gold_delta": 717,
+          "xp_delta": 1549,
+          "killed": {
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 6,
+            "weaver_the_swarm": 2
+          },
+          "item_uses": {
+            "satanic": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1237,
+          "healing": 1016,
+          "gold_delta": 612,
+          "xp_delta": 614,
+          "killed": {
+            "npc_dota_hero_undying": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 3,
+            "axe_berserkers_call": 3,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 4,
+            "blade_mail": 1,
+            "blink": 2,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 564,
+          "healing": 384,
+          "gold_delta": 190,
+          "xp_delta": 580,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 1,
+            "witch_doctor_paralyzing_cask": 1,
+            "witch_doctor_maledict": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1367,
+          "healing": 1213,
+          "gold_delta": 392,
+          "xp_delta": 1652,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 2,
+            "pudge_meat_hook": 3,
+            "pudge_flesh_heap": 2,
+            "pudge_rot": 15
+          },
+          "item_uses": {
+            "pogo_stick": 2,
+            "blink": 2,
+            "force_staff": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1682,
+          "healing": 1380,
+          "gold_delta": 153,
+          "xp_delta": 702,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 4,
+            "queenofpain_blink": 2,
+            "queenofpain_shadow_strike": 3
+          },
+          "item_uses": {
+            "bottle": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 551,
+          "healing": 491,
+          "gold_delta": -138,
+          "xp_delta": 23,
+          "killed": {},
+          "ability_uses": {
+            "undying_bite": 1,
+            "undying_soul_rip": 1
+          },
+          "item_uses": {
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 66,
+          "gold_delta": 410,
+          "xp_delta": 114,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_tempest_double": 1
+          },
+          "item_uses": {
+            "tpscroll": 2,
+            "hand_of_midas": 2
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 870,
+          "healing": 2217,
+          "gold_delta": -109,
+          "xp_delta": 125,
+          "killed": {},
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 2,
+            "oracle_purifying_flames": 4,
+            "oracle_fortunes_end": 3
+          },
+          "item_uses": {
+            "guardian_greaves": 1,
+            "tpscroll": 1,
+            "force_staff": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 5309,
+          "healing": 2127,
+          "gold_delta": 600,
+          "xp_delta": 1153,
+          "killed": {
+            "npc_dota_hero_witch_doctor": 1
+          },
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 1,
+            "kunkka_x_marks_the_spot": 1,
+            "kunkka_ghostship": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 3,
+            "pipe": 1,
+            "brick": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3601,
+          "healing": 705,
+          "gold_delta": 237,
+          "xp_delta": 923,
+          "killed": {},
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_stone_form_self_cast": 2,
+            "visage_soul_assumption": 3,
+            "visage_gravekeepers_cloak": 1,
+            "visage_grave_chill": 2
+          },
+          "item_uses": {
+            "boots_of_bearing": 1,
+            "orchid": 2
+          }
+        }
+      ]
+    },
+    {
+      "start": 1864,
+      "end": 1924,
+      "last_death": 1909,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 5782,
+          "healing": 915,
+          "gold_delta": 135,
+          "xp_delta": 1485,
+          "killed": {
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 6,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 2
+          },
+          "item_uses": {
+            "satanic": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3673,
+          "healing": 427,
+          "gold_delta": 434,
+          "xp_delta": 1485,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 2,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 3,
+            "blade_mail": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1324,
+          "healing": 1870,
+          "gold_delta": 104,
+          "xp_delta": 267,
+          "killed": {},
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 2,
+            "witch_doctor_paralyzing_cask": 2,
+            "witch_doctor_maledict": 2,
+            "witch_doctor_death_ward": 1
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "tpscroll": 1,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 253,
+          "healing": 644,
+          "gold_delta": -210,
+          "xp_delta": 182,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 1,
+            "pudge_meat_hook": 1,
+            "pudge_flesh_heap": 1,
+            "pudge_rot": 4
+          },
+          "item_uses": {
+            "pogo_stick": 1,
+            "blink": 2,
+            "force_staff": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1329,
+          "healing": 338,
+          "gold_delta": -178,
+          "xp_delta": 17,
+          "killed": {},
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 1,
+            "queenofpain_blink": 1,
+            "queenofpain_shadow_strike": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2703,
+          "healing": 1282,
+          "gold_delta": 1088,
+          "xp_delta": 3180,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "undying_bite": 1,
+            "undying_tombstone": 1,
+            "undying_flesh_golem": 1,
+            "undying_decay": 4,
+            "undying_soul_rip": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "tpscroll": 1,
+            "magic_stick": 1,
+            "blink": 3,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3359,
+          "healing": 998,
+          "gold_delta": 1132,
+          "xp_delta": 3565,
+          "killed": {
+            "npc_dota_hero_pudge": 1
+          },
+          "ability_uses": {
+            "arc_warden_flux": 3,
+            "arc_warden_tempest_double": 1,
+            "arc_warden_spark_wraith": 5,
+            "arc_warden_magnetic_field": 2
+          },
+          "item_uses": {
+            "tpscroll": 2,
+            "hand_of_midas": 1,
+            "madstone_bundle": 1,
+            "mjollnir": 1
+          }
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 635,
+          "healing": 1573,
+          "gold_delta": 214,
+          "xp_delta": 1046,
+          "killed": {
+            "npc_dota_hero_queenofpain": 1
+          },
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 3,
+            "oracle_fortunes_end": 3
+          },
+          "item_uses": {
+            "psychic_headband": 1,
+            "force_staff": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4703,
+          "healing": 2252,
+          "gold_delta": 606,
+          "xp_delta": 2422,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_return": 2,
+            "kunkka_torrent": 3,
+            "kunkka_ghostship": 1,
+            "kunkka_x_marks_the_spot": 2,
+            "kunkka_tidal_wave": 1
+          },
+          "item_uses": {
+            "great_famango": 1,
+            "idol_of_screeauk": 1,
+            "phase_boots": 5,
+            "pipe": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4258,
+          "healing": 1836,
+          "gold_delta": 1301,
+          "xp_delta": 4348,
+          "killed": {
+            "npc_dota_hero_weaver": 1
+          },
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_summon_familiars": 1,
+            "visage_stone_form_self_cast": 1,
+            "visage_soul_assumption": 4,
+            "visage_gravekeepers_cloak": 1,
+            "visage_grave_chill": 4
+          },
+          "item_uses": {
+            "orchid": 2
+          }
+        }
+      ]
+    },
+    {
+      "start": 2013,
+      "end": 2078,
+      "last_death": 2063,
+      "deaths": 6,
+      "players": [
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Weaver",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 8989,
+          "healing": 3038,
+          "gold_delta": 2503,
+          "xp_delta": 4230,
+          "killed": {
+            "npc_dota_hero_undying": 1,
+            "npc_dota_hero_oracle": 1
+          },
+          "ability_uses": {
+            "weaver_shukuchi": 8,
+            "weaver_time_lapse": 1,
+            "weaver_the_swarm": 2
+          },
+          "item_uses": {
+            "satanic": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Axe",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 4318,
+          "healing": 1069,
+          "gold_delta": 1053,
+          "xp_delta": 2623,
+          "killed": {
+            "npc_dota_hero_arc_warden": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 4,
+            "axe_berserkers_call": 3,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 5,
+            "blade_mail": 2,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Witch Doctor",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 1,
+          "damage": 562,
+          "healing": 3253,
+          "gold_delta": 1527,
+          "xp_delta": 4129,
+          "killed": {
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "witch_doctor_voodoo_restoration": 1,
+            "witch_doctor_paralyzing_cask": 3,
+            "witch_doctor_maledict": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "glimmer_cape": 2
+          }
+        },
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Pudge",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1975,
+          "healing": 2557,
+          "gold_delta": 1219,
+          "xp_delta": 4136,
+          "killed": {},
+          "ability_uses": {
+            "pudge_dismember": 3,
+            "pudge_meat_hook": 3,
+            "pudge_flesh_heap": 2,
+            "pudge_rot": 8
+          },
+          "item_uses": {
+            "blink": 3,
+            "force_staff": 2,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 189018480,
+          "personaname": "Thief",
+          "hero": "Queen of Pain",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2781,
+          "healing": 1977,
+          "gold_delta": 1828,
+          "xp_delta": 4158,
+          "killed": {
+            "npc_dota_hero_visage": 1
+          },
+          "ability_uses": {
+            "queenofpain_scream_of_pain": 7,
+            "queenofpain_blink": 6,
+            "queenofpain_shadow_strike": 3
+          },
+          "item_uses": {
+            "bottle": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 213666246,
+          "personaname": "Иван Гелион",
+          "hero": "Undying",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2652,
+          "healing": 1516,
+          "gold_delta": 49,
+          "xp_delta": 1618,
+          "killed": {},
+          "ability_uses": {
+            "undying_bite": 2,
+            "undying_tombstone": 1,
+            "undying_flesh_golem": 1,
+            "undying_decay": 2,
+            "undying_soul_rip": 2
+          },
+          "item_uses": {
+            "arcane_boots": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 1675533967,
+          "personaname": "арбузный ебака",
+          "hero": "Arc Warden",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2558,
+          "healing": 225,
+          "gold_delta": -223,
+          "xp_delta": 26,
+          "killed": {},
+          "ability_uses": {
+            "arc_warden_flux": 2,
+            "arc_warden_spark_wraith": 2,
+            "arc_warden_magnetic_field": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 285198524,
+          "personaname": "Stimiq",
+          "hero": "Oracle",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 372,
+          "healing": 2155,
+          "gold_delta": 348,
+          "xp_delta": 1108,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "oracle_false_promise": 1,
+            "oracle_fates_edict": 1,
+            "oracle_purifying_flames": 2,
+            "oracle_fortunes_end": 2
+          },
+          "item_uses": {
+            "guardian_greaves": 1,
+            "force_staff": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 197612291,
+          "personaname": "PANAS0S",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 6635,
+          "healing": 519,
+          "gold_delta": 93,
+          "xp_delta": 1387,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 2,
+            "kunkka_ghostship": 2,
+            "kunkka_tidal_wave": 1
+          },
+          "item_uses": {
+            "refresher": 1,
+            "phase_boots": 3,
+            "pipe": 1,
+            "dust": 1
+          }
+        },
+        {
+          "account_id": 205562746,
+          "personaname": "zаза",
+          "hero": "Visage",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1340,
+          "healing": 1495,
+          "gold_delta": -48,
+          "xp_delta": 26,
+          "killed": {},
+          "ability_uses": {
+            "visage_silent_as_the_grave": 1,
+            "visage_summon_familiars": 1,
+            "visage_soul_assumption": 1,
+            "visage_grave_chill": 1
+          },
+          "item_uses": {
+            "boots_of_bearing": 1,
+            "orchid": 1
+          }
+        }
+      ]
+    }
+  ],
   "team_analysis_capabilities": {
     "full_lineups": true,
     "all_player_summaries": true,
-    "teamfights_available": false,
-    "objectives_available": false,
+    "teamfights_available": true,
+    "objectives_available": true,
     "picks_bans_available": true
   }
 }
