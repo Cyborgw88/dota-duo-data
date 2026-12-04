@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:02:26.879Z",
+  "generated_at": "2026-12-04T14:59:51.110Z",
   "source": "OpenDota",
   "players": {
     "cyborg": 206620580,
@@ -12,9 +12,7 @@
   },
   "count": 30,
   "parsing": {
-    "requested_match_ids": [
-      9116986566
-    ],
+    "requested_match_ids": [],
     "request_limit": 5,
     "wait_ms": 20000
   },
@@ -29,8 +27,8 @@
       "lobby_type": 7,
       "game_mode": 22,
       "radiant_win": false,
-      "parsed": false,
-      "parse_version": null,
+      "parsed": true,
+      "parse_version": 22,
       "same_team": true,
       "cyborg": {
         "account_id": 206620580,
@@ -49,10 +47,14 @@
         "hero_damage": 34713,
         "tower_damage": 3800,
         "hero_healing": 1577,
-        "lane": "unknown",
-        "position_guess": null,
-        "position_confidence": "low",
-        "position_reason": "fallback by farm/economy"
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 2,
+        "wards_sentry": 3,
+        "position_guess": 2,
+        "position_confidence": "high",
+        "position_reason": "lane_role=mid"
       },
       "goddess": {
         "account_id": 160810596,
@@ -71,13 +73,938 @@
         "hero_damage": 16253,
         "tower_damage": 1457,
         "hero_healing": 5649,
-        "lane": "unknown",
-        "position_guess": null,
-        "position_confidence": "low",
-        "position_reason": "fallback by farm/economy"
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 14,
+        "wards_sentry": 25,
+        "position_guess": 5,
+        "position_confidence": "medium",
+        "position_reason": "safe lane + lower farm/economy"
       },
-      "objectives": [],
-      "teamfights": [],
+      "objectives": [
+        {
+          "time": 124,
+          "type": "CHAT_MESSAGE_FIRSTBLOOD",
+          "key": "2",
+          "slot": 7,
+          "player_slot": 130,
+          "victim_player_slot": 2
+        },
+        {
+          "time": 746,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kunkka",
+          "key": "npc_dota_goodguys_tower1_bot",
+          "slot": 8,
+          "player_slot": 131
+        },
+        {
+          "time": 822,
+          "type": "CHAT_MESSAGE_COURIER_LOST",
+          "team": 2,
+          "value": 60,
+          "killer": 128
+        },
+        {
+          "time": 970,
+          "type": "building_kill",
+          "unit": "npc_dota_creep_badguys_ranged",
+          "key": "npc_dota_goodguys_tower1_mid"
+        },
+        {
+          "time": 1057,
+          "type": "building_kill",
+          "unit": "npc_dota_creep_goodguys_melee",
+          "key": "npc_dota_badguys_tower1_top"
+        },
+        {
+          "time": 1188,
+          "type": "CHAT_MESSAGE_COURIER_LOST",
+          "team": 2,
+          "value": 80,
+          "killer": 128
+        },
+        {
+          "time": 1225,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kez",
+          "key": "npc_dota_goodguys_tower1_top",
+          "slot": 9,
+          "player_slot": 132
+        },
+        {
+          "time": 1228,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_alchemist",
+          "key": "npc_dota_badguys_tower1_bot",
+          "slot": 4,
+          "player_slot": 4
+        },
+        {
+          "time": 1278,
+          "type": "building_kill",
+          "unit": "npc_dota_goodguys_siege",
+          "key": "npc_dota_badguys_tower1_mid"
+        },
+        {
+          "time": 1680,
+          "type": "CHAT_MESSAGE_ROSHAN_KILL",
+          "team": 3
+        },
+        {
+          "time": 1680,
+          "type": "CHAT_MESSAGE_AEGIS",
+          "slot": 9,
+          "player_slot": 132
+        },
+        {
+          "time": 1731,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_winter_wyvern",
+          "key": "npc_dota_goodguys_tower2_bot",
+          "slot": 7,
+          "player_slot": 130
+        },
+        {
+          "time": 1756,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_huskar",
+          "key": "npc_dota_badguys_tower2_top",
+          "slot": 3,
+          "player_slot": 3
+        },
+        {
+          "time": 1792,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kez",
+          "key": "npc_dota_goodguys_tower3_bot",
+          "slot": 9,
+          "player_slot": 132
+        },
+        {
+          "time": 1855,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_dawnbreaker",
+          "key": "npc_dota_goodguys_range_rax_bot",
+          "slot": 5,
+          "player_slot": 128
+        },
+        {
+          "time": 1970,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_huskar",
+          "key": "npc_dota_badguys_tower2_mid",
+          "slot": 3,
+          "player_slot": 3
+        },
+        {
+          "time": 2229,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kunkka",
+          "key": "npc_dota_goodguys_tower2_mid",
+          "slot": 8,
+          "player_slot": 131
+        },
+        {
+          "time": 2254,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_dawnbreaker",
+          "key": "npc_dota_goodguys_melee_rax_bot",
+          "slot": 5,
+          "player_slot": 128
+        },
+        {
+          "time": 2272,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kez",
+          "key": "npc_dota_goodguys_tower3_mid",
+          "slot": 9,
+          "player_slot": 132
+        },
+        {
+          "time": 2310,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_dawnbreaker",
+          "key": "npc_dota_goodguys_range_rax_mid",
+          "slot": 5,
+          "player_slot": 128
+        },
+        {
+          "time": 2312,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_dawnbreaker",
+          "key": "npc_dota_goodguys_melee_rax_mid",
+          "slot": 5,
+          "player_slot": 128
+        },
+        {
+          "time": 2484,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_kez",
+          "key": "npc_dota_goodguys_tower2_top",
+          "slot": 9,
+          "player_slot": 132
+        },
+        {
+          "time": 2536,
+          "type": "building_kill",
+          "unit": "npc_dota_hero_dawnbreaker",
+          "key": "npc_dota_goodguys_tower3_top",
+          "slot": 5,
+          "player_slot": 128
+        },
+        {
+          "time": 2539,
+          "type": "building_kill",
+          "unit": "npc_dota_creep_badguys_ranged_upgraded",
+          "key": "npc_dota_goodguys_tower4"
+        },
+        {
+          "time": 2540,
+          "type": "building_kill",
+          "unit": "dota_unknown",
+          "key": "npc_dota_goodguys_fort"
+        }
+      ],
+      "teamfights": [
+        {
+          "start": 109,
+          "end": 153,
+          "last_death": 138,
+          "deaths": 4,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 32,
+            "healing": 251,
+            "gold_delta": 163,
+            "xp_delta": 366,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_torrent": 2
+            },
+            "item_uses": {},
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 641,
+            "healing": 83,
+            "gold_delta": 316,
+            "xp_delta": 154,
+            "killed": {
+              "npc_dota_hero_disruptor": 1
+            },
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_splinter_blast": 2
+            },
+            "item_uses": {
+              "tpscroll": 1,
+              "blood_grenade": 1
+            },
+            "deaths_pos": {
+              "86": {
+                "165": 1
+              }
+            }
+          }
+        },
+        {
+          "start": 212,
+          "end": 267,
+          "last_death": 252,
+          "deaths": 5,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 221,
+            "healing": 379,
+            "gold_delta": 359,
+            "xp_delta": 546,
+            "killed": {},
+            "ability_uses": {},
+            "item_uses": {
+              "ward_sentry": 1,
+              "enchanted_mango": 1,
+              "tango": 1,
+              "magic_wand": 1
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 385,
+            "healing": 288,
+            "gold_delta": 83,
+            "xp_delta": 234,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_splinter_blast": 2
+            },
+            "item_uses": {
+              "enchanted_mango": 1,
+              "tango": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 279,
+          "end": 320,
+          "last_death": 305,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 639,
+            "gold_delta": 51,
+            "xp_delta": 211,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_torrent": 1
+            },
+            "item_uses": {},
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 359,
+            "healing": 352,
+            "gold_delta": 231,
+            "xp_delta": 430,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 1
+            },
+            "item_uses": {
+              "enchanted_mango": 1,
+              "blood_grenade": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 481,
+          "end": 521,
+          "last_death": 506,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 787,
+            "healing": 409,
+            "gold_delta": 724,
+            "xp_delta": 774,
+            "killed": {
+              "npc_dota_hero_rubick": 1,
+              "npc_dota_hero_invoker": 1
+            },
+            "ability_uses": {
+              "kunkka_return": 1,
+              "kunkka_torrent": 1,
+              "kunkka_x_marks_the_spot": 1
+            },
+            "item_uses": {
+              "ward_sentry": 1,
+              "enchanted_mango": 3,
+              "phase_boots": 4,
+              "blood_grenade": 1,
+              "magic_wand": 2
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 38,
+            "gold_delta": 0,
+            "xp_delta": 123,
+            "killed": {},
+            "ability_uses": {},
+            "item_uses": {},
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 565,
+          "end": 600,
+          "last_death": 585,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 645,
+            "healing": 548,
+            "gold_delta": 216,
+            "xp_delta": 248,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_return": 1,
+              "kunkka_torrent": 1,
+              "kunkka_x_marks_the_spot": 1,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "phase_boots": 4
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 2,
+            "gold_delta": 0,
+            "xp_delta": 0,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1
+            },
+            "item_uses": {
+              "tpscroll": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 596,
+          "end": 643,
+          "last_death": 628,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 401,
+            "healing": 29,
+            "gold_delta": 366,
+            "xp_delta": 884,
+            "killed": {
+              "npc_dota_hero_disruptor": 1
+            },
+            "ability_uses": {
+              "kunkka_torrent": 2
+            },
+            "item_uses": {
+              "phase_boots": 5
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 543,
+            "healing": 203,
+            "gold_delta": -43,
+            "xp_delta": 28,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 1,
+              "winter_wyvern_winters_curse": 1
+            },
+            "item_uses": {},
+            "deaths_pos": {
+              "177": {
+                "77": 1
+              }
+            }
+          }
+        },
+        {
+          "start": 778,
+          "end": 830,
+          "last_death": 815,
+          "deaths": 4,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 1741,
+            "healing": 279,
+            "gold_delta": 674,
+            "xp_delta": 1237,
+            "killed": {
+              "npc_dota_hero_invoker": 1
+            },
+            "ability_uses": {
+              "kunkka_return": 1,
+              "kunkka_torrent": 2,
+              "kunkka_x_marks_the_spot": 1,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 3,
+              "smoke_of_deceit": 1,
+              "phase_boots": 5,
+              "blood_grenade": 1,
+              "magic_wand": 1
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 383,
+            "gold_delta": 283,
+            "xp_delta": 504,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 2
+            },
+            "item_uses": {
+              "arcane_boots": 1,
+              "tpscroll": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 943,
+          "end": 1032,
+          "last_death": 1017,
+          "deaths": 12,
+          "cyborg": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 2682,
+            "healing": 144,
+            "gold_delta": 776,
+            "xp_delta": 1375,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_return": 2,
+              "kunkka_torrent": 4,
+              "kunkka_x_marks_the_spot": 2,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 2,
+              "ward_dispenser": 3,
+              "phase_boots": 6,
+              "magic_wand": 1
+            },
+            "deaths_pos": {
+              "96": {
+                "147": 1
+              }
+            }
+          },
+          "goddess": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 1067,
+            "healing": 210,
+            "gold_delta": 515,
+            "xp_delta": 1014,
+            "killed": {
+              "npc_dota_hero_invoker": 1
+            },
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_splinter_blast": 4,
+              "winter_wyvern_winters_curse": 1
+            },
+            "item_uses": {
+              "tpscroll": 1,
+              "dust": 1
+            },
+            "deaths_pos": {
+              "83": {
+                "150": 1
+              }
+            }
+          }
+        },
+        {
+          "start": 1162,
+          "end": 1199,
+          "last_death": 1184,
+          "deaths": 4,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 1404,
+            "healing": 287,
+            "gold_delta": 384,
+            "xp_delta": 1570,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_return": 1,
+              "kunkka_torrent": 1,
+              "kunkka_ghostship": 1,
+              "kunkka_x_marks_the_spot": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 1,
+              "famango": 1,
+              "phase_boots": 4
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 108,
+            "gold_delta": 119,
+            "xp_delta": 248,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 1
+            },
+            "item_uses": {
+              "tpscroll": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 1340,
+          "end": 1384,
+          "last_death": 1369,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 2438,
+            "healing": 84,
+            "gold_delta": 574,
+            "xp_delta": 1601,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_torrent": 2,
+              "kunkka_ghostship": 1,
+              "kunkka_x_marks_the_spot": 1
+            },
+            "item_uses": {
+              "phase_boots": 4
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 455,
+            "healing": 31,
+            "gold_delta": 557,
+            "xp_delta": 1113,
+            "killed": {
+              "npc_dota_hero_alchemist": 1
+            },
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 2,
+              "winter_wyvern_splinter_blast": 3
+            },
+            "item_uses": {
+              "arcane_boots": 1,
+              "ward_dispenser": 1,
+              "dust": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 1497,
+          "end": 1549,
+          "last_death": 1534,
+          "deaths": 5,
+          "cyborg": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 2768,
+            "healing": 1120,
+            "gold_delta": 531,
+            "xp_delta": 2397,
+            "killed": {
+              "npc_dota_hero_alchemist": 1
+            },
+            "ability_uses": {
+              "kunkka_torrent": 1,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "tpscroll": 1,
+              "spirit_vessel": 1,
+              "phase_boots": 3,
+              "magic_wand": 1
+            },
+            "deaths_pos": {
+              "135": {
+                "170": 1
+              }
+            }
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 1506,
+            "healing": 1060,
+            "gold_delta": 348,
+            "xp_delta": 2336,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 2,
+              "winter_wyvern_winters_curse": 1
+            },
+            "item_uses": {
+              "arcane_boots": 1,
+              "tpscroll": 1,
+              "great_famango": 1,
+              "blink": 2
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 1811,
+          "end": 1860,
+          "last_death": 1845,
+          "deaths": 4,
+          "cyborg": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 5936,
+            "healing": 0,
+            "gold_delta": 464,
+            "xp_delta": 1050,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_torrent": 3,
+              "kunkka_x_marks_the_spot": 1,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 2,
+              "shivas_guard": 1,
+              "phase_boots": 3
+            },
+            "deaths_pos": {
+              "97": {
+                "76": 1
+              }
+            }
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 899,
+            "healing": 1475,
+            "gold_delta": 794,
+            "xp_delta": 1908,
+            "killed": {
+              "npc_dota_hero_alchemist": 1
+            },
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 2,
+              "winter_wyvern_cold_embrace": 2,
+              "winter_wyvern_splinter_blast": 2
+            },
+            "item_uses": {
+              "arcane_boots": 1,
+              "famango": 2,
+              "cyclone": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 1875,
+          "end": 1918,
+          "last_death": 1903,
+          "deaths": 4,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 0,
+            "gold_delta": 0,
+            "xp_delta": 0,
+            "killed": {},
+            "ability_uses": {},
+            "item_uses": {},
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 1,
+            "buybacks": 0,
+            "damage": 906,
+            "healing": 0,
+            "gold_delta": -229,
+            "xp_delta": 81,
+            "killed": {},
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 1,
+              "winter_wyvern_splinter_blast": 2
+            },
+            "item_uses": {
+              "cyclone": 1
+            },
+            "deaths_pos": {
+              "103": {
+                "78": 1
+              }
+            }
+          }
+        },
+        {
+          "start": 2326,
+          "end": 2366,
+          "last_death": 2351,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 1746,
+            "healing": 2061,
+            "gold_delta": 490,
+            "xp_delta": 2915,
+            "killed": {},
+            "ability_uses": {
+              "kunkka_torrent": 3,
+              "kunkka_x_marks_the_spot": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 1,
+              "shivas_guard": 1,
+              "phase_boots": 3
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 0,
+            "gold_delta": 0,
+            "xp_delta": 0,
+            "killed": {},
+            "ability_uses": {},
+            "item_uses": {},
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 2376,
+          "end": 2419,
+          "last_death": 2404,
+          "deaths": 3,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 2100,
+            "healing": 1968,
+            "gold_delta": 1280,
+            "xp_delta": 5443,
+            "killed": {
+              "npc_dota_hero_invoker": 1
+            },
+            "ability_uses": {
+              "kunkka_return": 1,
+              "kunkka_torrent": 3,
+              "kunkka_x_marks_the_spot": 1,
+              "kunkka_ghostship": 1
+            },
+            "item_uses": {
+              "spirit_vessel": 2,
+              "black_king_bar": 1,
+              "shivas_guard": 1,
+              "phase_boots": 4
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 0,
+            "buybacks": 0,
+            "damage": 0,
+            "healing": 1,
+            "gold_delta": 0,
+            "xp_delta": 0,
+            "killed": {},
+            "ability_uses": {},
+            "item_uses": {
+              "tpscroll": 1,
+              "blink": 1
+            },
+            "deaths_pos": {}
+          }
+        },
+        {
+          "start": 2477,
+          "end": 2540,
+          "last_death": 2525,
+          "deaths": 9,
+          "cyborg": {
+            "deaths": 0,
+            "buybacks": 1,
+            "damage": 5058,
+            "healing": 1309,
+            "gold_delta": 2436,
+            "xp_delta": 6747,
+            "killed": {
+              "npc_dota_hero_rubick": 1
+            },
+            "ability_uses": {
+              "kunkka_return": 2,
+              "kunkka_torrent": 4,
+              "kunkka_ghostship": 1,
+              "kunkka_x_marks_the_spot": 2
+            },
+            "item_uses": {
+              "tpscroll": 1,
+              "spirit_vessel": 3,
+              "black_king_bar": 1,
+              "shivas_guard": 1
+            },
+            "deaths_pos": {}
+          },
+          "goddess": {
+            "deaths": 1,
+            "buybacks": 1,
+            "damage": 2081,
+            "healing": 1475,
+            "gold_delta": 1407,
+            "xp_delta": 4929,
+            "killed": {
+              "npc_dota_hero_huskar": 1
+            },
+            "ability_uses": {
+              "winter_wyvern_arctic_burn": 2,
+              "winter_wyvern_cold_embrace": 1,
+              "winter_wyvern_splinter_blast": 4,
+              "winter_wyvern_winters_curse": 1
+            },
+            "item_uses": {
+              "arcane_boots": 1,
+              "tpscroll": 1,
+              "ward_dispenser": 1,
+              "blink": 2,
+              "wind_waker": 1,
+              "dust": 1
+            },
+            "deaths_pos": {
+              "89": {
+                "115": 1
+              }
+            }
+          }
+        }
+      ],
       "team_context": {
         "duo_team": "Dire",
         "radiant_win": false,
@@ -100,8 +1027,12 @@
             "hero_damage": 27113,
             "tower_damage": 6697,
             "hero_healing": 5424,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 1,
+            "lane": "safe",
+            "is_roaming": false,
+            "wards_observer": 2,
+            "wards_sentry": 1,
+            "stuns": 22.700163,
             "level": 27,
             "item_0": 226,
             "item_1": 50,
@@ -114,8 +1045,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 1,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.5555556
           },
           {
             "account_id": 102773730,
@@ -135,8 +1066,12 @@
             "hero_damage": 20549,
             "tower_damage": 284,
             "hero_healing": 12525,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 3,
+            "lane": "off",
+            "is_roaming": false,
+            "wards_observer": 1,
+            "wards_sentry": 3,
+            "stuns": 77.1655,
             "level": 23,
             "item_0": 121,
             "item_1": 214,
@@ -149,8 +1084,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 0,
+            "teamfight_participation": 0.6984127
           },
           {
             "account_id": 160810596,
@@ -170,8 +1105,12 @@
             "hero_damage": 16253,
             "tower_damage": 1457,
             "hero_healing": 5649,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 1,
+            "lane": "safe",
+            "is_roaming": false,
+            "wards_observer": 14,
+            "wards_sentry": 25,
+            "stuns": 17.616617,
             "level": 23,
             "item_0": 180,
             "item_1": 0,
@@ -184,8 +1123,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.46031746
           },
           {
             "account_id": 206620580,
@@ -205,8 +1144,12 @@
             "hero_damage": 34713,
             "tower_damage": 3800,
             "hero_healing": 1577,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 2,
+            "lane": "mid",
+            "is_roaming": false,
+            "wards_observer": 2,
+            "wards_sentry": 3,
+            "stuns": 70.69885,
             "level": 27,
             "item_0": 119,
             "item_1": 267,
@@ -219,8 +1162,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.63492066
           },
           {
             "account_id": 147124823,
@@ -240,8 +1183,10 @@
             "hero_damage": 54896,
             "tower_damage": 12777,
             "hero_healing": 0,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 3,
+            "lane": "off",
+            "is_roaming": false,
+            "stuns": 12.433051,
             "level": 27,
             "item_0": 63,
             "item_1": 160,
@@ -254,8 +1199,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 1,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.6666667
           }
         ],
         "enemies": [
@@ -277,8 +1222,11 @@
             "hero_damage": 38148,
             "tower_damage": 1910,
             "hero_healing": 0,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 2,
+            "lane": "mid",
+            "is_roaming": false,
+            "wards_observer": 2,
+            "stuns": 125.3348,
             "level": 20,
             "item_0": 116,
             "item_1": 48,
@@ -291,8 +1239,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.43589744
           },
           {
             "account_id": 239447687,
@@ -312,8 +1260,12 @@
             "hero_damage": 22372,
             "tower_damage": 0,
             "hero_healing": 605,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 1,
+            "lane": "safe",
+            "is_roaming": false,
+            "wards_observer": 9,
+            "wards_sentry": 14,
+            "stuns": 65.76453,
             "level": 20,
             "item_0": 214,
             "item_1": 108,
@@ -326,8 +1278,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 1,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.61538464
           },
           {
             "account_id": 1342130586,
@@ -347,8 +1299,12 @@
             "hero_damage": 19147,
             "tower_damage": 125,
             "hero_healing": 0,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 3,
+            "lane": "off",
+            "is_roaming": false,
+            "wards_observer": 8,
+            "wards_sentry": 17,
+            "stuns": 0,
             "level": 21,
             "item_0": 36,
             "item_1": 218,
@@ -361,8 +1317,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.6666667
           },
           {
             "account_id": 324241707,
@@ -382,8 +1338,10 @@
             "hero_damage": 40248,
             "tower_damage": 4957,
             "hero_healing": 0,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 3,
+            "lane": "off",
+            "is_roaming": false,
+            "stuns": 0,
             "level": 25,
             "item_0": 50,
             "item_1": 151,
@@ -396,8 +1354,8 @@
             "backpack_2": 13,
             "aghanims_scepter": 0,
             "aghanims_shard": 0,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 1,
+            "teamfight_participation": 0.5641026
           },
           {
             "account_id": 351562626,
@@ -417,8 +1375,10 @@
             "hero_damage": 40554,
             "tower_damage": 636,
             "hero_healing": 0,
-            "lane": "unknown",
-            "stuns": null,
+            "lane_role": 1,
+            "lane": "safe",
+            "is_roaming": false,
+            "stuns": 73.16716,
             "level": 28,
             "item_0": 1,
             "item_1": 50,
@@ -431,8 +1391,8 @@
             "backpack_2": 0,
             "aghanims_scepter": 0,
             "aghanims_shard": 1,
-            "buyback_count": null,
-            "teamfight_participation": null
+            "buyback_count": 2,
+            "teamfight_participation": 0.64102566
           }
         ],
         "radiant_heroes": [
@@ -531,12 +1491,3770 @@
         ],
         "draft_note": "For ranked games picks_bans may be absent; use the final 5v5 hero lineups for composition analysis."
       },
-      "team_teamfights": [],
+      "team_teamfights": [
+        {
+          "start": 109,
+          "end": 153,
+          "last_death": 138,
+          "deaths": 4,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 741,
+              "healing": 257,
+              "gold_delta": 199,
+              "xp_delta": 297,
+              "killed": {},
+              "ability_uses": {
+                "invoker_invoke": 1,
+                "invoker_forge_spirit": 2,
+                "invoker_quas": 8,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 24,
+                "invoker_ice_wall": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 173,
+              "gold_delta": 71,
+              "xp_delta": 242,
+              "killed": {},
+              "ability_uses": {
+                "rubick_telekinesis": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "faerie_fire": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 637,
+              "healing": 96,
+              "gold_delta": 217,
+              "xp_delta": 90,
+              "killed": {
+                "npc_dota_hero_winter_wyvern": 1
+              },
+              "ability_uses": {
+                "disruptor_glimpse": 1,
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "tango": 1,
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 999,
+              "healing": 491,
+              "gold_delta": 364,
+              "xp_delta": 675,
+              "killed": {
+                "npc_dota_hero_dawnbreaker": 1
+              },
+              "ability_uses": {},
+              "item_uses": {
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 661,
+              "healing": 461,
+              "gold_delta": 382,
+              "xp_delta": 304,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1
+              },
+              "item_uses": {
+                "madstone_bundle": 1,
+                "tango": 2,
+                "flask": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 345,
+              "healing": 392,
+              "gold_delta": 24,
+              "xp_delta": 211,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_celestial_hammer": 1,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 822,
+              "healing": 125,
+              "gold_delta": -20,
+              "xp_delta": 170,
+              "killed": {},
+              "ability_uses": {
+                "pudge_meat_hook": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 641,
+              "healing": 83,
+              "gold_delta": 316,
+              "xp_delta": 154,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_splinter_blast": 2
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 32,
+              "healing": 251,
+              "gold_delta": 163,
+              "xp_delta": 366,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_torrent": 2
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 430,
+              "healing": 208,
+              "gold_delta": 50,
+              "xp_delta": 217,
+              "killed": {},
+              "ability_uses": {
+                "kez_grappling_claw": 2,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "tango": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 212,
+          "end": 267,
+          "last_death": 252,
+          "deaths": 5,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 562,
+              "healing": 204,
+              "gold_delta": 89,
+              "xp_delta": 186,
+              "killed": {},
+              "ability_uses": {
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 3,
+                "invoker_quas": 17,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 32,
+                "invoker_ice_wall": 1
+              },
+              "item_uses": {
+                "clarity": 1,
+                "bloodslinger": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 618,
+              "healing": 129,
+              "gold_delta": 150,
+              "xp_delta": 116,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "rubick_fade_bolt": 2,
+                "rubick_telekinesis": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 291,
+              "healing": 135,
+              "gold_delta": 59,
+              "xp_delta": 274,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 757,
+              "healing": 404,
+              "gold_delta": 302,
+              "xp_delta": 388,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 584,
+              "healing": 95,
+              "gold_delta": 1,
+              "xp_delta": 116,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1
+              },
+              "item_uses": {
+                "quelling_blade": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 629,
+              "healing": 444,
+              "gold_delta": 213,
+              "xp_delta": 264,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "madstone_bundle": 1,
+                "soul_ring": 1,
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 831,
+              "healing": 245,
+              "gold_delta": 281,
+              "xp_delta": 239,
+              "killed": {},
+              "ability_uses": {
+                "pudge_meat_hook": 2,
+                "pudge_rot": 3
+              },
+              "item_uses": {
+                "ward_sentry": 1,
+                "tpscroll": 1,
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 385,
+              "healing": 288,
+              "gold_delta": 83,
+              "xp_delta": 234,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_splinter_blast": 2
+              },
+              "item_uses": {
+                "enchanted_mango": 1,
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 221,
+              "healing": 379,
+              "gold_delta": 359,
+              "xp_delta": 546,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {
+                "ward_sentry": 1,
+                "enchanted_mango": 1,
+                "tango": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 415,
+              "healing": 305,
+              "gold_delta": 439,
+              "xp_delta": 599,
+              "killed": {
+                "npc_dota_hero_rubick": 1
+              },
+              "ability_uses": {
+                "kez_grappling_claw": 2,
+                "kez_switch_weapons": 2,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "tango": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 279,
+          "end": 320,
+          "last_death": 305,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 407,
+              "healing": 247,
+              "gold_delta": 268,
+              "xp_delta": 426,
+              "killed": {},
+              "ability_uses": {
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 5,
+                "invoker_quas": 18,
+                "invoker_forge_spirit": 1,
+                "invoker_exort": 30
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 581,
+              "healing": 49,
+              "gold_delta": 61,
+              "xp_delta": 257,
+              "killed": {},
+              "ability_uses": {
+                "rubick_telekinesis": 1,
+                "rubick_fade_bolt": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "ward_observer": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 320,
+              "healing": 16,
+              "gold_delta": 75,
+              "xp_delta": 356,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 442,
+              "healing": 376,
+              "gold_delta": 239,
+              "xp_delta": 62,
+              "killed": {
+                "npc_dota_hero_dawnbreaker": 1
+              },
+              "ability_uses": {},
+              "item_uses": {
+                "tpscroll": 1,
+                "famango": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 689,
+              "healing": 184,
+              "gold_delta": 374,
+              "xp_delta": 257,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 2
+              },
+              "item_uses": {
+                "quelling_blade": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 624,
+              "healing": 220,
+              "gold_delta": 224,
+              "xp_delta": 259,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_celestial_hammer": 1,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "soul_ring": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 207,
+              "healing": 200,
+              "gold_delta": 16,
+              "xp_delta": 154,
+              "killed": {},
+              "ability_uses": {
+                "pudge_meat_hook": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "famango": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 359,
+              "healing": 352,
+              "gold_delta": 231,
+              "xp_delta": 430,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 1
+              },
+              "item_uses": {
+                "enchanted_mango": 1,
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 639,
+              "gold_delta": 51,
+              "xp_delta": 211,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_torrent": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 425,
+              "healing": 350,
+              "gold_delta": 204,
+              "xp_delta": 251,
+              "killed": {},
+              "ability_uses": {
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "tango": 1,
+                "branches": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 481,
+          "end": 521,
+          "last_death": 506,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 705,
+              "healing": 142,
+              "gold_delta": 94,
+              "xp_delta": 94,
+              "killed": {},
+              "ability_uses": {
+                "invoker_wex": 2,
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 2,
+                "invoker_quas": 11,
+                "invoker_exort": 10,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "faerie_fire": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1022,
+              "healing": 0,
+              "gold_delta": 21,
+              "xp_delta": 94,
+              "killed": {},
+              "ability_uses": {
+                "rubick_fade_bolt": 2,
+                "rubick_telekinesis": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "blood_grenade": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 249,
+              "healing": 140,
+              "gold_delta": 251,
+              "xp_delta": 544,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "disruptor_glimpse": 1,
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 243,
+              "healing": 416,
+              "gold_delta": 285,
+              "xp_delta": 508,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {
+                "armlet": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 236,
+              "healing": 306,
+              "gold_delta": 508,
+              "xp_delta": 629,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "madstone_bundle": 1,
+                "soul_ring": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 279,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "plus_high_five": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1839,
+              "healing": 191,
+              "gold_delta": 120,
+              "xp_delta": 523,
+              "killed": {},
+              "ability_uses": {
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 4
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 38,
+              "gold_delta": 0,
+              "xp_delta": 123,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 787,
+              "healing": 409,
+              "gold_delta": 724,
+              "xp_delta": 774,
+              "killed": {
+                "npc_dota_hero_rubick": 1,
+                "npc_dota_hero_invoker": 1
+              },
+              "ability_uses": {
+                "kunkka_return": 1,
+                "kunkka_torrent": 1,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "ward_sentry": 1,
+                "enchanted_mango": 3,
+                "phase_boots": 4,
+                "blood_grenade": 1,
+                "magic_wand": 2
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 199,
+              "healing": 0,
+              "gold_delta": 211,
+              "xp_delta": 317,
+              "killed": {},
+              "ability_uses": {
+                "kez_shodo_sai": 1,
+                "kez_grappling_claw": 1,
+                "kez_switch_weapons": 2
+              },
+              "item_uses": {}
+            }
+          ]
+        },
+        {
+          "start": 565,
+          "end": 600,
+          "last_death": 585,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 63,
+              "gold_delta": 249,
+              "xp_delta": 308,
+              "killed": {},
+              "ability_uses": {
+                "invoker_wex": 2,
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 5,
+                "invoker_quas": 14,
+                "invoker_exort": 33
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 721,
+              "healing": 114,
+              "gold_delta": 0,
+              "xp_delta": 162,
+              "killed": {},
+              "ability_uses": {
+                "rubick_fade_bolt": 3,
+                "rubick_telekinesis": 2,
+                "rubick_telekinesis_land": 2
+              },
+              "item_uses": {
+                "ward_dispenser": 2
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 330,
+              "healing": 405,
+              "gold_delta": 169,
+              "xp_delta": 605,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_glimpse": 1,
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 3238,
+              "healing": 1069,
+              "gold_delta": 393,
+              "xp_delta": 472,
+              "killed": {
+                "npc_dota_hero_pudge": 1,
+                "npc_dota_hero_dawnbreaker": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 1
+              },
+              "item_uses": {
+                "armlet": 4,
+                "faerie_fire": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 565,
+              "healing": 633,
+              "gold_delta": 169,
+              "xp_delta": 162,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "kobold_cup": 1,
+                "quelling_blade": 2,
+                "soul_ring": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 457,
+              "healing": 197,
+              "gold_delta": 162,
+              "xp_delta": 162,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_celestial_hammer": 1,
+                "dawnbreaker_solar_guardian": 1
+              },
+              "item_uses": {
+                "soul_ring": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 935,
+              "healing": 388,
+              "gold_delta": 277,
+              "xp_delta": 842,
+              "killed": {
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 3
+              },
+              "item_uses": {
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 2,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 645,
+              "healing": 548,
+              "gold_delta": 216,
+              "xp_delta": 248,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_return": 1,
+                "kunkka_torrent": 1,
+                "kunkka_x_marks_the_spot": 1,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 951,
+              "healing": 428,
+              "gold_delta": 158,
+              "xp_delta": 212,
+              "killed": {},
+              "ability_uses": {
+                "kez_grappling_claw": 2,
+                "kez_raptor_dance": 1,
+                "kez_echo_slash": 3
+              },
+              "item_uses": {
+                "famango": 1,
+                "magic_wand": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 596,
+          "end": 643,
+          "last_death": 628,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 39,
+              "healing": 294,
+              "gold_delta": 350,
+              "xp_delta": 365,
+              "killed": {},
+              "ability_uses": {
+                "invoker_chaos_meteor": 1,
+                "invoker_wex": 6,
+                "invoker_invoke": 3,
+                "invoker_tornado": 1,
+                "invoker_quas": 9,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 33
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "meteor_hammer": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 574,
+              "healing": 284,
+              "gold_delta": 164,
+              "xp_delta": 295,
+              "killed": {},
+              "ability_uses": {
+                "rubick_fade_bolt": 2,
+                "rubick_telekinesis": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "clarity": 1,
+                "ward_dispenser": 2,
+                "tango": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 172,
+              "healing": 114,
+              "gold_delta": 37,
+              "xp_delta": 145,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "arcane_boots": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 225,
+              "healing": 451,
+              "gold_delta": 316,
+              "xp_delta": 413,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {
+                "armlet": 1,
+                "tpscroll": 1,
+                "phase_boots": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 798,
+              "healing": 852,
+              "gold_delta": 454,
+              "xp_delta": 429,
+              "killed": {
+                "npc_dota_hero_winter_wyvern": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1
+              },
+              "item_uses": {
+                "kobold_cup": 1,
+                "soul_ring": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 170,
+              "healing": 90,
+              "gold_delta": 225,
+              "xp_delta": 498,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "madstone_bundle": 2,
+                "soul_ring": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 641,
+              "healing": 223,
+              "gold_delta": 176,
+              "xp_delta": 421,
+              "killed": {},
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 543,
+              "healing": 203,
+              "gold_delta": -43,
+              "xp_delta": 28,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 1,
+                "winter_wyvern_winters_curse": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 401,
+              "healing": 29,
+              "gold_delta": 366,
+              "xp_delta": 884,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "kunkka_torrent": 2
+              },
+              "item_uses": {
+                "phase_boots": 5
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 714,
+              "healing": 310,
+              "gold_delta": 538,
+              "xp_delta": 601,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "kez_grappling_claw": 2,
+                "kez_echo_slash": 2
+              },
+              "item_uses": {}
+            }
+          ]
+        },
+        {
+          "start": 778,
+          "end": 830,
+          "last_death": 815,
+          "deaths": 4,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1618,
+              "healing": 258,
+              "gold_delta": -100,
+              "xp_delta": 114,
+              "killed": {},
+              "ability_uses": {
+                "invoker_wex": 14,
+                "invoker_invoke": 6,
+                "invoker_tornado": 1,
+                "invoker_quas": 18,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 6,
+                "invoker_ice_wall": 1,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "seeds_of_serenity": 1,
+                "meteor_hammer": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 489,
+              "healing": 382,
+              "gold_delta": 28,
+              "xp_delta": 21,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "pudge_meat_hook": 1,
+                "rubick_fade_bolt": 1,
+                "rubick_telekinesis": 1,
+                "ability_lamp_use": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {
+                "ward_dispenser": 4,
+                "pogo_stick": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 479,
+              "healing": 49,
+              "gold_delta": -74,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_static_storm": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2083,
+              "healing": 1108,
+              "gold_delta": 63,
+              "xp_delta": 403,
+              "killed": {},
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "armlet": 1,
+                "tpscroll": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1169,
+              "healing": 104,
+              "gold_delta": 51,
+              "xp_delta": 194,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "kobold_cup": 1,
+                "phase_boots": 2
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1112,
+              "healing": 651,
+              "gold_delta": 334,
+              "xp_delta": 478,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_solar_guardian": 1,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 1,
+                "ability_lamp_use": 1
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "famango": 1,
+                "phase_boots": 5
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1297,
+              "healing": 464,
+              "gold_delta": 609,
+              "xp_delta": 787,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "clarity": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 383,
+              "gold_delta": 283,
+              "xp_delta": 504,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 2
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1741,
+              "healing": 279,
+              "gold_delta": 674,
+              "xp_delta": 1237,
+              "killed": {
+                "npc_dota_hero_invoker": 1
+              },
+              "ability_uses": {
+                "kunkka_return": 1,
+                "kunkka_torrent": 2,
+                "kunkka_x_marks_the_spot": 1,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 3,
+                "smoke_of_deceit": 1,
+                "phase_boots": 5,
+                "blood_grenade": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1911,
+              "healing": 614,
+              "gold_delta": 799,
+              "xp_delta": 1237,
+              "killed": {
+                "npc_dota_hero_huskar": 1,
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_shodo_sai": 1,
+                "kez_grappling_claw": 1,
+                "kez_switch_weapons": 2,
+                "kez_raptor_dance": 1,
+                "kez_echo_slash": 2
+              },
+              "item_uses": {
+                "magic_wand": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 943,
+          "end": 1032,
+          "last_death": 1017,
+          "deaths": 12,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2700,
+              "healing": 531,
+              "gold_delta": 1249,
+              "xp_delta": 1559,
+              "killed": {
+                "npc_dota_hero_kez": 1
+              },
+              "ability_uses": {
+                "invoker_chaos_meteor": 1,
+                "invoker_alacrity": 2,
+                "invoker_wex": 10,
+                "invoker_invoke": 7,
+                "invoker_tornado": 1,
+                "invoker_quas": 20,
+                "invoker_cold_snap": 2,
+                "invoker_exort": 23,
+                "invoker_ice_wall": 2,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "madstone_bundle": 1,
+                "meteor_hammer": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1980,
+              "healing": 176,
+              "gold_delta": 716,
+              "xp_delta": 2801,
+              "killed": {
+                "npc_dota_hero_dawnbreaker": 1
+              },
+              "ability_uses": {
+                "rubick_spell_steal": 2,
+                "pudge_meat_hook": 2,
+                "rubick_fade_bolt": 2,
+                "rubick_telekinesis": 2,
+                "pudge_flesh_heap": 1,
+                "winter_wyvern_winters_curse": 1,
+                "rubick_telekinesis_land": 2
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "clarity": 2,
+                "ward_dispenser": 1,
+                "pogo_stick": 2
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1135,
+              "healing": 301,
+              "gold_delta": 558,
+              "xp_delta": 2757,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "disruptor_kinetic_field": 2,
+                "disruptor_glimpse": 2,
+                "disruptor_thunder_strike": 2,
+                "disruptor_static_storm": 1
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "tpscroll": 1,
+                "blood_grenade": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 6451,
+              "healing": 2261,
+              "gold_delta": 1074,
+              "xp_delta": 2055,
+              "killed": {
+                "npc_dota_hero_kez": 1,
+                "npc_dota_hero_pudge": 1,
+                "npc_dota_hero_kunkka": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 3,
+                "huskar_inner_fire": 2
+              },
+              "item_uses": {
+                "armlet": 4,
+                "tpscroll": 1,
+                "pogo_stick": 2,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2754,
+              "healing": 1132,
+              "gold_delta": 1165,
+              "xp_delta": 2258,
+              "killed": {
+                "npc_dota_hero_winter_wyvern": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 2,
+                "alchemist_acid_spray": 3,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "madstone_bundle": 2,
+                "kobold_cup": 1,
+                "quelling_blade": 1,
+                "soul_ring": 2,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 756,
+              "healing": 2488,
+              "gold_delta": 655,
+              "xp_delta": 986,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_solar_guardian": 1,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 3
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "phase_boots": 5
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 2,
+              "buybacks": 0,
+              "damage": 2398,
+              "healing": 822,
+              "gold_delta": 629,
+              "xp_delta": 2449,
+              "killed": {
+                "npc_dota_hero_alchemist": 1,
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "pudge_dismember": 2,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 2,
+                "pudge_rot": 7
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blink": 2,
+                "dust": 2
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1067,
+              "healing": 210,
+              "gold_delta": 515,
+              "xp_delta": 1014,
+              "killed": {
+                "npc_dota_hero_invoker": 1
+              },
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_splinter_blast": 4,
+                "winter_wyvern_winters_curse": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2682,
+              "healing": 144,
+              "gold_delta": 776,
+              "xp_delta": 1375,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_return": 2,
+                "kunkka_torrent": 4,
+                "kunkka_x_marks_the_spot": 2,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 2,
+                "ward_dispenser": 3,
+                "phase_boots": 6,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 2,
+              "buybacks": 0,
+              "damage": 1396,
+              "healing": 374,
+              "gold_delta": 85,
+              "xp_delta": 1169,
+              "killed": {
+                "npc_dota_hero_rubick": 1
+              },
+              "ability_uses": {
+                "kez_ravens_veil": 2,
+                "kez_falcon_rush": 1,
+                "kez_grappling_claw": 2,
+                "kez_switch_weapons": 4,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "magic_wand": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 1162,
+          "end": 1199,
+          "last_death": 1184,
+          "deaths": 4,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 414,
+              "healing": 233,
+              "gold_delta": 305,
+              "xp_delta": 478,
+              "killed": {},
+              "ability_uses": {
+                "invoker_alacrity": 1,
+                "invoker_wex": 14,
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 6,
+                "invoker_quas": 8,
+                "invoker_exort": 20,
+                "invoker_ice_wall": 1
+              },
+              "item_uses": {
+                "meteor_hammer": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 466,
+              "healing": 393,
+              "gold_delta": -44,
+              "xp_delta": 956,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "pudge_dismember": 1,
+                "rubick_telekinesis": 1,
+                "rubick_fade_bolt": 1,
+                "rubick_telekinesis_land": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 612,
+              "healing": 0,
+              "gold_delta": 37,
+              "xp_delta": 39,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_thunder_strike": 1,
+                "disruptor_static_storm": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2683,
+              "healing": 998,
+              "gold_delta": 106,
+              "xp_delta": 871,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "armlet": 2
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 170,
+              "healing": 1176,
+              "gold_delta": 934,
+              "xp_delta": 945,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 2
+              },
+              "item_uses": {
+                "quelling_blade": 1,
+                "soul_ring": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1960,
+              "healing": 849,
+              "gold_delta": 614,
+              "xp_delta": 1584,
+              "killed": {
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_solar_guardian": 1,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1433,
+              "healing": 292,
+              "gold_delta": 365,
+              "xp_delta": 466,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 3
+              },
+              "item_uses": {
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 108,
+              "gold_delta": 119,
+              "xp_delta": 248,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1404,
+              "healing": 287,
+              "gold_delta": 384,
+              "xp_delta": 1570,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_return": 1,
+                "kunkka_torrent": 1,
+                "kunkka_ghostship": 1,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 1,
+                "famango": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 52,
+              "healing": 215,
+              "gold_delta": 720,
+              "xp_delta": 1237,
+              "killed": {
+                "npc_dota_hero_rubick": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_ravens_veil": 1,
+                "kez_switch_weapons": 2,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "enchanted_mango": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 1340,
+          "end": 1384,
+          "last_death": 1369,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 950,
+              "healing": 28,
+              "gold_delta": -138,
+              "xp_delta": 105,
+              "killed": {},
+              "ability_uses": {
+                "invoker_wex": 10,
+                "invoker_invoke": 3,
+                "invoker_tornado": 1,
+                "invoker_quas": 8,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 6,
+                "invoker_ice_wall": 1,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 89,
+              "healing": 472,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "rubick_fade_bolt": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1032,
+              "healing": 181,
+              "gold_delta": -84,
+              "xp_delta": 105,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_glimpse": 1,
+                "disruptor_static_storm": 1,
+                "disruptor_thunder_strike": 2
+              },
+              "item_uses": {
+                "blink": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1222,
+              "healing": 2206,
+              "gold_delta": 147,
+              "xp_delta": 310,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {
+                "armlet": 2,
+                "phase_boots": 4,
+                "pogo_stick": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 462,
+              "healing": 733,
+              "gold_delta": 87,
+              "xp_delta": 443,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "phase_boots": 2
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 170,
+              "healing": 499,
+              "gold_delta": 734,
+              "xp_delta": 1120,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1522,
+              "healing": 1883,
+              "gold_delta": 361,
+              "xp_delta": 1640,
+              "killed": {},
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 2,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 26
+              },
+              "item_uses": {
+                "blink": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 455,
+              "healing": 31,
+              "gold_delta": 557,
+              "xp_delta": 1113,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 2,
+                "winter_wyvern_splinter_blast": 3
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "ward_dispenser": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2438,
+              "healing": 84,
+              "gold_delta": 574,
+              "xp_delta": 1601,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_torrent": 2,
+                "kunkka_ghostship": 1,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2668,
+              "healing": 212,
+              "gold_delta": 1179,
+              "xp_delta": 1594,
+              "killed": {
+                "npc_dota_hero_invoker": 1,
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_ravens_veil": 1,
+                "kez_shodo_sai": 1,
+                "kez_switch_weapons": 3,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "black_king_bar": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 1497,
+          "end": 1549,
+          "last_death": 1534,
+          "deaths": 5,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1111,
+              "healing": 339,
+              "gold_delta": 481,
+              "xp_delta": 1078,
+              "killed": {},
+              "ability_uses": {
+                "invoker_chaos_meteor": 1,
+                "invoker_ghost_walk": 1,
+                "invoker_alacrity": 2,
+                "invoker_wex": 28,
+                "invoker_sun_strike": 2,
+                "invoker_invoke": 13,
+                "invoker_tornado": 1,
+                "invoker_quas": 31,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 33,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 491,
+              "gold_delta": 180,
+              "xp_delta": 324,
+              "killed": {},
+              "ability_uses": {
+                "rubick_fade_bolt": 1
+              },
+              "item_uses": {
+                "pogo_stick": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 1,
+              "gold_delta": 100,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "ability_lamp_use": 3
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "ward_dispenser": 2,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 8247,
+              "healing": 4378,
+              "gold_delta": 841,
+              "xp_delta": 1994,
+              "killed": {
+                "npc_dota_hero_dawnbreaker": 1,
+                "npc_dota_hero_kunkka": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 2,
+                "huskar_inner_fire": 2
+              },
+              "item_uses": {
+                "black_king_bar": 1,
+                "phase_boots": 3,
+                "pogo_stick": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 3184,
+              "healing": 991,
+              "gold_delta": 476,
+              "xp_delta": 1974,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "phase_boots": 2,
+                "manta": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 200,
+              "gold_delta": -232,
+              "xp_delta": 32,
+              "killed": {},
+              "ability_uses": {
+                "ability_lamp_use": 1
+              },
+              "item_uses": {
+                "phase_boots": 2,
+                "harpoon": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2806,
+              "healing": 964,
+              "gold_delta": 196,
+              "xp_delta": 26,
+              "killed": {},
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1506,
+              "healing": 1060,
+              "gold_delta": 348,
+              "xp_delta": 2336,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 2,
+                "winter_wyvern_winters_curse": 1
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "tpscroll": 1,
+                "great_famango": 1,
+                "blink": 2
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2768,
+              "healing": 1120,
+              "gold_delta": 531,
+              "xp_delta": 2397,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "kunkka_torrent": 1,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "spirit_vessel": 1,
+                "phase_boots": 3,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 538,
+              "healing": 488,
+              "gold_delta": 694,
+              "xp_delta": 1139,
+              "killed": {
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "kez_ravens_veil": 1,
+                "kez_shodo_sai": 1,
+                "kez_falcon_rush": 1,
+                "kez_grappling_claw": 4,
+                "kez_switch_weapons": 4,
+                "twin_gate_portal_warp": 1
+              },
+              "item_uses": {}
+            }
+          ]
+        },
+        {
+          "start": 1811,
+          "end": 1860,
+          "last_death": 1845,
+          "deaths": 4,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2802,
+              "healing": 1755,
+              "gold_delta": 508,
+              "xp_delta": 1818,
+              "killed": {
+                "npc_dota_hero_kunkka": 1
+              },
+              "ability_uses": {
+                "invoker_ghost_walk": 1,
+                "invoker_quas": 47,
+                "invoker_cold_snap": 3,
+                "invoker_exort": 17,
+                "invoker_ice_wall": 1,
+                "invoker_alacrity": 1,
+                "invoker_emp": 1,
+                "invoker_wex": 48,
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 21,
+                "invoker_tornado": 2,
+                "invoker_forge_spirit": 1,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1141,
+              "healing": 344,
+              "gold_delta": 32,
+              "xp_delta": 28,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "dawnbreaker_fire_wreath": 2,
+                "kunkka_torrent": 1,
+                "rubick_telekinesis": 2,
+                "rubick_fade_bolt": 2,
+                "rubick_telekinesis_land": 2
+              },
+              "item_uses": {
+                "cyclone": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1249,
+              "healing": 952,
+              "gold_delta": 198,
+              "xp_delta": 1818,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 2,
+                "disruptor_glimpse": 1,
+                "disruptor_thunder_strike": 4
+              },
+              "item_uses": {
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2897,
+              "healing": 1531,
+              "gold_delta": -370,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "black_king_bar": 1,
+                "phase_boots": 1,
+                "force_staff": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 1,
+              "damage": 3673,
+              "healing": 2088,
+              "gold_delta": -146,
+              "xp_delta": 178,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 3,
+                "alchemist_unstable_concoction": 3,
+                "alchemist_acid_spray": 3
+              },
+              "item_uses": {
+                "black_king_bar": 1,
+                "phase_boots": 4,
+                "manta": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2492,
+              "healing": 527,
+              "gold_delta": 634,
+              "xp_delta": 1817,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_celestial_hammer": 1,
+                "dawnbreaker_fire_wreath": 2
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "phase_boots": 5,
+                "dust": 1,
+                "harpoon": 2
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1838,
+              "healing": 2692,
+              "gold_delta": 534,
+              "xp_delta": 1795,
+              "killed": {},
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 2,
+                "pudge_flesh_heap": 2,
+                "pudge_rot": 7
+              },
+              "item_uses": {
+                "blink": 1,
+                "veil_of_discord": 2
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 899,
+              "healing": 1475,
+              "gold_delta": 794,
+              "xp_delta": 1908,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 2,
+                "winter_wyvern_cold_embrace": 2,
+                "winter_wyvern_splinter_blast": 2
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "famango": 2,
+                "cyclone": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 5936,
+              "healing": 0,
+              "gold_delta": 464,
+              "xp_delta": 1050,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_torrent": 3,
+                "kunkka_x_marks_the_spot": 1,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 2,
+                "shivas_guard": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2987,
+              "healing": 525,
+              "gold_delta": 1014,
+              "xp_delta": 1908,
+              "killed": {
+                "npc_dota_hero_rubick": 1,
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_ravens_veil": 1,
+                "kez_falcon_rush": 3,
+                "kez_grappling_claw": 4,
+                "kez_switch_weapons": 8,
+                "kez_echo_slash": 2
+              },
+              "item_uses": {}
+            }
+          ]
+        },
+        {
+          "start": 1875,
+          "end": 1918,
+          "last_death": 1903,
+          "deaths": 4,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1366,
+              "healing": 774,
+              "gold_delta": 1274,
+              "xp_delta": 5476,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "dawnbreaker_celestial_hammer": 2,
+                "rubick_telekinesis": 2,
+                "rubick_fade_bolt": 1,
+                "rubick_telekinesis_land": 2,
+                "pudge_rot": 2
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 86,
+              "gold_delta": 373,
+              "xp_delta": 86,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 3208,
+              "healing": 1541,
+              "gold_delta": 844,
+              "xp_delta": 5210,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "armlet": 3,
+                "tpscroll": 1,
+                "madstone_bundle": 1,
+                "phase_boots": 2
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 4959,
+              "healing": 3197,
+              "gold_delta": 2924,
+              "xp_delta": 5523,
+              "killed": {
+                "npc_dota_hero_kez": 1,
+                "npc_dota_hero_winter_wyvern": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 2,
+                "alchemist_unstable_concoction": 2,
+                "alchemist_acid_spray": 2
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "phase_boots": 4,
+                "manta": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1624,
+              "healing": 283,
+              "gold_delta": -311,
+              "xp_delta": 48,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "dawnbreaker_celestial_hammer": 1,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "phase_boots": 2
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 484,
+              "healing": 642,
+              "gold_delta": -183,
+              "xp_delta": 81,
+              "killed": {},
+              "ability_uses": {
+                "pudge_meat_hook": 1,
+                "pudge_rot": 3
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blink": 2
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 906,
+              "healing": 0,
+              "gold_delta": -229,
+              "xp_delta": 81,
+              "killed": {},
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 1,
+                "winter_wyvern_splinter_blast": 2
+              },
+              "item_uses": {
+                "cyclone": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 991,
+              "healing": 0,
+              "gold_delta": -500,
+              "xp_delta": 43,
+              "killed": {},
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_falcon_rush": 1,
+                "kez_grappling_claw": 1,
+                "kez_switch_weapons": 6,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "black_king_bar": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 2326,
+          "end": 2366,
+          "last_death": 2351,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2015,
+              "healing": 268,
+              "gold_delta": 1092,
+              "xp_delta": 2008,
+              "killed": {
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "dawnbreaker_celestial_hammer": 2,
+                "rubick_fade_bolt": 4,
+                "rubick_telekinesis": 2,
+                "rubick_telekinesis_land": 2
+              },
+              "item_uses": {}
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1489,
+              "healing": 568,
+              "gold_delta": 237,
+              "xp_delta": 1689,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 2,
+                "disruptor_glimpse": 1,
+                "disruptor_thunder_strike": 2
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "blink": 1,
+                "dust": 1,
+                "magic_wand": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 5587,
+              "healing": 3401,
+              "gold_delta": -335,
+              "xp_delta": 83,
+              "killed": {},
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "hurricane_pike": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 4217,
+              "healing": 4078,
+              "gold_delta": -221,
+              "xp_delta": 1537,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 1,
+                "alchemist_unstable_concoction": 1,
+                "alchemist_acid_spray": 2
+              },
+              "item_uses": {
+                "bloodthorn": 1,
+                "phase_boots": 2,
+                "manta": 1,
+                "blink": 1,
+                "flask": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2406,
+              "healing": 1746,
+              "gold_delta": 607,
+              "xp_delta": 2915,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 3,
+                "dawnbreaker_fire_wreath": 2
+              },
+              "item_uses": {
+                "soul_ring": 1,
+                "phase_boots": 4,
+                "harpoon": 1
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1866,
+              "healing": 2680,
+              "gold_delta": 471,
+              "xp_delta": 1296,
+              "killed": {
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 8
+              },
+              "item_uses": {
+                "bloodstone": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 1746,
+              "healing": 2061,
+              "gold_delta": 490,
+              "xp_delta": 2915,
+              "killed": {},
+              "ability_uses": {
+                "kunkka_torrent": 3,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 1,
+                "shivas_guard": 1,
+                "phase_boots": 3
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 3256,
+              "healing": 1826,
+              "gold_delta": 1104,
+              "xp_delta": 2915,
+              "killed": {
+                "npc_dota_hero_alchemist": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 1,
+                "kez_ravens_veil": 1,
+                "kez_shodo_sai": 1,
+                "kez_falcon_rush": 2,
+                "kez_switch_weapons": 8,
+                "kez_raptor_dance": 1,
+                "kez_echo_slash": 2
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "enchanted_mango": 2,
+                "flask": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 2376,
+          "end": 2419,
+          "last_death": 2404,
+          "deaths": 3,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 2337,
+              "healing": 12,
+              "gold_delta": -437,
+              "xp_delta": 28,
+              "killed": {},
+              "ability_uses": {
+                "invoker_chaos_meteor": 1,
+                "invoker_emp": 1,
+                "invoker_wex": 9,
+                "invoker_sun_strike": 1,
+                "invoker_invoke": 8,
+                "invoker_tornado": 1,
+                "invoker_quas": 11,
+                "invoker_cold_snap": 1,
+                "invoker_exort": 10,
+                "invoker_ice_wall": 1,
+                "invoker_deafening_blast": 1
+              },
+              "item_uses": {
+                "black_king_bar": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 249,
+              "healing": 376,
+              "gold_delta": -190,
+              "xp_delta": 61,
+              "killed": {},
+              "ability_uses": {
+                "rubick_spell_steal": 1,
+                "dawnbreaker_celestial_hammer": 3,
+                "rubick_fade_bolt": 1,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "ward_sentry": 1,
+                "cyclone": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 196,
+              "healing": 535,
+              "gold_delta": -150,
+              "xp_delta": 83,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_glimpse": 1,
+                "disruptor_static_storm": 1,
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "ward_dispenser": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 0,
+              "buybacks": 1,
+              "damage": 112,
+              "healing": 8,
+              "gold_delta": 89,
+              "xp_delta": 47,
+              "killed": {},
+              "ability_uses": {
+                "alchemist_acid_spray": 1,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "smoke_of_deceit": 1,
+                "phase_boots": 1
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 170,
+              "healing": 2358,
+              "gold_delta": 824,
+              "xp_delta": 1427,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 3,
+                "dawnbreaker_fire_wreath": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "soul_ring": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 0,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {}
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 0,
+              "healing": 1,
+              "gold_delta": 0,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {},
+              "item_uses": {
+                "tpscroll": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 2100,
+              "healing": 1968,
+              "gold_delta": 1280,
+              "xp_delta": 5443,
+              "killed": {
+                "npc_dota_hero_invoker": 1
+              },
+              "ability_uses": {
+                "kunkka_return": 1,
+                "kunkka_torrent": 3,
+                "kunkka_x_marks_the_spot": 1,
+                "kunkka_ghostship": 1
+              },
+              "item_uses": {
+                "spirit_vessel": 2,
+                "black_king_bar": 1,
+                "shivas_guard": 1,
+                "phase_boots": 4
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 0,
+              "damage": 4699,
+              "healing": 1785,
+              "gold_delta": 1324,
+              "xp_delta": 5095,
+              "killed": {
+                "npc_dota_hero_rubick": 1,
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "kez_talon_toss": 2,
+                "kez_ravens_veil": 1,
+                "kez_grappling_claw": 3,
+                "kez_switch_weapons": 4,
+                "kez_raptor_dance": 1,
+                "kez_echo_slash": 1
+              },
+              "item_uses": {
+                "black_king_bar": 1
+              }
+            }
+          ]
+        },
+        {
+          "start": 2477,
+          "end": 2540,
+          "last_death": 2525,
+          "deaths": 9,
+          "players": [
+            {
+              "account_id": 1099235599,
+              "personaname": "mentality",
+              "hero": "Invoker",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 1,
+              "damage": 1761,
+              "healing": 132,
+              "gold_delta": 331,
+              "xp_delta": 0,
+              "killed": {},
+              "ability_uses": {
+                "invoker_ghost_walk": 1,
+                "invoker_emp": 1,
+                "invoker_wex": 12,
+                "invoker_invoke": 4,
+                "invoker_tornado": 1,
+                "invoker_quas": 7,
+                "invoker_exort": 1
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            },
+            {
+              "account_id": 239447687,
+              "personaname": "Kael'thas Sunstrider",
+              "hero": "Rubick",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1694,
+              "healing": 393,
+              "gold_delta": -268,
+              "xp_delta": 332,
+              "killed": {},
+              "ability_uses": {
+                "dawnbreaker_converge": 1,
+                "rubick_spell_steal": 2,
+                "dawnbreaker_celestial_hammer": 1,
+                "rubick_fade_bolt": 1,
+                "rubick_telekinesis": 1,
+                "rubick_telekinesis_land": 1,
+                "kunkka_x_marks_the_spot": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "cyclone": 1
+              }
+            },
+            {
+              "account_id": 1342130586,
+              "personaname": "NiX",
+              "hero": "Disruptor",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1956,
+              "healing": 459,
+              "gold_delta": 890,
+              "xp_delta": 5569,
+              "killed": {},
+              "ability_uses": {
+                "disruptor_kinetic_field": 1,
+                "disruptor_glimpse": 1,
+                "disruptor_static_storm": 1,
+                "disruptor_thunder_strike": 1
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "blink": 1,
+                "magic_wand": 1,
+                "glimmer_cape": 1
+              }
+            },
+            {
+              "account_id": 324241707,
+              "personaname": "Дарова Зайбал",
+              "hero": "Huskar",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 7214,
+              "healing": 3579,
+              "gold_delta": 1102,
+              "xp_delta": 3697,
+              "killed": {
+                "npc_dota_hero_dawnbreaker": 1
+              },
+              "ability_uses": {
+                "huskar_life_break": 1,
+                "huskar_inner_fire": 1
+              },
+              "item_uses": {
+                "armlet": 1,
+                "black_king_bar": 1,
+                "phase_boots": 1,
+                "hurricane_pike": 1
+              }
+            },
+            {
+              "account_id": 351562626,
+              "personaname": "Mbappe",
+              "hero": "Alchemist",
+              "team": "Radiant",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 6376,
+              "healing": 3983,
+              "gold_delta": 1986,
+              "xp_delta": 10513,
+              "killed": {
+                "npc_dota_hero_kez": 1,
+                "npc_dota_hero_winter_wyvern": 1,
+                "npc_dota_hero_pudge": 1
+              },
+              "ability_uses": {
+                "alchemist_unstable_concoction_throw": 2,
+                "alchemist_unstable_concoction": 2,
+                "alchemist_berserk_potion": 1,
+                "alchemist_acid_spray": 2,
+                "alchemist_chemical_rage": 1
+              },
+              "item_uses": {
+                "bloodthorn": 2,
+                "phase_boots": 3,
+                "manta": 1,
+                "blink": 2
+              }
+            },
+            {
+              "account_id": 100870287,
+              "personaname": "Rise~",
+              "hero": "Dawnbreaker",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 1,
+              "damage": 3667,
+              "healing": 3519,
+              "gold_delta": 1453,
+              "xp_delta": 6704,
+              "killed": {
+                "npc_dota_hero_disruptor": 1
+              },
+              "ability_uses": {
+                "dawnbreaker_converge": 2,
+                "dawnbreaker_celestial_hammer": 2,
+                "dawnbreaker_fire_wreath": 2
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "lotus_orb": 3,
+                "soul_ring": 2,
+                "phase_boots": 6,
+                "harpoon": 2
+              }
+            },
+            {
+              "account_id": 102773730,
+              "personaname": "Фид на кд",
+              "hero": "Pudge",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 0,
+              "damage": 1976,
+              "healing": 1970,
+              "gold_delta": 393,
+              "xp_delta": 131,
+              "killed": {},
+              "ability_uses": {
+                "pudge_dismember": 1,
+                "pudge_meat_hook": 1,
+                "pudge_flesh_heap": 1,
+                "pudge_rot": 2
+              },
+              "item_uses": {
+                "bloodstone": 1,
+                "blink": 1
+              }
+            },
+            {
+              "account_id": 160810596,
+              "personaname": "Goddess",
+              "hero": "Winter Wyvern",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 1,
+              "damage": 2081,
+              "healing": 1475,
+              "gold_delta": 1407,
+              "xp_delta": 4929,
+              "killed": {
+                "npc_dota_hero_huskar": 1
+              },
+              "ability_uses": {
+                "winter_wyvern_arctic_burn": 2,
+                "winter_wyvern_cold_embrace": 1,
+                "winter_wyvern_splinter_blast": 4,
+                "winter_wyvern_winters_curse": 1
+              },
+              "item_uses": {
+                "arcane_boots": 1,
+                "tpscroll": 1,
+                "ward_dispenser": 1,
+                "blink": 2,
+                "wind_waker": 1,
+                "dust": 1
+              }
+            },
+            {
+              "account_id": 206620580,
+              "personaname": "Cyborg",
+              "hero": "Kunkka",
+              "team": "Dire",
+              "deaths": 0,
+              "buybacks": 1,
+              "damage": 5058,
+              "healing": 1309,
+              "gold_delta": 2436,
+              "xp_delta": 6747,
+              "killed": {
+                "npc_dota_hero_rubick": 1
+              },
+              "ability_uses": {
+                "kunkka_return": 2,
+                "kunkka_torrent": 4,
+                "kunkka_ghostship": 1,
+                "kunkka_x_marks_the_spot": 2
+              },
+              "item_uses": {
+                "tpscroll": 1,
+                "spirit_vessel": 3,
+                "black_king_bar": 1,
+                "shivas_guard": 1
+              }
+            },
+            {
+              "account_id": 147124823,
+              "personaname": "ОХЛАМОН",
+              "hero": "Kez",
+              "team": "Dire",
+              "deaths": 1,
+              "buybacks": 1,
+              "damage": 8534,
+              "healing": 1288,
+              "gold_delta": 1396,
+              "xp_delta": 3127,
+              "killed": {
+                "npc_dota_hero_alchemist": 1,
+                "npc_dota_hero_invoker": 1
+              },
+              "ability_uses": {
+                "kez_ravens_veil": 1,
+                "kez_falcon_rush": 2,
+                "kez_grappling_claw": 2,
+                "kez_switch_weapons": 7,
+                "kez_echo_slash": 2
+              },
+              "item_uses": {
+                "tpscroll": 1
+              }
+            }
+          ]
+        }
+      ],
       "team_analysis_capabilities": {
         "full_lineups": true,
         "all_player_summaries": true,
-        "teamfights_available": false,
-        "objectives_available": false,
+        "teamfights_available": true,
+        "objectives_available": true,
         "picks_bans_available": true
       }
     },
@@ -108265,7 +112983,7 @@
         "enemies": [
           {
             "account_id": 162635391,
-            "personaname": "папа птица",
+            "personaname": "4ekyn3c",
             "hero_id": 14,
             "hero": "Pudge",
             "player_slot": 0,
@@ -108586,7 +113304,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
@@ -108806,7 +113524,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 1,
@@ -109045,7 +113763,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
@@ -109281,7 +113999,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
@@ -109522,7 +114240,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 1,
@@ -109760,7 +114478,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
@@ -109983,7 +114701,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
@@ -110232,7 +114950,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 1,
@@ -110478,7 +115196,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 1,
@@ -110719,7 +115437,7 @@
           "players": [
             {
               "account_id": 162635391,
-              "personaname": "папа птица",
+              "personaname": "4ekyn3c",
               "hero": "Pudge",
               "team": "Radiant",
               "deaths": 0,
