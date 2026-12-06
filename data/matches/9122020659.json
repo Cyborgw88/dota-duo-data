@@ -7,8 +7,8 @@
   "lobby_type": 7,
   "game_mode": 22,
   "radiant_win": false,
-  "parsed": false,
-  "parse_version": null,
+  "parsed": true,
+  "parse_version": 22,
   "same_team": true,
   "cyborg": {
     "account_id": 206620580,
@@ -27,10 +27,12 @@
     "hero_damage": 40084,
     "tower_damage": 1748,
     "hero_healing": 0,
-    "lane": "unknown",
+    "lane_role": 1,
+    "lane": "safe",
+    "is_roaming": false,
     "position_guess": 1,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "position_confidence": "medium",
+    "position_reason": "safe lane + higher farm/economy"
   },
   "goddess": {
     "account_id": 160810596,
@@ -49,13 +51,651 @@
     "hero_damage": 15769,
     "tower_damage": 110,
     "hero_healing": 4439,
-    "lane": "unknown",
-    "position_guess": 5,
-    "position_confidence": "low",
-    "position_reason": "fallback by farm/economy"
+    "lane_role": 3,
+    "lane": "off",
+    "is_roaming": false,
+    "wards_observer": 5,
+    "wards_sentry": 9,
+    "position_guess": 4,
+    "position_confidence": "medium",
+    "position_reason": "off lane + lower farm/economy"
   },
-  "objectives": [],
-  "teamfights": [],
+  "objectives": [
+    {
+      "time": 6,
+      "type": "CHAT_MESSAGE_FIRSTBLOOD",
+      "key": "5",
+      "slot": 2,
+      "player_slot": 2,
+      "victim_player_slot": 128
+    },
+    {
+      "time": 112,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 2,
+      "value": 30,
+      "killer": 132
+    },
+    {
+      "time": 340,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 3,
+      "value": 40,
+      "killer": 0
+    },
+    {
+      "time": 675,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_kunkka",
+      "key": "npc_dota_goodguys_tower1_mid",
+      "slot": 7,
+      "player_slot": 130
+    },
+    {
+      "time": 791,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_abaddon",
+      "key": "npc_dota_goodguys_tower1_bot",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 910,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_goodguys_ranged",
+      "key": "npc_dota_badguys_tower1_bot"
+    },
+    {
+      "time": 990,
+      "type": "building_kill",
+      "unit": "npc_dota_goodguys_siege",
+      "key": "npc_dota_badguys_tower1_top"
+    },
+    {
+      "time": 1187,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_melee",
+      "key": "npc_dota_goodguys_tower1_top"
+    },
+    {
+      "time": 1377,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 3,
+      "value": 75,
+      "killer": 3
+    },
+    {
+      "time": 1380,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 3,
+      "value": 90,
+      "killer": 3
+    },
+    {
+      "time": 1385,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_goodguys_melee",
+      "key": "npc_dota_badguys_tower1_mid"
+    },
+    {
+      "time": 1616,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_axe",
+      "key": "npc_dota_goodguys_tower2_bot",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 1793,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_axe",
+      "key": "npc_dota_goodguys_tower2_mid",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 1906,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 1907,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 1951,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_abaddon",
+      "key": "npc_dota_goodguys_tower2_top",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2183,
+      "type": "building_kill",
+      "unit": "npc_dota_goodguys_siege",
+      "key": "npc_dota_badguys_tower2_top"
+    },
+    {
+      "time": 2189,
+      "type": "CHAT_MESSAGE_COURIER_LOST",
+      "team": 3,
+      "value": 110,
+      "killer": 2
+    },
+    {
+      "time": 2224,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_tower3_bot",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2500,
+      "type": "CHAT_MESSAGE_ROSHAN_KILL",
+      "team": 3
+    },
+    {
+      "time": 2500,
+      "type": "CHAT_MESSAGE_AEGIS",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 2607,
+      "type": "building_kill",
+      "unit": "npc_dota_creep_badguys_ranged",
+      "key": "npc_dota_goodguys_melee_rax_bot"
+    },
+    {
+      "time": 2616,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_abaddon",
+      "key": "npc_dota_goodguys_range_rax_bot",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2697,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_abaddon",
+      "key": "npc_dota_goodguys_tower3_mid",
+      "slot": 6,
+      "player_slot": 129
+    },
+    {
+      "time": 2706,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_range_rax_mid",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2709,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_morphling",
+      "key": "npc_dota_goodguys_melee_rax_mid",
+      "slot": 8,
+      "player_slot": 131
+    },
+    {
+      "time": 2725,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_tower3_top",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2731,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_range_rax_top",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2738,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_axe",
+      "key": "npc_dota_goodguys_melee_rax_top",
+      "slot": 5,
+      "player_slot": 128
+    },
+    {
+      "time": 2756,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_tower4",
+      "slot": 9,
+      "player_slot": 132
+    },
+    {
+      "time": 2764,
+      "type": "building_kill",
+      "unit": "npc_dota_badguys_siege",
+      "key": "npc_dota_goodguys_tower4"
+    },
+    {
+      "time": 2829,
+      "type": "building_kill",
+      "unit": "npc_dota_hero_windrunner",
+      "key": "npc_dota_goodguys_fort",
+      "slot": 9,
+      "player_slot": 132
+    }
+  ],
+  "teamfights": [
+    {
+      "start": 517,
+      "end": 590,
+      "last_death": 575,
+      "deaths": 5,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 416,
+        "healing": 827,
+        "gold_delta": 482,
+        "xp_delta": 607,
+        "killed": {
+          "npc_dota_hero_kunkka": 1
+        },
+        "ability_uses": {
+          "sven_warcry": 2,
+          "sven_gods_strength": 1,
+          "sven_storm_bolt": 3
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "famango": 1,
+          "magic_wand": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 993,
+        "healing": 417,
+        "gold_delta": 160,
+        "xp_delta": 100,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shallow_grave": 1,
+          "dazzle_shadow_wave": 2,
+          "dazzle_poison_touch": 1
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "smoke_of_deceit": 1,
+          "famango": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "164": {
+            "80": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 628,
+      "end": 673,
+      "last_death": 658,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 177,
+        "healing": 247,
+        "gold_delta": 59,
+        "xp_delta": 93,
+        "killed": {},
+        "ability_uses": {
+          "sven_warcry": 1,
+          "sven_storm_bolt": 1
+        },
+        "item_uses": {
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "170": {
+            "78": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 367,
+        "healing": 195,
+        "gold_delta": 236,
+        "xp_delta": 63,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shadow_wave": 1,
+          "dazzle_shallow_grave": 1,
+          "dazzle_poison_touch": 1
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "167": {
+            "82": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 1016,
+      "end": 1055,
+      "last_death": 1040,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 1938,
+        "gold_delta": 238,
+        "xp_delta": 301,
+        "killed": {},
+        "ability_uses": {
+          "sven_warcry": 2
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "madstone_bundle": 1,
+          "mask_of_madness": 2
+        },
+        "deaths_pos": {}
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 0,
+        "gold_delta": 82,
+        "xp_delta": 93,
+        "killed": {},
+        "ability_uses": {},
+        "item_uses": {
+          "tpscroll": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 1151,
+      "end": 1201,
+      "last_death": 1186,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1405,
+        "healing": 363,
+        "gold_delta": 468,
+        "xp_delta": 1319,
+        "killed": {
+          "npc_dota_hero_axe": 1
+        },
+        "ability_uses": {
+          "sven_warcry": 1,
+          "sven_gods_strength": 1,
+          "sven_storm_bolt": 2
+        },
+        "item_uses": {
+          "tpscroll": 1,
+          "magic_wand": 1,
+          "mask_of_madness": 1
+        },
+        "deaths_pos": {
+          "82": {
+            "131": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 1433,
+        "healing": 602,
+        "gold_delta": 19,
+        "xp_delta": 1109,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shadow_wave": 2,
+          "dazzle_shallow_grave": 1,
+          "dazzle_nothl_projection": 1,
+          "dazzle_poison_touch": 1
+        },
+        "item_uses": {
+          "magic_wand": 1
+        },
+        "deaths_pos": {
+          "85": {
+            "145": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2136,
+      "end": 2182,
+      "last_death": 2167,
+      "deaths": 3,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 2911,
+        "healing": 915,
+        "gold_delta": -497,
+        "xp_delta": 54,
+        "killed": {},
+        "ability_uses": {
+          "sven_warcry": 1,
+          "sven_gods_strength": 1,
+          "sven_storm_bolt": 1
+        },
+        "item_uses": {
+          "power_treads": 3,
+          "tpscroll": 1,
+          "blink": 1,
+          "harpoon": 1,
+          "satanic": 1
+        },
+        "deaths_pos": {
+          "142": {
+            "90": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 2383,
+        "healing": 255,
+        "gold_delta": -212,
+        "xp_delta": 26,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shadow_wave": 2,
+          "dazzle_nothl_projection_end": 1,
+          "dazzle_nothl_projection": 1,
+          "dazzle_poison_touch": 2
+        },
+        "item_uses": {},
+        "deaths_pos": {
+          "143": {
+            "92": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2299,
+      "end": 2345,
+      "last_death": 2330,
+      "deaths": 4,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 6543,
+        "healing": 3265,
+        "gold_delta": 579,
+        "xp_delta": 2870,
+        "killed": {
+          "npc_dota_hero_axe": 1
+        },
+        "ability_uses": {
+          "sven_warcry": 1,
+          "sven_gods_strength": 1,
+          "sven_storm_bolt": 2
+        },
+        "item_uses": {
+          "satanic": 1,
+          "harpoon": 1
+        },
+        "deaths_pos": {
+          "141": {
+            "141": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 0,
+        "buybacks": 0,
+        "damage": 0,
+        "healing": 0,
+        "gold_delta": 698,
+        "xp_delta": 1576,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shadow_wave": 3,
+          "dazzle_poison_touch": 2
+        },
+        "item_uses": {
+          "smoke_of_deceit": 1
+        },
+        "deaths_pos": {}
+      }
+    },
+    {
+      "start": 2635,
+      "end": 2698,
+      "last_death": 2683,
+      "deaths": 7,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 9709,
+        "healing": 1624,
+        "gold_delta": -50,
+        "xp_delta": 2607,
+        "killed": {},
+        "ability_uses": {
+          "sven_warcry": 2,
+          "sven_storm_bolt": 2
+        },
+        "item_uses": {
+          "blink": 1,
+          "harpoon": 2,
+          "satanic": 1
+        },
+        "deaths_pos": {
+          "112": {
+            "104": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 2,
+        "buybacks": 1,
+        "damage": 2460,
+        "healing": 763,
+        "gold_delta": -69,
+        "xp_delta": 2805,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shallow_grave": 1,
+          "dazzle_shadow_wave": 1,
+          "dazzle_nothl_projection": 1,
+          "dazzle_poison_touch": 2
+        },
+        "item_uses": {
+          "smoke_of_deceit": 1
+        },
+        "deaths_pos": {
+          "105": {
+            "95": 1
+          },
+          "113": {
+            "98": 1
+          }
+        }
+      }
+    },
+    {
+      "start": 2770,
+      "end": 2816,
+      "last_death": 2801,
+      "deaths": 7,
+      "cyborg": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 5506,
+        "healing": 1010,
+        "gold_delta": 19,
+        "xp_delta": 1937,
+        "killed": {},
+        "ability_uses": {
+          "sven_warcry": 1,
+          "sven_gods_strength": 1,
+          "sven_storm_bolt": 1
+        },
+        "item_uses": {
+          "black_king_bar": 1,
+          "blink": 1,
+          "harpoon": 1,
+          "satanic": 1
+        },
+        "deaths_pos": {
+          "96": {
+            "101": 1
+          }
+        }
+      },
+      "goddess": {
+        "deaths": 1,
+        "buybacks": 0,
+        "damage": 309,
+        "healing": 578,
+        "gold_delta": 30,
+        "xp_delta": 33,
+        "killed": {},
+        "ability_uses": {
+          "dazzle_shadow_wave": 1,
+          "dazzle_shallow_grave": 1,
+          "dazzle_poison_touch": 1
+        },
+        "item_uses": {
+          "tpscroll": 1
+        },
+        "deaths_pos": {
+          "94": {
+            "98": 1
+          }
+        }
+      }
+    }
+  ],
   "team_context": {
     "duo_team": "Radiant",
     "radiant_win": false,
@@ -78,8 +718,10 @@
         "hero_damage": 40084,
         "tower_damage": 1748,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "stuns": 51.599304,
         "level": 26,
         "item_0": 939,
         "item_1": 156,
@@ -92,8 +734,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.68
       },
       {
         "account_id": 147124823,
@@ -113,8 +755,10 @@
         "hero_damage": 45710,
         "tower_damage": 0,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 60.532837,
         "level": 25,
         "item_0": 75,
         "item_1": 931,
@@ -127,8 +771,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.76
       },
       {
         "account_id": 100870287,
@@ -148,8 +792,12 @@
         "hero_damage": 28730,
         "tower_damage": 818,
         "hero_healing": 106,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 1,
+        "wards_sentry": 1,
+        "stuns": 5.899289,
         "level": 24,
         "item_0": 0,
         "item_1": 50,
@@ -162,8 +810,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.64
       },
       {
         "account_id": 160810596,
@@ -183,8 +831,12 @@
         "hero_damage": 15769,
         "tower_damage": 110,
         "hero_healing": 4439,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "wards_observer": 5,
+        "wards_sentry": 9,
+        "stuns": 20.79961,
         "level": 21,
         "item_0": 216,
         "item_1": 269,
@@ -197,8 +849,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.6
       },
       {
         "account_id": 337386027,
@@ -218,8 +870,12 @@
         "hero_damage": 11842,
         "tower_damage": 0,
         "hero_healing": 195,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 13,
+        "wards_sentry": 28,
+        "stuns": 201.53398,
         "level": 18,
         "item_0": 1,
         "item_1": 214,
@@ -232,8 +888,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.52
       }
     ],
     "enemies": [
@@ -255,8 +911,10 @@
         "hero_damage": 43015,
         "tower_damage": 9082,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "stuns": 78.133286,
         "level": 25,
         "item_0": 1,
         "item_1": 1946,
@@ -269,8 +927,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.54901963
       },
       {
         "account_id": 185273660,
@@ -290,8 +948,10 @@
         "hero_damage": 40769,
         "tower_damage": 4962,
         "hero_healing": 18027,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "stuns": 0,
         "level": 27,
         "item_0": 119,
         "item_1": 1,
@@ -304,8 +964,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.8235294
       },
       {
         "account_id": 1527283935,
@@ -325,8 +985,11 @@
         "hero_damage": 25874,
         "tower_damage": 4026,
         "hero_healing": 0,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 2,
+        "lane": "mid",
+        "is_roaming": false,
+        "wards_observer": 2,
+        "stuns": 47.79993,
         "level": 26,
         "item_0": 50,
         "item_1": 210,
@@ -339,8 +1002,8 @@
         "backpack_2": 42,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.5294118
       },
       {
         "account_id": 1467238071,
@@ -360,8 +1023,12 @@
         "hero_damage": 13983,
         "tower_damage": 2486,
         "hero_healing": 1302,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 1,
+        "lane": "safe",
+        "is_roaming": false,
+        "wards_observer": 17,
+        "wards_sentry": 26,
+        "stuns": 143.89703,
         "level": 25,
         "item_0": 108,
         "item_1": 1942,
@@ -374,8 +1041,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 0,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 0,
+        "teamfight_participation": 0.64705884
       },
       {
         "account_id": 876228164,
@@ -395,8 +1062,12 @@
         "hero_damage": 36238,
         "tower_damage": 7659,
         "hero_healing": 722,
-        "lane": "unknown",
-        "stuns": null,
+        "lane_role": 3,
+        "lane": "off",
+        "is_roaming": false,
+        "wards_observer": 2,
+        "wards_sentry": 5,
+        "stuns": 83.86746,
         "level": 25,
         "item_0": 174,
         "item_1": 1854,
@@ -409,8 +1080,8 @@
         "backpack_2": 0,
         "aghanims_scepter": 0,
         "aghanims_shard": 1,
-        "buyback_count": null,
-        "teamfight_participation": null
+        "buyback_count": 1,
+        "teamfight_participation": 0.78431374
       }
     ],
     "radiant_heroes": [
@@ -509,12 +1180,1939 @@
     ],
     "draft_note": "For ranked games picks_bans may be absent; use the final 5v5 hero lineups for composition analysis."
   },
-  "team_teamfights": [],
+  "team_teamfights": [
+    {
+      "start": 517,
+      "end": 590,
+      "last_death": 575,
+      "deaths": 5,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 416,
+          "healing": 827,
+          "gold_delta": 482,
+          "xp_delta": 607,
+          "killed": {
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "sven_warcry": 2,
+            "sven_gods_strength": 1,
+            "sven_storm_bolt": 3
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "famango": 1,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1353,
+          "healing": 530,
+          "gold_delta": 713,
+          "xp_delta": 798,
+          "killed": {
+            "npc_dota_hero_abaddon": 1
+          },
+          "ability_uses": {
+            "batrider_sticky_napalm": 5,
+            "batrider_firefly": 2,
+            "batrider_flamebreak": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 637,
+          "healing": 384,
+          "gold_delta": 294,
+          "xp_delta": 297,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 2,
+            "night_stalker_midnight_feast": 2,
+            "night_stalker_crippling_fear": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 993,
+          "healing": 417,
+          "gold_delta": 160,
+          "xp_delta": 100,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shallow_grave": 1,
+            "dazzle_shadow_wave": 2,
+            "dazzle_poison_touch": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "smoke_of_deceit": 1,
+            "famango": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 288,
+          "healing": 473,
+          "gold_delta": 218,
+          "xp_delta": 541,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 2,
+            "lion_impale": 3,
+            "lion_mana_drain": 3
+          },
+          "item_uses": {
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 666,
+          "gold_delta": 410,
+          "xp_delta": 694,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "ability_lamp_use": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 3,
+            "quelling_blade": 1,
+            "phase_boots": 6,
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2241,
+          "healing": 1155,
+          "gold_delta": 159,
+          "xp_delta": 310,
+          "killed": {},
+          "ability_uses": {
+            "abaddon_aphotic_shield": 3
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 5,
+            "magic_wand": 3
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1386,
+          "healing": 337,
+          "gold_delta": 67,
+          "xp_delta": 234,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 2,
+            "kunkka_ghostship": 1,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_stick": 1,
+            "phase_boots": 3
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 710,
+          "healing": 799,
+          "gold_delta": 211,
+          "xp_delta": 541,
+          "killed": {},
+          "ability_uses": {
+            "morphling_waveform": 1,
+            "morphling_morph_str": 2,
+            "morphling_adaptive_strike_agi": 3
+          },
+          "item_uses": {
+            "bloodslinger": 2,
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2631,
+          "healing": 487,
+          "gold_delta": 734,
+          "xp_delta": 1204,
+          "killed": {
+            "npc_dota_hero_night_stalker": 1,
+            "npc_dota_hero_dazzle": 1,
+            "npc_dota_hero_lion": 1
+          },
+          "ability_uses": {
+            "windrunner_powershot": 2,
+            "windrunner_focusfire": 2,
+            "windrunner_shackleshot": 2,
+            "windrunner_windrun": 2
+          },
+          "item_uses": {
+            "urn_of_shadows": 5,
+            "magic_wand": 4
+          }
+        }
+      ]
+    },
+    {
+      "start": 628,
+      "end": 673,
+      "last_death": 658,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 177,
+          "healing": 247,
+          "gold_delta": 59,
+          "xp_delta": 93,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 1,
+            "sven_storm_bolt": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 853,
+          "healing": 681,
+          "gold_delta": 312,
+          "xp_delta": 251,
+          "killed": {},
+          "ability_uses": {
+            "batrider_sticky_napalm": 4,
+            "batrider_firefly": 1,
+            "batrider_flamebreak": 1
+          },
+          "item_uses": {
+            "ancient_janggo": 1,
+            "clarity": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 962,
+          "healing": 486,
+          "gold_delta": 338,
+          "xp_delta": 486,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 2,
+            "night_stalker_darkness": 1,
+            "night_stalker_midnight_feast": 1,
+            "night_stalker_crippling_fear": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 5,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 367,
+          "healing": 195,
+          "gold_delta": 236,
+          "xp_delta": 63,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shadow_wave": 1,
+            "dazzle_shallow_grave": 1,
+            "dazzle_poison_touch": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 713,
+          "healing": 224,
+          "gold_delta": 332,
+          "xp_delta": 491,
+          "killed": {
+            "npc_dota_hero_abaddon": 1
+          },
+          "ability_uses": {
+            "lion_voodoo": 1,
+            "lion_impale": 3,
+            "lion_mana_drain": 2,
+            "lion_finger_of_death": 1
+          },
+          "item_uses": {
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 295,
+          "healing": 533,
+          "gold_delta": 269,
+          "xp_delta": 304,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1
+          },
+          "item_uses": {
+            "madstone_bundle": 1,
+            "famango": 1,
+            "phase_boots": 6,
+            "tango": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1218,
+          "healing": 826,
+          "gold_delta": 291,
+          "xp_delta": 746,
+          "killed": {
+            "npc_dota_hero_dazzle": 1
+          },
+          "ability_uses": {
+            "abaddon_aphotic_shield": 3
+          },
+          "item_uses": {
+            "phase_boots": 3,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 189,
+          "healing": 210,
+          "gold_delta": 338,
+          "xp_delta": 604,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 1
+          },
+          "item_uses": {
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 100,
+          "healing": 477,
+          "gold_delta": 0,
+          "xp_delta": 53,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "ward_sentry": 1,
+            "tpscroll": 1,
+            "bloodslinger": 1,
+            "ward_dispenser": 5
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1939,
+          "healing": 513,
+          "gold_delta": 516,
+          "xp_delta": 746,
+          "killed": {
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "windrunner_powershot": 3,
+            "windrunner_focusfire": 1,
+            "windrunner_shackleshot": 3,
+            "windrunner_windrun": 2
+          },
+          "item_uses": {
+            "urn_of_shadows": 1,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 1016,
+      "end": 1055,
+      "last_death": 1040,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 1938,
+          "gold_delta": 238,
+          "xp_delta": 301,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "madstone_bundle": 1,
+            "mask_of_madness": 2
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1900,
+          "healing": 954,
+          "gold_delta": 275,
+          "xp_delta": 567,
+          "killed": {
+            "npc_dota_hero_abaddon": 1
+          },
+          "ability_uses": {
+            "batrider_sticky_napalm": 3,
+            "batrider_flaming_lasso": 1
+          },
+          "item_uses": {
+            "foragers_health": 1,
+            "boots_of_bearing": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 2,
+          "gold_delta": 64,
+          "xp_delta": 37,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 82,
+          "xp_delta": 93,
+          "killed": {},
+          "ability_uses": {},
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 305,
+          "healing": 33,
+          "gold_delta": 173,
+          "xp_delta": 567,
+          "killed": {},
+          "ability_uses": {
+            "lion_impale": 1,
+            "lion_mana_drain": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1063,
+          "healing": 645,
+          "gold_delta": 504,
+          "xp_delta": 539,
+          "killed": {
+            "npc_dota_hero_lion": 1,
+            "npc_dota_hero_batrider": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 2
+          },
+          "item_uses": {
+            "phase_boots": 4,
+            "blink": 1,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 522,
+          "healing": 233,
+          "gold_delta": -103,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "abaddon_aphotic_shield": 1
+          },
+          "item_uses": {
+            "phase_boots": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 935,
+          "healing": 697,
+          "gold_delta": 286,
+          "xp_delta": 686,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 3,
+            "kunkka_x_marks_the_spot": 1
+          },
+          "item_uses": {
+            "magic_stick": 1,
+            "phase_boots": 5,
+            "bottle": 3
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 346,
+          "healing": 472,
+          "gold_delta": 114,
+          "xp_delta": 686,
+          "killed": {},
+          "ability_uses": {
+            "morphling_waveform": 1,
+            "morphling_adaptive_strike_agi": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "bloodslinger": 1,
+            "pogo_stick": 2
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 567,
+          "healing": 147,
+          "gold_delta": 114,
+          "xp_delta": 644,
+          "killed": {},
+          "ability_uses": {
+            "windrunner_shackleshot": 2,
+            "windrunner_windrun": 2
+          },
+          "item_uses": {
+            "urn_of_shadows": 2,
+            "magic_wand": 2
+          }
+        }
+      ]
+    },
+    {
+      "start": 1151,
+      "end": 1201,
+      "last_death": 1186,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1405,
+          "healing": 363,
+          "gold_delta": 468,
+          "xp_delta": 1319,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "sven_warcry": 1,
+            "sven_gods_strength": 1,
+            "sven_storm_bolt": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "magic_wand": 1,
+            "mask_of_madness": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1512,
+          "healing": 1377,
+          "gold_delta": 111,
+          "xp_delta": 103,
+          "killed": {},
+          "ability_uses": {
+            "batrider_sticky_napalm": 1,
+            "batrider_flamebreak": 1
+          },
+          "item_uses": {
+            "jidi_pollen_bag": 1,
+            "boots_of_bearing": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 897,
+          "healing": 228,
+          "gold_delta": 203,
+          "xp_delta": 202,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 2,
+            "night_stalker_darkness": 1,
+            "night_stalker_midnight_feast": 1,
+            "night_stalker_crippling_fear": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "phase_boots": 2,
+            "blink": 1,
+            "bottle": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1433,
+          "healing": 602,
+          "gold_delta": 19,
+          "xp_delta": 1109,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shadow_wave": 2,
+            "dazzle_shallow_grave": 1,
+            "dazzle_nothl_projection": 1,
+            "dazzle_poison_touch": 1
+          },
+          "item_uses": {
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 330,
+          "healing": 711,
+          "gold_delta": 125,
+          "xp_delta": 75,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 2,
+            "lion_impale": 2,
+            "lion_finger_of_death": 1
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1284,
+          "healing": 171,
+          "gold_delta": 168,
+          "xp_delta": 406,
+          "killed": {
+            "npc_dota_hero_batrider": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "phase_boots": 2,
+            "blink": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2504,
+          "healing": 1466,
+          "gold_delta": 433,
+          "xp_delta": 1190,
+          "killed": {},
+          "ability_uses": {
+            "abaddon_aphotic_shield": 4,
+            "abaddon_death_coil": 3
+          },
+          "item_uses": {
+            "phase_boots": 6,
+            "magic_wand": 2
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1645,
+          "healing": 219,
+          "gold_delta": 654,
+          "xp_delta": 1204,
+          "killed": {
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 4,
+            "kunkka_x_marks_the_spot": 2
+          },
+          "item_uses": {
+            "magic_stick": 2,
+            "phase_boots": 5
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 926,
+          "healing": 623,
+          "gold_delta": 307,
+          "xp_delta": 1185,
+          "killed": {},
+          "ability_uses": {
+            "morphling_waveform": 1,
+            "night_stalker_void": 1,
+            "morphling_morph_str": 3,
+            "morphling_morph_replicate": 1,
+            "night_stalker_crippling_fear": 1,
+            "morphling_adaptive_strike_agi": 3
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "bloodslinger": 2,
+            "magic_stick": 1,
+            "ward_dispenser": 1
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2002,
+          "healing": 670,
+          "gold_delta": 584,
+          "xp_delta": 812,
+          "killed": {
+            "npc_dota_hero_dazzle": 1
+          },
+          "ability_uses": {
+            "windrunner_powershot": 4,
+            "windrunner_focusfire": 1,
+            "windrunner_shackleshot": 3,
+            "windrunner_windrun": 3
+          },
+          "item_uses": {
+            "urn_of_shadows": 4,
+            "magic_wand": 3
+          }
+        }
+      ]
+    },
+    {
+      "start": 2136,
+      "end": 2182,
+      "last_death": 2167,
+      "deaths": 3,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2911,
+          "healing": 915,
+          "gold_delta": -497,
+          "xp_delta": 54,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 1,
+            "sven_gods_strength": 1,
+            "sven_storm_bolt": 1
+          },
+          "item_uses": {
+            "power_treads": 3,
+            "tpscroll": 1,
+            "blink": 1,
+            "harpoon": 1,
+            "satanic": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 978,
+          "healing": 87,
+          "gold_delta": -339,
+          "xp_delta": 57,
+          "killed": {},
+          "ability_uses": {
+            "batrider_sticky_napalm": 1,
+            "batrider_firefly": 1,
+            "batrider_flamebreak": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2417,
+          "healing": 1326,
+          "gold_delta": 26,
+          "xp_delta": 54,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 4,
+            "night_stalker_darkness": 1,
+            "night_stalker_midnight_feast": 1,
+            "night_stalker_crippling_fear": 2
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 5,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2383,
+          "healing": 255,
+          "gold_delta": -212,
+          "xp_delta": 26,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shadow_wave": 2,
+            "dazzle_nothl_projection_end": 1,
+            "dazzle_nothl_projection": 1,
+            "dazzle_poison_touch": 2
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 530,
+          "healing": 168,
+          "gold_delta": 0,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 1,
+            "lion_impale": 1,
+            "lion_finger_of_death": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "blink": 2,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3895,
+          "healing": 1156,
+          "gold_delta": 803,
+          "xp_delta": 1416,
+          "killed": {
+            "npc_dota_hero_batrider": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 2,
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 4,
+            "blade_mail": 1,
+            "blink": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 3286,
+          "healing": 3216,
+          "gold_delta": 751,
+          "xp_delta": 3402,
+          "killed": {},
+          "ability_uses": {
+            "abaddon_aphotic_shield": 4,
+            "abaddon_death_coil": 6
+          },
+          "item_uses": {
+            "phase_boots": 4,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2851,
+          "healing": 484,
+          "gold_delta": 1386,
+          "xp_delta": 2443,
+          "killed": {
+            "npc_dota_hero_dazzle": 1,
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "kunkka_torrent": 1,
+            "kunkka_ghostship": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "magic_stick": 1,
+            "phase_boots": 4
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1543,
+          "healing": 812,
+          "gold_delta": 277,
+          "xp_delta": 2122,
+          "killed": {},
+          "ability_uses": {
+            "morphling_waveform": 2,
+            "sven_warcry": 1,
+            "morphling_replicate": 1,
+            "morphling_morph_str": 6,
+            "morphling_morph_replicate": 1,
+            "ability_lamp_use": 4,
+            "sven_storm_bolt": 1,
+            "morphling_adaptive_strike_agi": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "ward_observer": 2
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 348,
+          "healing": 981,
+          "gold_delta": 367,
+          "xp_delta": 1310,
+          "killed": {},
+          "ability_uses": {
+            "windrunner_powershot": 1,
+            "windrunner_shackleshot": 2,
+            "windrunner_windrun": 3,
+            "windrunner_gale_force": 2
+          },
+          "item_uses": {
+            "urn_of_shadows": 2,
+            "magic_wand": 2
+          }
+        }
+      ]
+    },
+    {
+      "start": 2299,
+      "end": 2345,
+      "last_death": 2330,
+      "deaths": 4,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 6543,
+          "healing": 3265,
+          "gold_delta": 579,
+          "xp_delta": 2870,
+          "killed": {
+            "npc_dota_hero_axe": 1
+          },
+          "ability_uses": {
+            "sven_warcry": 1,
+            "sven_gods_strength": 1,
+            "sven_storm_bolt": 2
+          },
+          "item_uses": {
+            "satanic": 1,
+            "harpoon": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4590,
+          "healing": 1610,
+          "gold_delta": 885,
+          "xp_delta": 2862,
+          "killed": {
+            "npc_dota_hero_abaddon": 1
+          },
+          "ability_uses": {
+            "batrider_sticky_napalm": 4,
+            "batrider_firefly": 2,
+            "batrider_flaming_lasso": 1,
+            "batrider_flamebreak": 2
+          },
+          "item_uses": {
+            "boots_of_bearing": 2,
+            "blink": 2,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 2319,
+          "healing": 1359,
+          "gold_delta": 209,
+          "xp_delta": 2862,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 3,
+            "night_stalker_darkness": 1,
+            "night_stalker_midnight_feast": 1,
+            "night_stalker_crippling_fear": 2
+          },
+          "item_uses": {
+            "phase_boots": 3,
+            "blink": 1,
+            "magic_wand": 2,
+            "harpoon": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 0,
+          "gold_delta": 698,
+          "xp_delta": 1576,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shadow_wave": 3,
+            "dazzle_poison_touch": 2
+          },
+          "item_uses": {
+            "smoke_of_deceit": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 0,
+          "healing": 628,
+          "gold_delta": 64,
+          "xp_delta": 389,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 1,
+            "lion_impale": 1,
+            "ability_lamp_use": 1
+          },
+          "item_uses": {
+            "blink": 2,
+            "glimmer_cape": 1
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 6383,
+          "healing": 469,
+          "gold_delta": -7,
+          "xp_delta": 228,
+          "killed": {},
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 2,
+            "starforge": 1,
+            "blade_mail": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3167,
+          "healing": 3062,
+          "gold_delta": 174,
+          "xp_delta": 454,
+          "killed": {},
+          "ability_uses": {
+            "abaddon_aphotic_shield": 2,
+            "abaddon_death_coil": 3
+          },
+          "item_uses": {
+            "phase_boots": 1
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 2850,
+          "healing": 725,
+          "gold_delta": 1006,
+          "xp_delta": 3934,
+          "killed": {
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "kunkka_return": 1,
+            "kunkka_torrent": 1,
+            "kunkka_ghostship": 1,
+            "kunkka_x_marks_the_spot": 1,
+            "kunkka_tidal_wave": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "magic_stick": 1,
+            "phase_boots": 5
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 477,
+          "healing": 1045,
+          "gold_delta": 439,
+          "xp_delta": 3736,
+          "killed": {},
+          "ability_uses": {
+            "morphling_waveform": 1,
+            "morphling_morph_str": 1,
+            "morphling_adaptive_strike_agi": 1
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "bloodslinger": 1,
+            "smoke_of_deceit": 1
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 347,
+          "healing": 441,
+          "gold_delta": 513,
+          "xp_delta": 1345,
+          "killed": {
+            "npc_dota_hero_night_stalker": 1
+          },
+          "ability_uses": {
+            "windrunner_powershot": 1,
+            "windrunner_shackleshot": 2,
+            "windrunner_windrun": 2,
+            "windrunner_gale_force": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2635,
+      "end": 2698,
+      "last_death": 2683,
+      "deaths": 7,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 9709,
+          "healing": 1624,
+          "gold_delta": -50,
+          "xp_delta": 2607,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 2,
+            "sven_storm_bolt": 2
+          },
+          "item_uses": {
+            "blink": 1,
+            "harpoon": 2,
+            "satanic": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3882,
+          "healing": 1032,
+          "gold_delta": 139,
+          "xp_delta": 271,
+          "killed": {
+            "npc_dota_hero_kunkka": 1
+          },
+          "ability_uses": {
+            "batrider_sticky_napalm": 4,
+            "batrider_firefly": 1,
+            "batrider_flamebreak": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "boots_of_bearing": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 3458,
+          "healing": 785,
+          "gold_delta": -258,
+          "xp_delta": 49,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 4,
+            "night_stalker_crippling_fear": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 2,
+            "harpoon": 1,
+            "magic_wand": 1
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 2,
+          "buybacks": 1,
+          "damage": 2460,
+          "healing": 763,
+          "gold_delta": -69,
+          "xp_delta": 2805,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shallow_grave": 1,
+            "dazzle_shadow_wave": 1,
+            "dazzle_nothl_projection": 1,
+            "dazzle_poison_touch": 2
+          },
+          "item_uses": {
+            "smoke_of_deceit": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 822,
+          "healing": 58,
+          "gold_delta": -45,
+          "xp_delta": 225,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 3,
+            "lion_impale": 3,
+            "lion_mana_drain": 1,
+            "lion_finger_of_death": 1
+          },
+          "item_uses": {
+            "enchanted_mango": 1,
+            "blink": 1,
+            "glimmer_cape": 2
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 6183,
+          "healing": 1064,
+          "gold_delta": 1929,
+          "xp_delta": 3879,
+          "killed": {
+            "npc_dota_hero_night_stalker": 1,
+            "npc_dota_hero_dazzle": 1,
+            "npc_dota_hero_batrider": 1
+          },
+          "ability_uses": {
+            "axe_battle_hunger": 1,
+            "axe_berserkers_call": 3,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 3,
+            "starforge": 2,
+            "blade_mail": 1,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 6280,
+          "healing": 6327,
+          "gold_delta": 1702,
+          "xp_delta": 8164,
+          "killed": {
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "abaddon_aphotic_shield": 6,
+            "abaddon_death_coil": 6
+          },
+          "item_uses": {
+            "shivas_guard": 3,
+            "phase_boots": 4,
+            "blink": 2
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 6919,
+          "healing": 1871,
+          "gold_delta": 257,
+          "xp_delta": 3107,
+          "killed": {},
+          "ability_uses": {
+            "kunkka_torrent": 2,
+            "kunkka_x_marks_the_spot": 1,
+            "kunkka_ghostship": 1,
+            "kunkka_tidal_wave": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 2
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1797,
+          "healing": 1792,
+          "gold_delta": 979,
+          "xp_delta": 2805,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 2,
+            "morphling_waveform": 2,
+            "morphling_replicate": 1,
+            "morphling_morph_agi": 2,
+            "morphling_morph_replicate": 7,
+            "morphling_morph_str": 3,
+            "sven_storm_bolt": 3,
+            "morphling_adaptive_strike_agi": 5
+          },
+          "item_uses": {
+            "magic_stick": 2
+          }
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1949,
+          "healing": 455,
+          "gold_delta": 1508,
+          "xp_delta": 5892,
+          "killed": {
+            "npc_dota_hero_dazzle": 1,
+            "npc_dota_hero_lion": 1
+          },
+          "ability_uses": {
+            "windrunner_powershot": 2,
+            "windrunner_focusfire": 1,
+            "windrunner_shackleshot": 1,
+            "windrunner_windrun": 3,
+            "windrunner_gale_force": 1
+          },
+          "item_uses": {
+            "urn_of_shadows": 1,
+            "caduceus": 2,
+            "magic_wand": 1
+          }
+        }
+      ]
+    },
+    {
+      "start": 2770,
+      "end": 2816,
+      "last_death": 2801,
+      "deaths": 7,
+      "players": [
+        {
+          "account_id": 206620580,
+          "personaname": "Cyborg",
+          "hero": "Sven",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 5506,
+          "healing": 1010,
+          "gold_delta": 19,
+          "xp_delta": 1937,
+          "killed": {},
+          "ability_uses": {
+            "sven_warcry": 1,
+            "sven_gods_strength": 1,
+            "sven_storm_bolt": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "blink": 1,
+            "harpoon": 1,
+            "satanic": 1
+          }
+        },
+        {
+          "account_id": 147124823,
+          "personaname": "ОХЛАМОН",
+          "hero": "Batrider",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 6842,
+          "healing": 1057,
+          "gold_delta": 1329,
+          "xp_delta": 4747,
+          "killed": {
+            "npc_dota_hero_axe": 1,
+            "npc_dota_hero_windrunner": 1
+          },
+          "ability_uses": {
+            "batrider_sticky_napalm": 5,
+            "batrider_firefly": 2,
+            "batrider_flaming_lasso": 1,
+            "batrider_flamebreak": 3
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "boots_of_bearing": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 100870287,
+          "personaname": "Rise~",
+          "hero": "Night Stalker",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 1473,
+          "healing": 1034,
+          "gold_delta": 323,
+          "xp_delta": 4638,
+          "killed": {},
+          "ability_uses": {
+            "night_stalker_void": 2,
+            "night_stalker_midnight_feast": 1,
+            "night_stalker_crippling_fear": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "famango": 2,
+            "phase_boots": 2,
+            "blink": 1,
+            "harpoon": 2
+          }
+        },
+        {
+          "account_id": 160810596,
+          "personaname": "Goddess",
+          "hero": "Dazzle",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 309,
+          "healing": 578,
+          "gold_delta": 30,
+          "xp_delta": 33,
+          "killed": {},
+          "ability_uses": {
+            "dazzle_shadow_wave": 1,
+            "dazzle_shallow_grave": 1,
+            "dazzle_poison_touch": 1
+          },
+          "item_uses": {
+            "tpscroll": 1
+          }
+        },
+        {
+          "account_id": 337386027,
+          "personaname": "mid only",
+          "hero": "Lion",
+          "team": "Radiant",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 1691,
+          "healing": 459,
+          "gold_delta": 114,
+          "xp_delta": 232,
+          "killed": {},
+          "ability_uses": {
+            "lion_voodoo": 3,
+            "lion_impale": 3,
+            "lion_mana_drain": 1,
+            "lion_finger_of_death": 2
+          },
+          "item_uses": {
+            "ward_sentry": 1,
+            "blink": 2,
+            "glimmer_cape": 2
+          }
+        },
+        {
+          "account_id": 196759451,
+          "personaname": "МЕЛКИЙ МАЙК",
+          "hero": "Axe",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 0,
+          "damage": 7070,
+          "healing": 652,
+          "gold_delta": 316,
+          "xp_delta": 2781,
+          "killed": {
+            "npc_dota_hero_dazzle": 1
+          },
+          "ability_uses": {
+            "axe_berserkers_call": 1,
+            "axe_culling_blade": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "starforge": 1,
+            "phase_boots": 1,
+            "blade_mail": 1,
+            "blink": 1
+          }
+        },
+        {
+          "account_id": 185273660,
+          "personaname": "деньги бабки",
+          "hero": "Abaddon",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4861,
+          "healing": 5532,
+          "gold_delta": 1272,
+          "xp_delta": 6390,
+          "killed": {
+            "npc_dota_hero_batrider": 1
+          },
+          "ability_uses": {
+            "abaddon_aphotic_shield": 3,
+            "abaddon_death_coil": 5
+          },
+          "item_uses": {
+            "shivas_guard": 2,
+            "phase_boots": 2,
+            "blink": 3
+          }
+        },
+        {
+          "account_id": 1527283935,
+          "personaname": "g",
+          "hero": "Kunkka",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 4097,
+          "healing": 259,
+          "gold_delta": 1023,
+          "xp_delta": 6276,
+          "killed": {
+            "npc_dota_hero_sven": 1
+          },
+          "ability_uses": {
+            "kunkka_torrent": 2,
+            "kunkka_ghostship": 1,
+            "kunkka_x_marks_the_spot": 1,
+            "kunkka_tidal_wave": 1
+          },
+          "item_uses": {
+            "black_king_bar": 1,
+            "phase_boots": 3
+          }
+        },
+        {
+          "account_id": 1467238071,
+          "personaname": "джон глоток боли",
+          "hero": "Morphling",
+          "team": "Dire",
+          "deaths": 0,
+          "buybacks": 0,
+          "damage": 1836,
+          "healing": 962,
+          "gold_delta": 1283,
+          "xp_delta": 6333,
+          "killed": {
+            "npc_dota_hero_night_stalker": 1,
+            "npc_dota_hero_lion": 1
+          },
+          "ability_uses": {
+            "morphling_waveform": 2,
+            "sven_warcry": 2,
+            "morphling_replicate": 1,
+            "morphling_morph_replicate": 5,
+            "sven_storm_bolt": 2,
+            "morphling_adaptive_strike_agi": 3
+          },
+          "item_uses": {}
+        },
+        {
+          "account_id": 876228164,
+          "personaname": "Arthas",
+          "hero": "Windranger",
+          "team": "Dire",
+          "deaths": 1,
+          "buybacks": 1,
+          "damage": 236,
+          "healing": 619,
+          "gold_delta": -244,
+          "xp_delta": 0,
+          "killed": {},
+          "ability_uses": {
+            "windrunner_shackleshot": 1,
+            "windrunner_windrun": 3,
+            "windrunner_gale_force": 2
+          },
+          "item_uses": {
+            "tpscroll": 1,
+            "smoke_of_deceit": 1,
+            "diffusal_blade": 1,
+            "caduceus": 2,
+            "magic_wand": 1
+          }
+        }
+      ]
+    }
+  ],
   "team_analysis_capabilities": {
     "full_lineups": true,
     "all_player_summaries": true,
-    "teamfights_available": false,
-    "objectives_available": false,
+    "teamfights_available": true,
+    "objectives_available": true,
     "picks_bans_available": true
   }
 }
